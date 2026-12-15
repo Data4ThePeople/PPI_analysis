@@ -1,5 +1,8 @@
 """Hero for ppi-november-2026: the machinery and vehicle wholesaling margin index as a farm hill.
 
+The sun carries the Data 4 The People "D" from the site icon
+(images/d4tp-d-icon-512.png, copied from the site's android-chrome-512x512.png).
+
 The ridge line is the real index (WPU571103), every month from its start in
 May 2019 to the release month, read from the BLS flat files. The hill fill,
 field rows, dirt track, sky and tractor are decoration. The two labeled values
@@ -75,6 +78,32 @@ def tractor(ax, x0, y0, ang_deg, length_px):
                              ec="none", transform=tr, zorder=10))
 
 
+def sun(bg, cx, cy, r_px):
+    """A sun in the sky with the Data 4 The People "D" (from the site icon) inside it, in figure fractions."""
+    import matplotlib.image as mpimg
+    rx, ry = r_px / W, r_px / H
+    for k in range(16):                                                                 # rays
+        a = 2 * math.pi * k / 16
+        r0, r1 = 1.18, 1.45 if k % 2 == 0 else 1.32
+        bg.plot([cx + rx * r0 * math.cos(a), cx + rx * r1 * math.cos(a)],
+                [cy + ry * r0 * math.sin(a), cy + ry * r1 * math.sin(a)],
+                color="#f2b51b", lw=5, solid_capstyle="round", zorder=1)
+    bg.add_patch(matplotlib.patches.Ellipse((cx, cy), 2 * rx * 1.08, 2 * ry * 1.08, fc="#ffe9a6", ec="none", zorder=1))
+    bg.add_patch(matplotlib.patches.Ellipse((cx, cy), 2 * rx, 2 * ry, fc="#f9c93c", ec="none", zorder=1.1))
+    icon = mpimg.imread(str(OUT / "d4tp-d-icon-512.png"))[..., :3]
+    white = icon.mean(axis=2)                                                           # the D is white on black
+    rgba = np.zeros(icon.shape[:2] + (4,))
+    rgba[..., :3] = matplotlib.colors.to_rgb("#0b2545")
+    rgba[..., 3] = np.clip((white - 0.15) / 0.7, 0, 1)
+    # Trim the icon's black frame: keep the central 76% so the D fills the sun.
+    n = rgba.shape[0]
+    c0, c1 = int(n * 0.12), int(n * 0.88)
+    rgba = rgba[c0:c1, c0:c1]
+    h = 0.80                                                                            # D box as a share of the sun diameter
+    bg.imshow(rgba, extent=(cx - rx * h, cx + rx * h, cy - ry * h, cy + ry * h), zorder=1.2,
+              interpolation="lanczos", aspect="auto")
+
+
 def main():
     lv = raw_levels("WPU571103")
     months = [m for m in sorted(lv) if m <= MONTH]
@@ -89,6 +118,7 @@ def main():
     bg.set_axis_off()
     bg.set_xlim(0, 1); bg.set_ylim(0, 1)
     gradient(bg, (0, 1, 0, 1), "#6fa8dc", "#eaf3fb", z=0)                               # daytime sky
+    sun(bg, cx=0.92, cy=0.845, r_px=80)
 
     ax = fig.add_axes([0.0, 0.0, 1.0, 0.70])
     ax.set_facecolor("none")
