@@ -1,0 +1,11 @@
+{
+  "title": "Margins widened as fuel prices fell",
+  "caption": "12-month change in the margins sellers keep, percent, October 2026 and November 2026. The six trade items that added the most to the 12-month rate from October 2026 to November 2026.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "source_ids": [],
+  "alt": "Bar chart comparing 12-month changes in six retail and wholesale margins in October 2026 and November 2026. Gas station margins (fuel retailing) went from -2.2% to +22.2%. Health and beauty retailing: +1.4% to +7.0%. Car dealers (auto retailing): -2.3% to +10.7%. Food wholesaling: +3.7% to +9.5%. Apparel retailing: +1.4% to +5.1%. Other commodities wholesaling: +7.8% to +8.6%.",
+  "width": "wide",
+  "data_through": "2026-11",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

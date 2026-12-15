@@ -262,8 +262,11 @@ flights, a producer price, not the consumer fare in the CPI.
 **Preliminary months.** BLS's "P" footnote covers the latest four months. The
 September 2026 post used the October 17 pull (June to September preliminary);
 the October 2026 post uses the November 13 pull (July to October preliminary),
-which revised June to September. The diver now uses the December 15 pull
-(August to November preliminary), which revised July to October.
+which revised June to September. The November 2026 post and the diver use the
+December 15 pull (August to November preliminary), which revised July to
+October. That revision moved long-distance trucking's October 12-month change
+from 28.8% to 26.2%, below May 2022 (26.9%), so the October post's "highest on
+record" no longer holds in the December 15 pull.
 
 **Charts and tie-out.** `scripts/takeaways.py` draws the five charts into
 `charts/2026-09/` (the numbers behind each in `charts/2026-09/numbers/`);
@@ -275,6 +278,25 @@ back to June 1983) and `scripts/october_tieout.py`
 writes `TAKEAWAYS_TIEOUT_2026-10.md`, recomputing every 12-month change from
 the raw flat files, re-summing every contribution, and listing the words on
 each chart with their support.
+For November 2026, `scripts/november.py` draws `charts/2026-11/` in the site's
+new chart design (01 headline, 02 drivers, 03 gasoline, 04 trucking, 05
+margins, 06 machinery and vehicle wholesaling), each with a CSV of every number
+drawn and a `.meta.json` with its title, caption, source and alt text.
+`scripts/november_tieout.py` recomputes every number in those CSVs and each
+stated rank and "since" claim from the raw flat files and
+`monthly_items.csv`, and writes `TAKEAWAYS_TIEOUT_2026-11.md`.
+
+**November charts, what each draws.** The drivers chart shows the 6 largest
+changes each way (not 10) and nets the other 811 items. The gasoline chart is
+the one-month change in unleaded regular gasoline (WPU057104), not seasonally
+adjusted, drawn from December 2016; "largest one-month drop since April 2020"
+is checked against the series' full flat-file history (from June 1977). The
+margins chart shows, among the trade services items (codes 57x and 58x, 33
+items), the 6 whose contribution to the 12-month change rose most from
+October to November, with each item's 12-month change in both months; the
+trade total is the sum of all 33 items' contributions. The machinery chart is
+the index level of machinery and vehicle wholesaling (WPU571103), a margin
+index, from its flat-file start in May 2019; "lowest since" compares index levels.
 
 **Drivers, month to month (`scripts/drivers.py`).** For each item, its
 contribution to the 12-month change in the latest month minus its contribution
