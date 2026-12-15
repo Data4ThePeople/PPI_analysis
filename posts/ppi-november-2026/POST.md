@@ -202,7 +202,7 @@ The diver below is set to November 2026. Each anchor below the diver is an item 
 
 #### The PPI Scuba Diver
 
-<iframe src="https://data4thepeople.github.io/PPI_analysis/dist/index.html?v=20261215b&month=2026-11#embed=1" width="100%" height="780" loading="lazy" style="border:0" title="The PPI Scuba Diver, set to November 2026"></iframe>
+<iframe src="https://data4thepeople.github.io/PPI_analysis/dist/index.html?v=20261215c&month=2026-11#embed=1" width="100%" height="780" loading="lazy" style="border:0" title="The PPI Scuba Diver, set to November 2026"></iframe>
 
 ::: spacer 20px
 

@@ -829,6 +829,7 @@ document.addEventListener('pointerdown', e => { if (e.target !== cv) hideTip(); 
 // ---------- controls ----------
 function setPlaying(p) {
   playing = p; $('#play').textContent = p ? 'Pause' : 'Play';
+  if (!p) target = Math.round(pos);   // on pause, settle on the month the readout shows, not between two months
   if (p && pos >= N - 1) { pos = target = 0; }
 }
 $('#play').onclick = () => setPlaying(!playing);
