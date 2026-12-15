@@ -118,7 +118,7 @@ November 2026 is the sixth-highest inflationary print out of 198 months. The ave
 
 The trucking index rose 0.2% from October even as diesel fell 9.2%. Much of the freight that moves under contract carries a fuel surcharge that is reset each week from the diesel price, and BLS has noted that its transportation price indexes follow those surcharges up and down. Freight data firm DAT reported that in November, contract rates, which include fuel surcharges, eased as fuel fell, but the part of the rate that excludes fuel rose. Contract rates without fuel were 17% to 22% higher than a year earlier. DAT's analyst put it this way: "Diesel dropped about 88 cents a gallon from late October, yet brokers paid the same for a van load" ([DAT, December 11, 2026](https://www.quiverquant.com/news/DAT+Freight+&+Analytics+Reports+Record+High+Reefer+Spot+Rates+in+November+as+Diesel+Prices+Fall)).
 
-For more on how the cost of fuel impacts trucking rates, play around with our [Diesel Fuel Surcharge Calculator](https://www.data4thepeople.com/p/fuel-surcharge-impact-viz).
+For more on how the cost of fuel impacts trucking rates, take a look at our [Diesel Fuel Surcharge Calculator](https://www.data4thepeople.com/p/fuel-surcharge-impact-viz).
 
 ::: spacer
 
