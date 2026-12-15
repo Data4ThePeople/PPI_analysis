@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2f
+Step: 2g
 Since: 2026-12-15
 
 ## Steps
@@ -185,3 +185,4 @@ None.
 - 2026-12-15 2f: title changed to 'Six takeaways from the November 2026 PPI' (Eric: drop the diver from the title); Prismic draft ayGn_BEAACgA6N-N updated.
 - 2026-12-15 2f: publish date set to December 15, 2026, 4:00 p.m. EST (Eric); draft updated.
 - 2026-12-15 Step 2f confirmed by Eric.
+- 2026-12-15 Step 2g opened: EMAIL.md drafted from the post (hero, machinery chart 06, other five takeaways, April 2027 hook); hero email JPG 133 KB.
