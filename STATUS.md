@@ -182,3 +182,4 @@ None.
 - 2026-12-15 Step 2e confirmed by Eric.
 - 2026-12-15 Step 2f: dry run clean, then pushed. Prismic draft ayGn_BEAACgA6N-N, uid ppi-november-2026, in the Migration Release; 103 slices; 9 chart images + hero; tags and author empty. No read token, so not verified from this side.
 - 2026-12-15 2f: title changed to 'Six takeaways from the November 2026 PPI' (Eric: drop the diver from the title); Prismic draft ayGn_BEAACgA6N-N updated.
+- 2026-12-15 2f: publish date set to December 15, 2026, 4:00 p.m. EST (Eric); draft updated.

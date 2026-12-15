@@ -2,8 +2,8 @@
 title: "Six takeaways from the November 2026 PPI"
 subtitle: Wholesale prices rose 5.7% in the 12 months to November 2026, down from 6.3% in October. Gasoline fell 19.1% in one month, and long-distance trucking added more than any other item.
 slug: ppi-november-2026
-date: 2026-12-16
-time: 06:30:00-05:00
+date: 2026-12-15
+time: 16:00:00-05:00
 prismic_id: ayGn_BEAACgA6N-N
 section: Data 4 Thought
 hero: images/ppi-november-2026-hero-1680x1080.png
