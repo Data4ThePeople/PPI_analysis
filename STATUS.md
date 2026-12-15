@@ -6,14 +6,14 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026 (slug to confirm at 2a)
-Step: 1
+Step: 2a (not started)
 Since: 2026-12-15
 
 ## Steps
 
 | Step | What | Confirmed | Notes |
 |---|---|---|---|
-| 1  | Exploration and analysis | | top 5 or 6 takeaways from the November 2026 PPI, October post format |
+| 1  | Exploration and analysis | 2026-12-15 | six takeaways (headline, drivers, gasoline, trucking, margins, machinery wholesaling); charts/2026-11, CLAIMS.md, tie-out 0 differences, independent tie-out and why check done |
 
 ## Previous post: ppi-october-2026 (complete 2026-11-16)
 
@@ -147,3 +147,4 @@ None.
 - 2026-12-15 Step 1 opened. Topic: top 5 or 6 takeaways from the November 2026 PPI (released December 15), modeled on the October post. Data already pulled December 15 (diver rebuilt through November).
 - 2026-12-15 Eric picked six takeaways (headline, drivers, gasoline, trucking, margins, machinery wholesaling; trucking kept every month with the surcharge calculator link). scripts/november.py draws charts/2026-11 in the new design (PNG, CSV, meta), overlap check ok; scripts/november_tieout.py: 0 differences in 941 checks. DATASETS updated (November charts, October trucking revision). Independent tie-out running.
 - 2026-12-15 Independent tie-out: numbers all tie; five wording fixes made (alt text, margins title, BLS weight 3.5%, trucking record scope). Why check researched; Eric accepted edits 1-8 (energy led the drop, trade margins in services, how to read the drivers bars, why fuel rose, DAT on trucking linehaul vs diesel, margin definition and 'keep' removed, machinery volatility). Sources kept as quotes and links only (WHY_CHECK_2026-11.md). Still six takeaways.
+- 2026-12-15 Saved article text removed from repo history (rewritten and force-pushed at Eric's request); only quotes and links kept. Step 1 confirmed by Eric.
