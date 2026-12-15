@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 1 (reopened during 2b for the margins history chart and new 2b claims; back to 2b once the independent tie-out is resolved)
+Step: 2b
 Since: 2026-12-15
 
 ## Steps
@@ -60,7 +60,7 @@ Since: 2026-12-15
 
 ## Stale
 
-- 2a (confirmed 2026-12-15): stale 2026-12-15. Eric's 2b bracket asked for a new chart (margins history, 05b) and his edits added new numbers (CPI gasoline, diesel stocks, machinery share of the drop), so the post is back in Step 1 until the independent tie-out is done.
+None.
 
 ## Log
 
@@ -156,3 +156,4 @@ Since: 2026-12-15
 - 2026-12-15 Step 2a confirmed by Eric.
 - 2026-12-15 2b: Eric's edits in. Built chart 05b-margins-history (his bracket) and scripts/fetch_context.py (CPI gasoline CUUR0000SETB01/SS47014, EIA WDISTUS1 distillate stocks); DATASETS sections added; tie-out 0 differences in 1313 checks. Post back in Step 1 until the independent tie-out of the new work is done; fresh agent running.
 - 2026-12-15 2b edits 1-12 accepted (DAT trucking paragraph restored at Eric's request). Independent tie-out of the new work: every 05b number and new claim ties; chart 05b label and caption wording fixed ('33' items not true every month); findings 13-16 sent to Eric.
+- 2026-12-15 Edits 13-16 accepted ('last week' kept); independent tie-out findings resolved. Back in Step 2b.

@@ -78,7 +78,7 @@ The producer price of regular gasoline fell 19.1% from October to November. The 
 ![Bar chart of the one-month change in the producer price of regular gasoline from December 2016 to November 2026. Most months move less than 10% either way. The largest drops are -54.3% in April 2020 and -21.9% in March 2020. November 2026's -19.1% is the largest one-month drop since April 2020.](images/03-gasoline.png)
 *Percent change from the month before, monthly, not seasonally adjusted. BLS.*
 
-It is the largest one-month drop since April 2020, when the price fell 54.3%. BLS reports the November drop as 15.6% after seasonal adjustment, and said gasoline accounted for over 80% of the drop in goods prices that month.
+It is the largest one-month drop since April 2020, when the price fell 54.3%. BLS reports that gasoline overall fell 15.6% after seasonal adjustment, and said gasoline accounted for over 80% of the drop in goods prices that month.
 
 Unless you have been living under a rock in 2026, you know that fuel prices jumped this year after military action in the Middle East on February 28 and the closure of the Strait of Hormuz ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=67424)).
 
@@ -135,7 +135,7 @@ The chart below shows the six retail and wholesale margins that added the most t
 ![Bar chart comparing 12-month changes in six retail and wholesale margins in October 2026 and November 2026. Gas station margins (fuel retailing) went from -2.2% to +22.2%. Health and beauty retailing: +1.4% to +7.0%. Car dealers (auto retailing): -2.3% to +10.7%. Food wholesaling: +3.7% to +9.5%. Apparel retailing: +1.4% to +5.1%. Other commodities wholesaling: +7.8% to +8.6%.](images/05-margins.png)
 *12-month change in the gap between what sellers pay and what they charge, percent, October and November 2026. BLS.*
 
-Remember how we noted that wholesale gasoline prices were down 19%? The Consumer Price Index shows pump prices fell just 11%. Part of the gap is gas taxes, a fixed amount per gallon that does not fall when prices do. Part of it is the retailer's margin, the amount a station keeps to cover its costs and profit.
+Remember how we noted that wholesale gasoline prices were down 19%? Last week, the Consumer Price Index showed pump prices fell just 11%. Part of the gap is gas taxes, a fixed amount per gallon that does not fall when prices do. Part of it is the retailer's margin, the amount a station keeps to cover its costs and profit.
 
 Gas station margins surged from 2.2% lower than a year earlier in October to 22.2% higher in November. The index rose 28.5% in one month. In November, pump prices fell less than what stations paid for fuel. BLS has found this pattern before: "This delay in passing along wholesale price changes to consumers typically results in lower margins during periods of rising crude oil prices and higher margins during periods of declining crude oil prices" ([BLS, 2015](https://www.bls.gov/opub/btn/volume-4/as-crude-oil-plunges-retail-gasoline-margins-spike-then-retreat.htm)). BLS said fuel retailing margins accounted for over 40% of the rise in services prices that month.
 
@@ -143,12 +143,12 @@ Food wholesaling margins went from 3.7% to 9.5% higher than a year earlier, and 
 
 Car dealer margins went from 2.3% lower than a year earlier to 10.7% higher, but not because they rose in November. The index fell 0.2% from October. A year earlier, it fell 12.0% from October to November 2025, so November 2026 is being compared with a low month.
 
-Together, the 33 retail and wholesale items added 1.00 point to the 12-month change, up from 0.89 in October. The chart below shows how many points these 33 items added to the 12-month rate every month since December 2016.
+Together, the 33 retail and wholesale items added 1.00 point to the 12-month change, up from 0.89 in October. The chart below shows how many points retail and wholesale margins added to the 12-month rate every month since December 2016.
 
 #### What retail and wholesale margins added to the 12-month rate
 
-![Bar chart of the points that retail and wholesale margins added to the 12-month change in PPI final demand each month from December 2016 to November 2026, with the published rate as a line. Margins added between 0 and about 1 point in most months before 2021, rose to a high of 3.69 points in March 2022, when the rate was 11.7%, and fell to -0.29 in December 2023. In November 2026 they added 1.00 points of a 5.7% rate.](images/05b-margins-history.png)
-*Bars: points the 33 retail and wholesale margin items added to the 12-month change in PPI final demand. Line: the 12-month change, percent. Monthly, not seasonally adjusted. BLS; contributions computed by Data 4 The People.*
+![Bar chart of the points that retail and wholesale margins added to the 12-month change in PPI final demand each month from December 2016 to November 2026, with the published rate as a line. Margins added between 0 and about 1 point in every month before 2021, rose to a high of 3.69 points in March 2022, when the rate was 11.7%, and fell to -0.29 in December 2023. In November 2026 they added 1.00 point of a 5.7% rate.](images/05b-margins-history.png)
+*Bars: points all retail and wholesale margin items (33 in November 2026) added to the 12-month change in PPI final demand. Line: the 12-month change, percent. Monthly, not seasonally adjusted. BLS; contributions computed by Data 4 The People.*
 
 November's 1.00 point is above the average of 0.81 since December 2016. Margins added more in 25 of the 120 months, most of them in 2021 and 2022. The high was 3.69 points in March 2022, about a third of that month's 11.7% rate.
 
@@ -166,7 +166,7 @@ Given how large this item is, we probably should understand what it is. Machiner
 
 Here is an example with made-up numbers. A wholesaler buys a tractor from the factory for $100,000 and sells it to a farm for $112,000. BLS measures the $12,000 gap. If the next year the wholesaler pays $110,000 and sells for $118,000, the tractor's price went up, but the margin fell from $12,000 to $8,000, a 33% drop. That drop is what this index records, and it pulls PPI final demand down even though no machine got cheaper.
 
-Now, the issue we have with this one item is that its index is undergoing a ton of volatility right now. It rose from late 2025 to a peak in April 2026, and is now falling sharply. In November, the comparison month became November 2025, when that rise began, so its 12-month change fell to −9.0%. Given its weight, this one item accounted for about half of the drop in the 12-month rate from October to November: 0.30 of the 0.59 points. In November it took 0.31 points off the 12-month rate.
+Now, the issue we have with this one item is that its index has swung widely since 2023. It rose from late 2025 to a peak in April 2026, and fell 4.9% in October and 3.0% in November. In November, the comparison month became November 2025, when that rise began, so its 12-month change fell to −9.0%. Given its weight, this one item accounted for about half of the drop in the 12-month rate from October to November: 0.30 of the 0.59 points. In November it took 0.31 points off the 12-month rate.
 
 The chart below shows the volatility we are talking about in the index level for this item.
 
