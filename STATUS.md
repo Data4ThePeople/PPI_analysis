@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2c
+Step: 2b
 Since: 2026-12-15
 
 ## Steps
