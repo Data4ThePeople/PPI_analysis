@@ -188,3 +188,4 @@ None.
 - 2026-12-15 Step 2g opened: EMAIL.md drafted from the post (hero, machinery chart 06, other five takeaways, April 2027 hook); hero email JPG 133 KB.
 - 2026-12-15 2g: Eric's wording for the first paragraph of body part two (machinery index).
 - 2026-12-15 2g: Eric's revised machinery paragraph in the email.
+- 2026-12-15 2g: second 'right now' removed from the machinery paragraph (Eric).

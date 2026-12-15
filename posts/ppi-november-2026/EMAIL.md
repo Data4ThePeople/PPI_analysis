@@ -44,7 +44,7 @@ Line chart of the machinery and vehicle wholesaling margin index from May 2019 t
 ## 5. Body, part two
 
 ```
-The index peaked at 159.8 in April 2026 and fell to 127.7 in November, down 20% from the peak. No machine has to get cheaper for this index to fall. It just records the gap between what a wholesaler pays and what it charges. Right now, this one item (which we had never heard of before yesterday) is one of the biggest moving parts under the hood of our nation’s top wholesale inflation measure right now.
+The index peaked at 159.8 in April 2026 and fell to 127.7 in November, down 20% from the peak. No machine has to get cheaper for this index to fall. It just records the gap between what a wholesaler pays and what it charges. Right now, this one item (which we had never heard of before yesterday) is one of the biggest moving parts under the hood of our nation’s top wholesale inflation measure.
 
 The other five takeaways:
 
