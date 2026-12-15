@@ -256,6 +256,10 @@ Long-distance trucking prices in PPI final demand were 24.6% higher than a year 
 
 BLS measures a gas station's margin as the pump price minus what the station paid for the fuel. In November, pump prices fell less than station costs, and the margin index rose 28.5% in one month. It was 22.2% higher than a year earlier.
 
+### What is machinery and vehicle wholesaling in the PPI?
+
+It is a BLS index of the margin wholesalers make selling machinery and vehicles: what they charge their customers minus what they paid. It is not the price of a machine or a vehicle. It is 3.5% of PPI final demand, the fourth-largest of the 783 items. In November 2026 it was 9.0% lower than a year earlier and accounted for about half of the drop in the 12-month rate.
+
 ### What is the PPI?
 
 The Producer Price Index (PPI) is a set of price indexes from the Bureau of Labor Statistics that measure the prices U.S. businesses receive for what they sell. The headline number, PPI final demand, covers goods, services and construction. It is often called wholesale inflation. Our free [PPI Scuba Diver](https://www.data4thepeople.com/p/ppi-scuba-diver) shows every item in it.

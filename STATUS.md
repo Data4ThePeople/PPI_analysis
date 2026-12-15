@@ -177,3 +177,4 @@ None.
 - 2026-12-15 Back to 2d (Eric): tractor moved just past November so the end of the line shows; alt text updated.
 - 2026-12-15 Step 2d confirmed by Eric (tractor moved).
 - 2026-12-15 Step 2e opened: meta title (50), description (152), 8 keywords; Article schema checked (same fields as October); FAQ question on machinery wholesaling proposed.
+- 2026-12-15 2e edit 1 accepted: FAQ 'What is machinery and vehicle wholesaling in the PPI?' (8 FAQ entries).
