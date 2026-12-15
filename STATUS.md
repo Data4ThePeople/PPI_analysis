@@ -14,6 +14,7 @@ Since: 2026-12-15
 | Step | What | Confirmed | Notes |
 |---|---|---|---|
 | 1  | Exploration and analysis | 2026-12-15 | six takeaways (headline, drivers, gasoline, trucking, margins, machinery wholesaling); charts/2026-11, CLAIMS.md, tie-out 0 differences, independent tie-out and why check done |
+| 2a | Draft with brackets resolved | 2026-12-15 | Claude-drafted at Eric's request; refinery utilization chart (03b) and EIA diesel 'our view' in gasoline; BLS 2015 quote in margins; #6 tractor example and what-if chart 07 (April 2027 largest pull); tie-out 0 differences in 1052 checks; publish December 16, 2026, 6:30 a.m. EST proposed |
 
 ## Previous post: ppi-october-2026 (complete 2026-11-16)
 
@@ -151,3 +152,5 @@ None.
 - 2026-12-15 Step 2a opened: posts/ppi-november-2026/ with POST.md, Claude-drafted at Eric's request (no brackets), October post format; six charts in images/ (PNG, CSV, meta). Headline alt text no longer says 'lowest since August 2026' (dropped per accepted edit 2).
 - 2026-12-15 Per Eric (2a): refinery utilization seasonal chart (from his December 9 desktop session) added to the gasoline section as 03b-refinery; scripts/refinery.py pulls EIA WPULEUS3 into data/raw/eia; EIA December STEO quoted for why gasoline fell (strong refinery runs, driven by diesel margins); tie-out 0 differences in 1000 checks; DATASETS section added.
 - 2026-12-15 Per Eric (2a): #6 now explains the margin with a made-up forklift example, and models the item forward (chart 07: index held at its November level, plus 10% lower and higher), using the diver's formula. BLS publishes no product list for WPU571103. Tie-out 0 differences in 1052 checks.
+- 2026-12-15 Per Eric (2a): #6 example changed from a forklift to a tractor.
+- 2026-12-15 Step 2a confirmed by Eric.
