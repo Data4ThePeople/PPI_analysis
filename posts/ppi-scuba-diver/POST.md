@@ -8,8 +8,8 @@ updated: 2026-12-15
 updated_time: 08:45:00-05:00
 prismic_id: atXuuhIAACgAouk0
 section: Visualization
-hero: images/ppi-scuba-diver-hero-1680x1080.png
-hero_alt: A cartoon scuba diver swims in a deep blue ocean. Above the diver, a small cluster of blue floats lifts it up. Below, a much larger ball of red bubbles marked with anchors pulls it down. Each bubble is one item in U.S. wholesale prices, sized by how much it added to or took away from the 12-month change, drawn from the September 2026 data. A shark swims nearby. Titled The PPI Scuba Diver, every item in U.S. wholesale prices, built by Data 4 The People.
+hero: images/v2/ppi-scuba-diver-hero-1680x1080.png
+hero_alt: A cartoon scuba diver swims in light blue water. Above the diver, a small cluster of blue floats lifts it up. Below, a much larger ball of orange bubbles marked with anchors pulls it down. Each bubble is one item in U.S. wholesale prices, sized by how much it added to or took away from the 12-month change, drawn from the September 2026 data. A shark swims nearby. Titled The PPI Scuba Diver, every item in U.S. wholesale prices, built by Data 4 The People.
 meta_title: "Producer Price Index (PPI) by Item, Every Month Since 2016"
 description: "Explore the Producer Price Index (PPI) item by item: what pushed wholesale prices up or down each month since 2016. A free, interactive tool."
 keywords: producer price index, PPI, PPI final demand, PPI by item, PPI components, PPI data, what is driving PPI, wholesale inflation
