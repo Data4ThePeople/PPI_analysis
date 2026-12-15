@@ -187,7 +187,24 @@ def write_page(payload, filename, description, template="template.html"):
                 assert "," not in hs, f"scene height changes during playback at width {width}: {hs}"
                 over = re.search(r'data-over="([^"]*)"', dom).group(1).strip()
                 assert not over, f"clusters overflow the scene at width {width}: {over}"
-        print(f"dist/{filename}: runs in Chrome (full, embedded, July 2022) without errors; script ready in {ms} ms; scene height steady and every month fits")
+            # The two item cards never overlap each other, the month readout or the scale title, in any month.
+            cards = ('<script>{let bad="";const ov=(a,b)=>a&&b&&a[0]<b[0]+b[2]&&b[0]<a[0]+a[2]&&a[1]<b[1]+b[3]&&b[1]<a[1]+a[3];'
+                     'const R=r=>r&&[r.x0,r.y0,r.x1-r.x0,r.y1-r.y0];'
+                     'for(let k=0;k<N;k++){pos=target=k;lastReadout=-1;updateReadout();roBox=null;window.__cards=[];'
+                     'drawAxes(k,k);drawClusters(G.cx,depthY(M[k].pub));const c=window.__cards||[];'
+                     'const others=[R(readoutBox()),R(G.title)];'
+                     'if(ov(c[0],c[1])||c.some(x=>others.some(o=>ov(x,o))))bad+=ORDER[k]+" "}'
+                     'document.body.setAttribute("data-cards",bad)}</script>')
+            if "drawLabels" in full:
+                for width in (1180, 960, 800, 660):
+                    open(f"{tmp}/cards.html", "w").write(probe.replace("</body>", cards + "</body>"))
+                    dom = subprocess.run([chrome, "--headless=new", "--disable-gpu", f"--window-size={width},900",
+                                          "--virtual-time-budget=3000", "--dump-dom", f"file://{tmp}/cards.html"],
+                                         capture_output=True, text=True, timeout=180).stdout
+                    m = re.search(r'data-cards="([^"]*)"', dom)
+                    assert m, f"card check did not run at width {width}"
+                    assert not m.group(1).strip(), f"item cards overlap at width {width}: {m.group(1).strip()}"
+        print(f"dist/{filename}: runs in Chrome (full, embedded, July 2022) without errors; script ready in {ms} ms; scene height steady, every month fits, item cards clear in every month")
     return full
 
 
