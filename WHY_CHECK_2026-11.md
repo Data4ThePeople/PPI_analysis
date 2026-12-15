@@ -3,18 +3,19 @@
 A fresh agent read `charts/2026-11/CLAIMS.md` and the chart captions on
 December 15, 2026, and flagged claims that say what happened without how or
 why. Each item below was researched; every quote was checked word for word
-against the saved source text in `sources/2026-11/`.
+against the full source text on December 15, 2026. Only the quotes and links
+are kept here.
 
-## Sources saved
+## Sources
 
-| File | Source |
+| Source | Link |
 |---|---|
-| `bls-ppi-nov2026.txt` | BLS, "Producer Price Indexes - November 2026," USDL 26-1858, December 15, 2026. https://www.bls.gov/news.release/ppi.nr0.htm |
-| `eia-67424.txt` | EIA, Today in Energy, "Crude oil and petroleum product prices increased sharply in the first quarter of 2026." https://www.eia.gov/todayinenergy/detail.php?id=67424 |
-| `eia-68104.txt` | EIA, Today in Energy, "Elevated crack spreads and crude oil prices contribute to higher prices at the pump" (September 2026). https://www.eia.gov/todayinenergy/detail.php?id=68104 |
-| `dat-nov2026.txt` | DAT Freight & Analytics press release, December 11, 2026 (GlobeNewswire), as reprinted in full by Quiver Quantitative. |
-| `thetrucker-dat.txt` | TheTrucker.com report on the same DAT release (cross-check). |
-| `freightwaves-spot.txt` | FreightWaves, "Spot Rates Up 50%, Rail Volumes at Highs" (November 2026). |
+| BLS, "Producer Price Indexes - November 2026," USDL 26-1858, December 15, 2026 | https://www.bls.gov/news.release/ppi.nr0.htm |
+| EIA, Today in Energy, "Crude oil and petroleum product prices increased sharply in the first quarter of 2026" | https://www.eia.gov/todayinenergy/detail.php?id=67424 |
+| EIA, Today in Energy, "Elevated crack spreads and crude oil prices contribute to higher prices at the pump" (September 2026) | https://www.eia.gov/todayinenergy/detail.php?id=68104 |
+| DAT Freight & Analytics press release, December 11, 2026 (GlobeNewswire) | https://www.quiverquant.com/news/DAT+Freight+&+Analytics+Reports+Record+High+Reefer+Spot+Rates+in+November+as+Diesel+Prices+Fall |
+| TheTrucker.com on the same DAT release (cross-check) | https://www.thetrucker.com/trucking-news/business/dat-reefer-spot-rate-hits-record-3-64-per-mile-as-carriers-gain-negotiating-leverage |
+| FreightWaves, "Spot Rates Up 50%, Rail Volumes at Highs" (November 2026) | https://www.freightwaves.com/news/spot-rates-up-50-rail-volumes-at-highs |
 
 ## Quotes used (all verified)
 
@@ -52,6 +53,6 @@ retailing margins +28.5% unadjusted, +27.4% adjusted).
 - Why car dealer margins fell in November 2025. Dealer profit reports for that
   month exist, but none ties them to the BLS margin index.
 - The reason April 2020 gasoline fell 54.3% (pandemic demand collapse) is not
-  yet sourced in this folder; needed only if the post explains it.
+  yet sourced; needed only if the post explains it.
 - Whether the trucking index (WPU301202) includes fuel surcharges is described
   in the 2011 BLS article cited in DATASETS.md, not in a current BLS page.

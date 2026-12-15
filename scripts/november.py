@@ -349,7 +349,7 @@ def margins(items, n=6):
     f0 = top.iloc[0]
     write("05-margins", rows,
           "Retail and wholesale margins, 12-month change",
-          f"12-month change in the margins sellers keep, percent, {label(PREV)} and {label(MONTH)}. "
+          f"12-month change in the gap between what sellers pay and what they charge, percent, {label(PREV)} and {label(MONTH)}. "
           f"The six trade items that added the most to the 12-month rate from {label(PREV)} to {label(MONTH)}.",
           f"Bar chart comparing 12-month changes in six retail and wholesale margins in {label(PREV)} and "
           f"{label(MONTH)}. {short(f0['name'])} went from {f0.prev_yoy:+.1f}% to {f0.yoy:+.1f}%. "
@@ -392,7 +392,7 @@ def machinery(items):
     rows += [(MONTH, round(it.contrib, 6), "machinery_pts"), (MONTH, round(it.weight_base, 4), "weight_pct")]
     write("06-machinery", rows,
           "Machinery and vehicle wholesaling margins, index",
-          f"Producer price index for machinery and vehicle wholesaling (the margin wholesalers keep), "
+          f"Producer price index for machinery and vehicle wholesaling (the gap between what wholesalers pay and what they charge), "
           f"not seasonally adjusted, {label(months[0])} to {label(MONTH)}.",
           f"Line chart of the machinery and vehicle wholesaling margin index from {label(months[0])} to "
           f"{label(MONTH)}. It peaks at {lv[pk]:.1f} in {label(pk)} and falls to {lv[MONTH]:.1f} in {label(MONTH)}, "
