@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2d
+Step: 2d (reopened)
 Since: 2026-12-15
 
 ## Steps
@@ -171,3 +171,4 @@ None.
 - 2026-12-15 2d: hill now ends at November (Eric); tractor moved into the field, off the data line; alt text updated (462 characters); hero check ok.
 - 2026-12-15 2d: reverted to the first hero (tractor parked level at November, flat ground after), at Eric's request.
 - 2026-12-15 Step 2d confirmed by Eric.
+- 2026-12-15 Back to 2d at Eric's request (hero reopened after it was confirmed). No later steps had been confirmed, so nothing else is stale.
