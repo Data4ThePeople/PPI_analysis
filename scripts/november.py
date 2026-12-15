@@ -132,15 +132,15 @@ def headline(items, summary):
     w = 1 / 12 * 0.78
     pos = [0.0] * len(months)
     neg = [0.0] * len(months)
-    groups = [("Goods", 1), ("Services", 2), ("Construction", 3)]
+    groups = [("Goods", 0), ("Services", 1), ("Construction", 2)]
     for grp, slot in groups:
         vals = [g.loc[m, grp] for m in months]
         bottoms = [p if v >= 0 else n for v, p, n in zip(vals, pos, neg)]
-        ax.bar(xs, vals, width=w, bottom=bottoms, color=d4.SERIES[slot], linewidth=0, alpha=0.9)
+        ax.bar(xs, vals, width=w, bottom=bottoms, color=d4.SERIES[slot], linewidth=0)
         pos = [p + max(v, 0) for v, p in zip(vals, pos)]
         neg = [n + min(v, 0) for v, n in zip(vals, neg)]
-    ax.plot(xs, list(pub), color=d4.TEXT, lw=d4.LINE_PT, zorder=3)
-    ax.plot([xs[-1]], [last], "o", color=d4.TEXT, zorder=4)
+    ax.plot(xs, list(pub), color=d4.CONTEXT, lw=d4.LINE_PT, zorder=3)
+    ax.plot([xs[-1]], [last], "o", color=d4.CONTEXT, zorder=4)
     note(ax, xs[-1], last, f"{last:.1f}%", dx=8, va="center", ha="left", weight="semibold")
     pk = pub.idxmax()
     note(ax, xpos(pk), pub[pk], f"{pub[pk]:.1f}%, {mlabel(pk)}", dy=8)
@@ -150,7 +150,7 @@ def headline(items, summary):
     year_ticks(ax, months[0], MONTH, every=2)
     ax.set_xlim(xs[0] - 0.2, xs[-1] + 0.9)
     # Legend: colored words, top left, clear of the bars
-    legend_words(ax, [("Published rate", d4.TEXT)] + [(grp, d4.SERIES_TEXT[slot]) for grp, slot in groups])
+    legend_words(ax, [("Published rate", d4.TEXT_MUTED)] + [(grp, d4.SERIES_TEXT[slot]) for grp, slot in groups])
     d4.save(fig, OUT / "01-headline.png")
     plt.close(fig)
     rows = []
@@ -204,7 +204,7 @@ def drivers(items, summary, n=6):
     ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:+.1f}".replace("-", "−") if v else "0"))
     ax.text(0.0, 1.03, "Pulled the rate down", transform=ax.transAxes, color=d4.SERIES_TEXT[0],
             fontsize=d4.LABEL_PT, fontweight="semibold", va="bottom", ha="left")
-    ax.text(1.0, 1.03, "Pushed it up", transform=ax.transAxes, color=d4.SERIES_TEXT[1],
+    ax.text(1.0, 1.03, "Pushed it up", transform=ax.transAxes, color=d4.SERIES_TEXT[6],
             fontsize=d4.LABEL_PT, fontweight="semibold", va="bottom", ha="right")
     d4.save(fig, OUT / "02-drivers.png")
     plt.close(fig)

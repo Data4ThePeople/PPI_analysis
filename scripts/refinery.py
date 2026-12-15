@@ -77,7 +77,7 @@ def main():
     ax.fill_between(wks, lo.reindex(wks), hi.reindex(wks), color=d4.GRID, lw=0, zorder=1)
     ax.plot(wks, avg.reindex(wks), color=d4.CONTEXT, lw=1.8, zorder=2)
     ax.plot(wks, rec.reindex(wks), color=d4.CONTEXT, lw=1.6, ls=(0, (1, 2.2)), zorder=2)
-    ax.plot(y25.index, y25.values, color=d4.SERIES[1], lw=2.2, zorder=3)
+    ax.plot(y25.index, y25.values, color=d4.SERIES[1], lw=2.5, zorder=3)
     ax.plot(y26.wk, y26.v, color=d4.SERIES[0], lw=d4.LINE_PT + 0.5, zorder=4)
     lw_, lv, last = y26.wk.iloc[-1], y26.v.iloc[-1], y26.index[-1]
     ax.plot([lw_], [lv], "o", color=d4.SERIES[0], ms=8, zorder=5)
