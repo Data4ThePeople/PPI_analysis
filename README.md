@@ -7,7 +7,7 @@ strict tie-out (all before July 2022, when BLS published one-decimal indexes)
 are shown and flagged. The diver
 sits as deep as the headline rate; anchors pushed it up, floats pulled it down.
 
-- Page: `dist/index.html` (one self-contained file)
+- Page: `dist/index.html` (one self-contained file, built from `src/template.html` and the site's chart theme in `src/d4tp_chart.css`)
 - Method, sources and limits: `DATASETS.md`
 - Every month's tie-out: `TIEOUT.md`; one row per month in `data/processed/monthly_summary.csv`
 
@@ -22,6 +22,7 @@ python indexes.py    # index cache
 python monthly.py    # every month, December 2016 to November 2026, with checks
 python build.py      # dist/index.html
 python tieout.py     # prints the tie-out table, writes TIEOUT.md
+python still.py      # still PNG of the latest month, with its CSV and alt text, in posts/ppi-scuba-diver/images/v2/
 ```
 
 Source: U.S. Bureau of Labor Statistics. Public domain.

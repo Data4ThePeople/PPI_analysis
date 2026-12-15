@@ -1,5 +1,8 @@
 """Build dist/index.html (the PPI scuba diver) from src/template.html and monthly.json.
 
+The page follows the new site design (~/.claude/d4tp-process/CHARTS.md); the shared
+theme is pasted in from src/d4tp_chart.css.
+
 Injects the payload at the single /*DATA*/{} placeholder, parse-checks the
 script, then runs the page in headless Chrome, full and embedded, failing on
 any JavaScript error. Nothing is hardcoded in the page: the depth scale, the
@@ -196,11 +199,6 @@ def main():
                f"Which items pushed U.S. wholesale prices (PPI final demand) up and down in every month from "
                f"{a} to {b}, drawn as a scuba diver weighed down by anchors and lifted by floats. "
                "Built by Data 4 The People.")
-    # The new site design (CHARTS.md, December 2026), built beside the live page until Eric approves it.
-    write_page(payload, "v2/index.html",
-               f"Which items pushed U.S. wholesale prices (PPI final demand) up and down in every month from "
-               f"{a} to {b}, drawn as a scuba diver weighed down by anchors and lifted by floats. "
-               "Built by Data 4 The People.", template="template_v2.html")
 
 
 if __name__ == "__main__":

@@ -38,12 +38,14 @@ dividers: false
 
 # Exploring the hidden depths of the Producer Price Index
 
-<iframe src="https://data4thepeople.github.io/PPI_analysis/dist/index.html?v=20261215#embed=1" width="100%" height="780" loading="lazy" style="border:0" title="The PPI Scuba Diver: every item in PPI final demand, December 2016 to November 2026"></iframe>
+#### The PPI Scuba Diver
+
+<iframe src="https://data4thepeople.github.io/PPI_analysis/dist/index.html?v=20261215b#embed=1" width="100%" height="780" loading="lazy" style="border:0" title="The PPI Scuba Diver: every item in PPI final demand, December 2016 to November 2026"></iframe>
 
 ::: spacer 40px
 
 ::: blurb
-**[Open the full visualization](https://data4thepeople.github.io/PPI_analysis/dist/index.html)** **for a larger view and dark mode.**
+**[Open the full visualization](https://data4thepeople.github.io/PPI_analysis/dist/index.html)** **for a larger view.**
 :::
 
 ::: spacer
@@ -57,7 +59,7 @@ This chart breaks the Producer Price Index for final demand into every item the 
 The Producer Price Index (PPI) measures the prices U.S. businesses receive for what they sell. "Final demand" is the part sold to final buyers: households, businesses buying equipment, governments and buyers overseas. It covers goods, services and construction. It is not what consumers pay at the register, and it includes the margins that wholesalers and retailers earn, which is why items such as "car dealers' margins" appear in the chart.
 
 ::: blurb Read this first
-Our items add up closely to BLS's published figure from July 2022 on. Before that, they miss by more, because BLS published its indexes rounded to one decimal place until July 2021. We show every month anyway. The note under the chart says whether each month passes our own tie-out test, and if not, why. About 1% to 2% of final demand has no published price index in recent years, and 6% to 9% did before 2021. We estimate those items from their parent category, and the chart marks them.
+Our items add up closely to BLS's published figure from July 2022 on. Before that, they miss by more, because BLS published its indexes rounded to one decimal place until July 2021. We show every month anyway. The chart says whether each month passes our own tie-out test, and Notes and disclaimers, under the chart, says why if it does not. About 1% to 2% of final demand has no published price index in recent years, and 6% to 9% did before 2021. We estimate those items from their parent category, and the chart marks them.
 :::
 
 ## Using the visualization
@@ -72,21 +74,21 @@ Our items add up closely to BLS's published figure from July 2022 on. Before tha
 
 **4. Read the numbers in the top left.** They show BLS's index for the month and a year earlier, the 12-month change those give, what our items add up to, and both figures rounded to one decimal place.
 
-**5. Read the note under the chart.** It says whether the month passes our tie-out test, and if it does not, why. Months that do not pass our strict tie-out requirements are still valuable, in our view, as they still show which items moved PPI that month using a consistent methodology.
+**5. Check the tie-out.** The month readout at the top left says whether the month passes our tie-out test. If it does not, Notes and disclaimers, under the chart, says why. Months that do not pass our strict tie-out requirements are still valuable, in our view, as they still show which items moved PPI that month using a consistent methodology.
 
 **6. Switch to the table.** The Table button lists every item for the month. Click a column heading to sort by it. The table may not be as pretty as the visual, but it is where the most helpful data lives to see all of the roughly 820 items and their impact on PPI in each month.
 
 ### How to read it
 
-- **Depth.** The diver sits as deep as the 12-month change in PPI final demand, on the scale at the right. Deeper means more inflation. The scale runs from −2% to 12% and is the same in every month. The water gets darker as the diver goes deeper, and a shark swims by when the rate is above about 5%.
+- **Depth.** The diver sits as deep as the 12-month change in PPI final demand, on the scale at the right. Deeper means more inflation. The scale runs from −2% to 12% and is the same in every month. The water turns a deeper blue as the diver goes deeper, and a shark swims by when the rate is above about 5%.
 - **Anchors.** Items that added to the 12-month change hang below the diver, pulling it deeper.
 - **Floats.** Items that took away from it float above the diver, lifting it up.
 - **Size.** The area of each bubble is how many percentage points the item added or took away. One size scale is used for every month, so bubbles can be compared across months.
-- **Color.** The item's own price change over the 12 months, from blue (its price fell) to red (its price rose).
+- **Color.** The item's own price change over the 12 months, from blue (its price fell) to orange (its price rose).
 - **Dashed ring.** BLS publishes no index for the item in those months, so we used its parent category's price change. Its color shows that estimated change.
 - **Gray circle.** The part of BLS's published change that our items do not add up to. Point at it to see its size. In recent months it is too small to see with the naked eye (which shows how closely our items match BLS's figure) but it is still there.
 - **Labels.** The five largest anchors and floats are labeled on wider screens.
-- **Date axis.** The shaded months are the ones where BLS published its index to one decimal place. An amber dot marks every month that misses our tie-out test.
+- **Date axis.** The shaded months are the ones where BLS published its index to one decimal place. A small dot marks every month that misses our tie-out test.
 - **Preliminary months.** BLS revises the PPI for four months after it first comes out. August to November 2026 are preliminary and will change.
 
 ### What it shows right now
@@ -165,7 +167,7 @@ The 53 months from July 2022 to November 2026 pass. In those months, our items a
 
 The 67 months from December 2016 to June 2022 are flagged, all because the index a year earlier was published to one decimal place. Rounding to one decimal can move a 12-month change by up to about 0.09 points by itself. Thirty-two of those months also miss by more than 0.05 points, by as much as 0.26 points in October 2019. The months from July 2021 to June 2022 land within 0.05 points, but because the earlier index was rounded, a close match there may be luck.
 
-In 20 months, from December 2016 to January 2021, the miss is larger than rounding of BLS's headline index can explain by itself. The note under the chart says so in those months. The rest very likely comes from the estimated items, which carried 6% to 9% of the weight before 2021, together with rounding in the item indexes, which were also published to one decimal place then.
+In 20 months, from December 2016 to January 2021, the miss is larger than rounding of BLS's headline index can explain by itself. Notes and disclaimers, under the chart, says so in those months. The rest very likely comes from the estimated items, which carried 6% to 9% of the weight before 2021, together with rounding in the item indexes, which were also published to one decimal place then.
 
 In 49 of the 120 months, our items round to a different one-decimal figure than BLS's. The chart shows both.
 
@@ -207,7 +209,7 @@ BLS releases the PPI each month and revises the last four months each time. We p
 
 ::: spacer
 
-The code, the build steps and the published files are at [github.com/Data4ThePeople/PPI_analysis](https://github.com/Data4ThePeople/PPI_analysis). You need BLS's PPI data files, the final demand relative importance files for 2014 to 2026, and Python. The [README](https://github.com/Data4ThePeople/PPI_analysis#readme) lists the steps in order, [DATASETS.md](https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md) explains every source and its limits, and [TIEOUT.md](https://github.com/Data4ThePeople/PPI_analysis/blob/main/TIEOUT.md) lists the tie-out for every month. One row per month is free to download as [monthly_summary.csv](https://raw.githubusercontent.com/Data4ThePeople/PPI_analysis/main/data/processed/monthly_summary.csv). If you get a different number from us, tell us, and we will look.
+The code, the build steps and the published files are at [our GitHub repository](https://github.com/Data4ThePeople/PPI_analysis). You need BLS's PPI data files, the final demand relative importance files for 2014 to 2026, and Python. The [README](https://github.com/Data4ThePeople/PPI_analysis#readme) lists the steps in order, [DATASETS.md](https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md) explains every source and its limits, and [TIEOUT.md](https://github.com/Data4ThePeople/PPI_analysis/blob/main/TIEOUT.md) lists the tie-out for every month. One row per month is free to download as [monthly_summary.csv](https://raw.githubusercontent.com/Data4ThePeople/PPI_analysis/main/data/processed/monthly_summary.csv). If you get a different number from us, tell us, and we will look.
 
 ::: divider
 

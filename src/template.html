@@ -1,36 +1,28 @@
 <title>The PPI Scuba Diver</title>
 <meta charset="utf-8">
 <style>
-:root{
-  --page:#eef3f7; --panel:#ffffff; --ink:#1f2225; --ink-2:#4d5257; --muted:#6c7176; --grid:#dfe3e6;
-  --btn:#dbe2ea; --btn-on:#1f2225; --btn-on-ink:#ffffff; --tip-bg:#ffffff; --tip-edge:#d9d6d0; --focus:#3987e5;
-  --up-1:#fed4cf; --up-2:#f7aba2; --up-3:#ed8074; --up-4:#e14d45; --up-5:#ba332f; --up-6:#7d1716;
-  --dn-1:#cde2fb; --dn-2:#9ec5f4; --dn-3:#6da7ec; --dn-4:#3987e5; --dn-5:#256abf; --dn-6:#104281;
-  --mid:#d9d7d2; --gap:#9a9ea3;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --page:#181A1B; --panel:#1f2224; --ink:#e4e5e6; --ink-2:#BBBDC0; --muted:#8C9094; --grid:#2A2E31;
-    --btn:#2A2E31; --btn-on:#e4e5e6; --btn-on-ink:#181A1B; --tip-bg:#232628; --tip-edge:#3a3e41; --focus:#6da7ec;
-    --mid:#5a5a57; --gap:#8C9094;
-  }
-}
-:root[data-theme="dark"]{
-  --page:#181A1B; --panel:#1f2224; --ink:#e4e5e6; --ink-2:#BBBDC0; --muted:#8C9094; --grid:#2A2E31;
-  --btn:#2A2E31; --btn-on:#e4e5e6; --btn-on-ink:#181A1B; --tip-bg:#232628; --tip-edge:#3a3e41; --focus:#6da7ec;
-  --mid:#5a5a57; --gap:#8C9094;
+/* ==== d4tp_chart.css (copied from ~/.claude/d4tp-process into src/; do not edit here) ==== */
+/*__D4CSS__*/
+/* ==== this viz ==== */
+.d4-viz{
+  --up-1:#fbe6d6; --up-2:#f6c8a3; --up-3:#eea26c; --up-4:#e07b38; --up-5:#c45a0e; --up-6:#8f3f06;
+  --dn-1:#dfeaf6; --dn-2:#b8d0ec; --dn-3:#86afdc; --dn-4:#5089c8; --dn-5:#0b5cab; --dn-6:#073e75;
+  --mid:#d3d8dd; --gap:var(--d4-context); --flag:#9a7400; --flag-text:#876600; --ok-text:#0b7a66;
 }
 *{box-sizing:border-box}
-html,body{margin:0;padding:0;background:var(--page);color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-body{container:page / inline-size}
-#app{width:100%;min-width:0;max-width:1180px;margin:0 auto;padding:16px 16px 8px;height:780px;display:flex;flex-direction:column;container-type:inline-size}
-body.is-embed #app{max-width:none;padding:10px 16px 6px;overflow:hidden}
+html,body{margin:0;padding:0;background:#fff}
+#app{width:100%;min-width:0;max-width:1180px;margin:0 auto;padding:24px;display:flex;flex-direction:column;gap:8px}
+#stage{position:relative;height:clamp(440px,52vw,640px);min-height:0;overflow:hidden}
+html.embed,html.embed body{height:100%;overflow:hidden}
+html.embed #app{height:100%;max-width:none;gap:6px}
+html.embed #stage{flex:1 1 auto;height:auto}
 /* hero mode (#hero=1): the scene alone, for the 1680x1080 post image */
 body.is-hero #app{max-width:none;padding:0;height:100vh}
-body.is-hero header,body.is-hero #controls,body.is-hero #timeline,body.is-hero #note,body.is-hero footer{display:none}
-body.is-hero #stage{border-radius:0}
+body.is-hero .page-only,body.is-hero .top,body.is-hero #timeline,body.is-hero #footer,body.is-hero #notes{display:none!important}
+body.is-hero #stage{flex:1 1 auto;height:auto}
 body.is-hero #readout{display:none}
+/* still mode (#still=1): the default view without controls, for the fallback PNG */
+body.is-still #timeline,body.is-still #footer,body.is-still .top .d4-controls{display:none!important}
 body.is-gif #readout{display:block;max-width:58%;top:calc(7% + 8px)}
 body.is-gif #readout .flag,body.is-gif #readout .ok,body.is-gif #readout .g{display:none}
 body.is-gif #herocap{left:auto;right:12px;text-align:right;top:calc(7% + 10px)}
@@ -38,119 +30,119 @@ body.is-gif #herocap .t{font-size:18px}
 body.is-gif #herocap .s{font-size:11.5px;margin-top:2px}
 body.is-ig #readout{top:calc(21.875% + 10px);left:5%;max-width:56%}
 body.is-ig #herocap{top:calc(21.875% + 12px);right:5%}
-#herocap{display:none;position:absolute;left:24px;top:calc(7% + 16px);text-align:left;color:#f2f6fa;text-shadow:0 1px 3px rgba(0,20,40,.7);pointer-events:none}
+#herocap{display:none;position:absolute;left:24px;top:calc(7% + 16px);text-align:left;color:var(--d4-text);pointer-events:none}
 body.is-hero #herocap{display:block}
 #herocap .t{font-size:36px;font-weight:700;line-height:1.15}
-#herocap .s{font-size:18px;line-height:1.4;color:#d6e2ec;margin-top:4px}
-header h1{font-size:22px;line-height:1.2;margin:0 0 4px;font-weight:700}
-header p{margin:0;color:var(--ink-2);font-size:14px;line-height:1.4;max-width:860px}
-#controls{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:8px 0 6px}
-.seg{display:inline-flex;background:var(--btn);border-radius:8px;padding:3px}
-.seg button{font:inherit;font-size:13px;border:0;background:transparent;color:var(--ink);padding:6px 12px;border-radius:6px;cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--btn-on);color:var(--btn-on-ink);font-weight:600}
-button:focus-visible,input:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
-#legend{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-2);flex-wrap:wrap}
-#legend .bar{display:flex;border-radius:3px;overflow:hidden}
-#legend .bar span{display:block;width:20px;height:12px}
-#legend .ticks{display:flex;font-size:11px;color:var(--muted)}
-#legend .ticks span{width:20px;text-align:center}
-#legend .gapkey{display:inline-flex;align-items:center;gap:5px}
-#legend .gapkey i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--gap)}
-#stage{position:relative;flex:1;min-height:0;border-radius:10px;overflow:hidden}
+#herocap .s{font-size:18px;line-height:1.4;color:var(--d4-text-muted);margin-top:4px}
+.page-only{display:none}
+html:not(.embed) .page-only{display:block}
+.caption{margin:2px 0 0;font-size:14px;font-style:italic;color:var(--d4-text-muted)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px}
+#legend{display:flex;align-items:center;gap:4px 12px;font-size:14px;flex-wrap:wrap;color:var(--d4-text-muted)}
+#legend .lbl{font-weight:400}
+#legend .fell{color:var(--d4-s1-text);font-weight:600}
+#legend .rose{color:var(--d4-s2-text);font-weight:600}
+#legend .ramp{position:relative;display:inline-block;padding-bottom:15px}
+#legend .bar{display:flex}
+#legend .bar span{display:block;width:18px;height:12px}
+#legend .tick{position:absolute;top:14px;width:24px;text-align:center;font-size:12px;color:var(--d4-text-muted)}
+#legend .est{display:inline-flex;align-items:center;gap:6px}
+#legend .est i{display:inline-block;width:12px;height:12px;border-radius:50%;border:1.5px dashed var(--d4-text-muted)}
 #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
-#readout{position:absolute;left:12px;top:8px;max-width:30%;color:#f2f6fa;text-shadow:0 1px 3px rgba(0,20,40,.7);pointer-events:none}
-#readout .m{font-size:22px;font-weight:700;line-height:1.15}
-#readout .v{font-size:14.5px;line-height:1.35;margin-top:2px}
-#readout .v b{font-size:17px}
-#readout .g{font-size:12px;line-height:1.35;margin-top:3px;color:#d6e2ec}
-#readout .flag{margin-top:5px;font-size:12px;color:#fcd27a;font-weight:600}
-#note,.note-probe{font-size:12.5px;line-height:1.45;color:var(--ink-2);padding-top:8px;box-sizing:border-box;overflow:hidden}
-.note-probe b{color:var(--ink)}
-#note b{color:var(--ink)}
-#note .mark{display:inline-block;width:9px;height:9px;border-radius:50%;background:#fab219;margin-right:5px;vertical-align:0}
-#readout .ok{margin-top:5px;font-size:12px;color:#bfe6c4}
-#table-wrap{position:absolute;inset:0;overflow:auto;display:none;background:var(--page)}
+#readout{position:absolute;left:8px;top:6px;max-width:36%;padding:4px 8px 6px;background:rgba(255,255,255,.9);color:var(--d4-text);pointer-events:none}
+#readout .m{font-size:18px;font-weight:700;line-height:1.2}
+#readout .v{font-size:15px;line-height:1.35;margin-top:2px}
+#readout .v b{font-size:18px}
+#readout .g{font-size:13px;line-height:1.4;margin-top:3px;color:var(--d4-text-muted)}
+#readout .ok{margin-top:5px;font-size:13px;font-weight:600;color:var(--ok-text)}
+#readout .flag{margin-top:5px;font-size:13px;font-weight:600;color:var(--flag-text)}
+#table-wrap{position:absolute;inset:0;overflow:auto;display:none;background:var(--d4-bg)}
 #table-wrap.on{display:block}
-table{border-collapse:collapse;width:100%;font-size:13px}
-caption{text-align:left;font-size:13px;color:var(--ink-2);padding:6px 8px}
-th,td{padding:5px 8px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}
-th:first-child,td:first-child{text-align:left;white-space:normal}
-th{position:sticky;top:0;background:var(--page);color:var(--ink-2);font-weight:600;cursor:pointer;user-select:none}
-td .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
-#timeline{display:flex;align-items:center;gap:10px;padding-top:8px}
-#play{font:inherit;font-size:13px;font-weight:600;border:0;border-radius:8px;background:var(--btn-on);color:var(--btn-on-ink);
-  padding:7px 12px;cursor:pointer;min-width:70px}
-.step{font:inherit;font-size:14px;border:0;border-radius:8px;background:var(--btn);color:var(--ink);padding:6px 10px;cursor:pointer}
-#when{min-width:84px;font-size:14px;font-weight:700;white-space:nowrap}
-#slider{flex:1;min-width:0;accent-color:var(--btn-on)}
-footer{display:flex;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted);padding-top:6px;flex-wrap:wrap}
-footer a{color:inherit}
-#source{flex:1;min-width:0}
-#tip{position:fixed;pointer-events:none;z-index:9;background:var(--tip-bg);border:1px solid var(--tip-edge);border-radius:8px;
-  padding:9px 11px;font-size:12.5px;line-height:1.45;color:var(--ink);box-shadow:0 4px 18px rgba(0,0,0,.25);max-width:290px;display:none}
-#tip b{display:block;font-size:13.5px;margin-bottom:3px}
-#tip .k{color:var(--muted)}
-#tip .note{color:var(--muted);font-size:11.5px;margin-top:4px}
+#table caption{text-align:left;font-size:14px;color:var(--d4-text-muted);padding:6px 10px}
+#table th{cursor:pointer;user-select:none;white-space:normal;vertical-align:bottom}
+#table td:first-child{white-space:normal}
+#table td .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+#timeline{flex-wrap:nowrap;gap:8px 12px}
+#play{min-width:64px;text-align:left}
+#when{min-width:76px;font-size:15px;font-weight:600;white-space:nowrap}
+#slider{flex:1;min-width:0;accent-color:var(--d4-accent);height:32px;margin:0}
+#tip{position:absolute;display:none}
+#tip.on{display:block}
+#tip .k{color:var(--d4-text-muted)}
+.d4-footer{border-top:1px solid var(--d4-grid);padding-top:6px}
+.d4-footer .links{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 16px}
+@container (max-width:900px){
+  #readout .g{display:none}
+}
 @container (max-width:620px){
-  header h1{font-size:18px}
-  header p{font-size:12.5px}
-  #readout{max-width:62%}
-  #readout .g,#readout .ok{display:none}
-  #readout .flag{font-size:11px}
-  #note,.note-probe{font-size:11.5px}
-  header p,#source{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-  #readout .m{font-size:17px}
-  #readout .v{font-size:12.5px}
-  #legend .lbl{display:none}
-  .seg button{padding:6px 9px;font-size:12.5px}
-  #timeline{flex-wrap:wrap;row-gap:6px}
+  #app{padding:16px}
+  #readout{max-width:46%;padding:3px 6px 4px}
+  #readout .g,#readout .more{display:none}
+  #readout .m{font-size:16px}
+  #readout .v{font-size:14px}
+  #legend .lbl,#legend .est{display:none}
+  #legend{flex-wrap:nowrap}
+  #timeline{flex-wrap:wrap;row-gap:4px}
   #slider{flex:1 1 100%;order:5}
 }
 </style>
-<div id="app">
-  <header>
-    <h1 id="title"></h1>
-    <p id="dek"></p>
+<div class="wrap d4-viz" id="app">
+  <header class="page-only">
+    <p class="d4-kicker">The PPI Scuba Diver</p>
+    <p class="caption">Each item's contribution to the 12-month change in PPI final demand, percentage points, monthly.</p>
   </header>
-  <div id="controls">
-    <div class="seg" role="group" aria-label="Display">
-      <button data-mode="scene" aria-pressed="true">Diver</button>
-      <button data-mode="table" aria-pressed="false">Table</button>
-    </div>
+  <div class="top">
     <div id="legend"></div>
+    <div class="d4-controls">
+      <div class="d4-seg" role="radiogroup" aria-label="View">
+        <label><input type="radio" name="mode" value="scene" checked>Diver</label>
+        <label><input type="radio" name="mode" value="table">Table</label>
+      </div>
+    </div>
   </div>
   <div id="stage">
     <canvas id="scene" role="img"></canvas>
     <div id="readout" aria-live="polite"></div>
     <div id="herocap" aria-hidden="true"><div class="t">The PPI Scuba Diver</div><div class="s">Every item in U.S. wholesale prices<br>Built by Data 4 The People</div></div>
     <div id="table-wrap"><table id="table"></table></div>
+    <div class="d4-tooltip" id="tip" role="tooltip"></div>
   </div>
-  <div id="timeline">
-    <button id="play" type="button">Play</button>
-    <button class="step" id="prev" type="button" aria-label="Previous month">&#8249;</button>
-    <button class="step" id="next" type="button" aria-label="Next month">&#8250;</button>
-    <div class="seg" id="speed" role="group" aria-label="Speed">
-      <button data-speed="1" aria-pressed="true">1x</button>
-      <button data-speed="2" aria-pressed="false">2x</button>
-      <button data-speed="4" aria-pressed="false">4x</button>
+  <div class="d4-controls" id="timeline">
+    <button class="d4-button" id="play" type="button">Play</button>
+    <button class="d4-button" id="prev" type="button" aria-label="Previous month">&#8249;</button>
+    <button class="d4-button" id="next" type="button" aria-label="Next month">&#8250;</button>
+    <div class="d4-seg" id="speed" role="radiogroup" aria-label="Speed">
+      <label><input type="radio" name="speed" value="1" checked>1x</label>
+      <label><input type="radio" name="speed" value="2">2x</label>
+      <label><input type="radio" name="speed" value="4">4x</label>
     </div>
     <div id="when"></div>
     <input id="slider" type="range" min="0" max="0" step="1" value="0" aria-label="Month">
   </div>
-  <div id="note" aria-live="polite"></div>
-  <footer>
-    <span id="source"></span>
-    <span id="credit">Built by <a href="https://www.data4thepeople.com" target="_blank" rel="noopener">Data 4 The People</a></span>
-  </footer>
+  <p class="d4-footer" id="footer">
+    <span>Built by <b>Data 4 The People</b>. Source: U.S. Bureau of Labor Statistics. <span id="through"></span></span>
+    <span class="links">
+      <button class="d4-disclose" id="notes-btn" type="button" aria-expanded="false" aria-controls="notes">Notes and disclaimers</button>
+      <a href="https://github.com/Data4ThePeople/PPI_analysis#readme" target="_blank" rel="noopener">How we built this</a>
+    </span>
+  </p>
+  <div class="d4-notes" id="notes" hidden>
+    <p><strong>This month.</strong> <span id="month-note"></span></p>
+    <p><strong>What the chart shows.</strong> <span id="dek"></span></p>
+    <p><strong>Estimated items.</strong> A dashed ring marks an item with no published BLS index in those months. Its contribution and color use its parent category's price change. The gray circle is the part of BLS's change that the items do not add up to.</p>
+    <p><strong>Date axis.</strong> The shaded months are the ones where BLS published its index to one decimal place. A dot marks every month that misses our tie-out test. BLS revises the latest four months.</p>
+    <p><strong>Sources.</strong> <span id="source"></span></p>
+    <p>The space bar plays and pauses. The left and right arrow keys move one month.</p>
+  </div>
 </div>
-<div id="tip" role="tooltip"></div>
 <script>
 const T0 = performance.now();
 const DATA = /*DATA*/{};
 const EMBED = (() => { if (location.hash.includes('embed=0')) return false; if (location.hash.includes('embed=1')) return true;
   try { return window.self !== window.top; } catch (e) { return true; } })();
-if (EMBED) { document.documentElement.setAttribute('data-theme', 'light'); document.body.classList.add('is-embed'); }
+if (EMBED) { document.documentElement.classList.add('embed'); document.body.classList.add('is-embed'); }
 const HERO = location.hash.includes('hero=1');
+if (location.hash.includes('still=1')) document.body.classList.add('is-still');
 const GIF = location.hash.includes('gif=1');      // social GIF frames: scene at normal scale, month readout
 const IG = GIF && location.hash.includes('ig=1'); // Instagram 9:16: everything kept inside the center square, which survives every Instagram crop
 const BAND = IG ? (1 - 9 / 16) / 2 : 0;            // share of height above (and below) that square
@@ -166,12 +158,21 @@ const M = ORDER.map(t => DATA.months[t]);
 const fmt = (v, d = 2) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d);
 const pct1 = v => fmt(v, 1) + '%';
 
-$('#title').textContent = DATA.title;
 $('#dek').textContent = DATA.dek;
 $('#source').textContent = DATA.source;
+$('#through').textContent = `Data through ${M[N - 1].label}.`;
+const FONT = getComputedStyle($('#app')).fontFamily;
+const font = (px, w = 400) => `${w} ${px}px ${FONT}`;
+// Ambient motion (fish, kelp, waves, bubbles) runs only while the months play,
+// and never for readers who ask for reduced motion.
 
 // ---------- color: the item's own 12-month change, fixed bins ----------
-const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const css = n => getComputedStyle($('#app')).getPropertyValue(n).trim();
+// Dark marks on light bubbles, white marks on dark ones.
+function lightFill(hex) {
+  const v = parseInt(hex.slice(1), 16), r = v >> 16, g = v >> 8 & 255, b = v & 255;
+  return 0.299 * r + 0.587 * g + 0.114 * b > 150;
+}
 let RAMP;
 function readRamp() {
   RAMP = { up: [1,2,3,4,5,6].map(k => css('--up-' + k)), dn: [1,2,3,4,5,6].map(k => css('--dn-' + k)),
@@ -187,12 +188,13 @@ function colorFor(yoy) {
 function legend() {
   const s = DATA.color.steps, dn = RAMP.dn.slice().reverse();
   const bar = [...dn, RAMP.mid, ...RAMP.up].map(c => `<span style="background:${c}"></span>`).join('');
-  // swatch j spans [20j, 20j+20); boundaries: 25,10,5,2,1 | 0.5 | mid | 0.5 | 1,2,5,10,25
-  const ticks = [...s.slice().reverse().map((v, j) => [20 * (j + 1), '−' + v]), [130, '0'],
-                 ...s.map((v, j) => [20 * (j + 8), '+' + v])];
-  $('#legend').innerHTML = `<span class="lbl">Color: the item's price change over 12 months, %</span>
-    <span style="position:relative;display:inline-block;padding-bottom:14px"><span class="bar">${bar}</span>${ticks.map(([x, l]) => `<span style="position:absolute;top:14px;left:${x - 12}px;width:24px;text-align:center;font-size:10.5px;color:var(--muted)">${l}</span>`).join('')}</span>
-    <span class="gapkey"><i style="background:transparent;border:1.5px dashed var(--muted)"></i>Estimated: BLS publishes no index, so it uses its parent category's change</span>`;
+  // swatch j spans [18j, 18j+18); boundaries: 25,10,5,2,1 | mid | 1,2,5,10,25 (every other label)
+  const ticks = [[18 * 1, '−25'], [18 * 3, '−5'], [18 * 6.5, '0'], [18 * 10, '+5'], [18 * 12, '+25']];
+  $('#legend').innerHTML = `<span class="lbl">Item's 12-month price change, %:</span>
+    <span class="fell">Fell</span>
+    <span class="ramp"><span class="bar">${bar}</span>${ticks.map(([x, l]) => `<span class="tick" style="left:${x - 12}px">${l}</span>`).join('')}</span>
+    <span class="rose">Rose</span>
+    <span class="est"><i></i><span>Estimated from its parent category</span></span>`;
 }
 
 // ---------- geometry ----------
@@ -202,7 +204,8 @@ function geom() {
   const sky = Math.round(H * 0.07);
   const axisH = 26, floorTop = H - axisH - Math.round(H * 0.07);
   const yTop = sky + Math.round(H * 0.22), yBot = Math.round(H * 0.55);
-  const cx = Math.round(W * 0.5);
+  // On narrow screens the diver sits right of center, leaving room for the month readout.
+  const cx = Math.round(W * (W < 600 && !HERO && !GIF ? 0.64 : 0.5));
   const monthPx = Math.max(46, Math.min(90, W / 13));
   const rMax = Math.min(H * 0.19, W * 0.17);
   return { sky, axisH, floorTop, yTop, yBot, cx, monthPx, rMax,
@@ -314,7 +317,7 @@ function resize() {
     ZOOM.k = Math.min(3, (bot - top) / (dnMax + upMax + 2 * GAP));
     ZOOM.diverY = top + (dnMax + GAP) * ZOOM.k;
   }
-  LAYOUT = new Array(N).fill(null);
+  LAYOUT = new Array(N).fill(null); roBox = null;
   clearTimeout(bgTimer); bgNext = 0; bgTimer = setTimeout(background, 400);
 }
 let bgTimer = 0, bgNext = 0;
@@ -333,7 +336,8 @@ function floorY(wx) {      // gentle seafloor contour in px offset
 const FISH = Array.from({ length: 6 }, (_, i) => ({ y: 0.16 + rnd(i + 1) * 0.36, sp: 0.35 + rnd(i + 9) * 0.4, ph: rnd(i + 3) * 40, s: 0.7 + rnd(i + 5) * 0.5 }));
 
 // ---------- state ----------
-let pos = N - 1, target = N - 1, playing = false, speed = 1, lastT = 0, clock = 0, hover = null, frameHits = [];
+let pos = N - 1, target = N - 1, playing = false, speed = 1, lastT = 0, clock = 10500,   // scenery starts mid-swim (the shark in view)
+    hover = null, frameHits = [];
 const MS_PER_MONTH = 1300;
 const hashMonth = (location.hash.match(/month=(\d{4}-\d{2})/) || [])[1];
 if (hashMonth && ORDER.includes(hashMonth)) pos = target = ORDER.indexOf(hashMonth);
@@ -343,17 +347,15 @@ function curIndex() { return Math.round(pos); }
 // ---------- drawing ----------
 function waterGradient() {
   const g = ctx.createLinearGradient(0, G.sky, 0, H);
-  g.addColorStop(0, '#3f9fc8'); g.addColorStop(0.35, '#1f6e9c'); g.addColorStop(0.7, '#0f3f63'); g.addColorStop(1, '#061e33');
+  g.addColorStop(0, '#eef5fc'); g.addColorStop(0.45, '#dce9f6'); g.addColorStop(1, '#c6dbef');
   return g;
 }
 function drawBackground(scroll, depthNow) {
   // sky and surface
-  const sk = ctx.createLinearGradient(0, 0, 0, G.sky);
-  sk.addColorStop(0, '#cfe8f6'); sk.addColorStop(1, '#a9d6ee');
-  ctx.fillStyle = sk; ctx.fillRect(0, 0, W, G.sky);
+  ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, W, G.sky);
   ctx.fillStyle = waterGradient(); ctx.fillRect(0, G.sky, W, H - G.sky);
   // light rays near the surface
-  ctx.save(); ctx.globalAlpha = 0.07; ctx.fillStyle = '#ffffff';
+  ctx.save(); ctx.globalAlpha = 0.35; ctx.fillStyle = '#ffffff';
   for (let i = 0; i < 5; i++) {
     const x = ((i * 0.23 + 0.05) * W - scroll * 0.15 * G.monthPx) % (W + 200);
     const xx = x < -100 ? x + W + 200 : x;
@@ -361,13 +363,13 @@ function drawBackground(scroll, depthNow) {
   }
   ctx.restore();
   // waves on the surface
-  ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.lineWidth = 1.5; ctx.beginPath();
+  ctx.strokeStyle = 'rgba(11,92,171,.45)'; ctx.lineWidth = 1.5; ctx.beginPath();
   for (let x = 0; x <= W; x += 8) { const y = G.sky + Math.sin((x + scroll * G.monthPx) * 0.03 + clock * 0.0015) * 2; x ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }
   ctx.stroke();
-  // risk: the water darkens as the diver goes deeper (fixed scale)
+  // risk: the water deepens in tone as the diver goes deeper (fixed scale), staying light
   const risk = Math.max(0, Math.min(1, (depthNow - DATA.axis.lo) / (DATA.axis.hi - DATA.axis.lo)));
   const dark = ctx.createRadialGradient(G.cx, depthY(depthNow), 40, G.cx, depthY(depthNow), Math.max(W, H) * 0.8);
-  dark.addColorStop(0, `rgba(2,10,22,${0.05 + risk * 0.15})`); dark.addColorStop(1, `rgba(2,8,18,${0.15 + risk * 0.55})`);
+  dark.addColorStop(0, 'rgba(11,92,171,0)'); dark.addColorStop(1, `rgba(11,92,171,${0.03 + risk * 0.14})`);
   ctx.fillStyle = dark; ctx.fillRect(0, G.sky, W, H - G.sky);
 }
 function drawFish(scroll, depthNow) {
@@ -377,10 +379,10 @@ function drawFish(scroll, depthNow) {
     const y = G.sky + f.y * (H - G.sky) + Math.sin(clock * 0.002 + f.ph) * 4;
     if ((HERO || GIF) && y * ZOOM.k + ZOOM.y < G.sky + 14) continue;      // zoomed out of the water
     ctx.save(); ctx.translate(x, y); ctx.scale(f.s, f.s);
-    ctx.fillStyle = 'rgba(255,214,120,.85)';
+    ctx.fillStyle = 'rgba(154,116,0,.55)';
     ctx.beginPath(); ctx.ellipse(0, 0, 9, 4.5, 0, 0, Math.PI * 2); ctx.fill();
     ctx.beginPath(); ctx.moveTo(-8, 0); ctx.lineTo(-15, -5); ctx.lineTo(-15, 5); ctx.closePath(); ctx.fill();
-    ctx.fillStyle = '#1b2a33'; ctx.beginPath(); ctx.arc(5, -1, 1.1, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#15181c'; ctx.beginPath(); ctx.arc(5, -1, 1.1, 0, Math.PI * 2); ctx.fill();
     ctx.restore();
   }
   // the shark: only when inflation runs high (deep water)
@@ -391,15 +393,15 @@ function drawFish(scroll, depthNow) {
     let x = W + 160 - ph * (W + 320);
     let y = G.yBot + (G.floorTop - G.yBot) * 0.35 + Math.sin(clock * 0.0012) * 6;
     if (HERO || GIF) { x = (0.17 * W - ZOOM.x) / ZOOM.k; y = ((IG ? 0.64 : 0.74) * H - ZOOM.y) / ZOOM.k; }   // hero and GIF: parked lower left on screen
-    ctx.save(); ctx.globalAlpha = 0.75 * a; ctx.translate(x, y); ctx.scale(-1, 1);
-    ctx.fillStyle = '#5c6f7d';
+    ctx.save(); ctx.globalAlpha = 0.8 * a; ctx.translate(x, y); ctx.scale(-1, 1);
+    ctx.fillStyle = '#8a939d';
     ctx.beginPath(); ctx.moveTo(-60, 0); ctx.quadraticCurveTo(-10, -22, 55, -4); ctx.quadraticCurveTo(62, 0, 55, 5);
     ctx.quadraticCurveTo(0, 16, -60, 0); ctx.fill();
     ctx.beginPath(); ctx.moveTo(-8, -14); ctx.lineTo(4, -34); ctx.lineTo(14, -11); ctx.fill();              // dorsal fin
     ctx.beginPath(); ctx.moveTo(-56, 0); ctx.lineTo(-82, -20 + Math.sin(clock * 0.008) * 4); ctx.lineTo(-72, 0); ctx.lineTo(-82, 18 + Math.sin(clock * 0.008) * 4); ctx.fill();
     ctx.beginPath(); ctx.moveTo(10, 6); ctx.lineTo(0, 22); ctx.lineTo(24, 7); ctx.fill();
-    ctx.fillStyle = '#d9e1e6'; ctx.beginPath(); ctx.moveTo(-40, 4); ctx.quadraticCurveTo(10, 14, 52, 4); ctx.quadraticCurveTo(0, 9, -40, 4); ctx.fill();
-    ctx.fillStyle = '#0d1418'; ctx.beginPath(); ctx.arc(40, -3, 1.8, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#f5f6f7'; ctx.beginPath(); ctx.moveTo(-40, 4); ctx.quadraticCurveTo(10, 14, 52, 4); ctx.quadraticCurveTo(0, 9, -40, 4); ctx.fill();
+    ctx.fillStyle = '#15181c'; ctx.beginPath(); ctx.arc(40, -3, 1.8, 0, Math.PI * 2); ctx.fill();
     ctx.restore();
   }
 }
@@ -409,7 +411,7 @@ function drawFloor(scroll) {
   const z = HERO || GIF, x0 = z ? Math.min(0, -ZOOM.x / ZOOM.k) : 0, x1 = z ? Math.max(W, (W - ZOOM.x) / ZOOM.k) : W;
   const yB = z ? Math.max(H, (H - ZOOM.y) / ZOOM.k) : H;
   // sand
-  ctx.fillStyle = '#2a3b3f';
+  ctx.fillStyle = '#e4ded2';
   ctx.beginPath(); ctx.moveTo(x0, yB);
   for (let x = x0; x <= x1 + 8; x += 8) { const wx = (x - G.cx) / G.monthPx + scroll; ctx.lineTo(x, baseY + floorY(wx)); }
   ctx.lineTo(x1 + 8, yB); ctx.closePath(); ctx.fill();
@@ -420,41 +422,52 @@ function drawFloor(scroll) {
     const r = rnd(s + 77);
     if (r < 0.32) {                               // kelp
       const h = 30 + rnd(s + 5) * 55;
-      ctx.strokeStyle = '#2f6b45'; ctx.lineWidth = 3; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(x, y);
+      ctx.strokeStyle = 'rgba(15,138,115,.55)'; ctx.lineWidth = 3; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(x, y);
       for (let k = 1; k <= 6; k++) ctx.lineTo(x + Math.sin(clock * 0.0016 + s + k * 0.7) * k * 1.4, y - h * k / 6);
       ctx.stroke();
     } else if (r < 0.55) {                        // rock
       const w = 10 + rnd(s + 8) * 22;
-      ctx.fillStyle = '#3b4a4e'; ctx.beginPath(); ctx.ellipse(x, y + 2, w, w * 0.55, 0, Math.PI, 0); ctx.fill();
+      ctx.fillStyle = '#c9c2b4'; ctx.beginPath(); ctx.ellipse(x, y + 2, w, w * 0.55, 0, Math.PI, 0); ctx.fill();
     }
   }
 }
 // GIF: the depth scale in screen space, moving past the diver like a gauge.
 function drawGifScale() {
-  ctx.font = '600 13px -apple-system,Helvetica,Arial,sans-serif'; ctx.textBaseline = 'middle'; ctx.textAlign = 'right';
+  ctx.font = font(14, 600); ctx.textBaseline = 'middle'; ctx.textAlign = 'right';
   for (let d = DATA.axis.lo; d <= DATA.axis.hi + 1e-9; d += DATA.axis.step) {
     const y = depthY(d) * ZOOM.k + ZOOM.y;
     if (y < Math.max(G.sky, BAND * H) + 60 || y > H * (1 - BAND) - 8) continue;
-    ctx.strokeStyle = 'rgba(220,235,245,.2)'; ctx.setLineDash([4, 6]); ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W * (IG ? 0.95 : 1) - 46, y); ctx.stroke(); ctx.setLineDash([]);
-    ctx.fillStyle = 'rgba(230,240,248,.9)'; ctx.fillText((d < 0 ? '−' : '') + Math.abs(d) + '%', W * (IG ? 0.95 : 1) - 10, y);
+    ctx.strokeStyle = 'rgba(11,92,171,.22)'; ctx.setLineDash([4, 6]); ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W * (IG ? 0.95 : 1) - 46, y); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = '#555d67'; ctx.fillText((d < 0 ? '−' : '') + Math.abs(d) + '%', W * (IG ? 0.95 : 1) - 10, y);
   }
 }
 function drawGifCaption() {
-  ctx.font = '12px -apple-system,Helvetica,Arial,sans-serif'; ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
-  ctx.fillStyle = 'rgba(230,240,248,.85)'; ctx.fillText('Deeper = more inflation', W * (IG ? 0.95 : 1) - 10, H * (1 - BAND) - 14);
+  ctx.font = font(13); ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+  ctx.fillStyle = '#555d67'; ctx.fillText('Deeper = more inflation', W * (IG ? 0.95 : 1) - 10, H * (1 - BAND) - 14);
 }
 function drawAxes(scroll, mi) {
   // depth scale on the left: fixed for every month
-  ctx.font = '11px -apple-system,Helvetica,Arial,sans-serif'; ctx.textBaseline = 'middle';
+  const narrow = W < 600, tick = narrow ? 13 : 14;
+  ctx.font = font(tick); ctx.textBaseline = 'middle';
   for (let d = DATA.axis.lo; d <= DATA.axis.hi + 1e-9; d += DATA.axis.step) {
     const y = depthY(d);
-    ctx.strokeStyle = 'rgba(220,235,245,.16)'; ctx.setLineDash([3, 5]); ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W - 40, y); ctx.stroke(); ctx.setLineDash([]);
-    ctx.fillStyle = 'rgba(230,240,248,.85)'; ctx.textAlign = 'right'; ctx.fillText((d < 0 ? '−' : '') + Math.abs(d) + '%', W - 8, y);
+    ctx.strokeStyle = 'rgba(11,92,171,.18)'; ctx.setLineDash([3, 5]); ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W - 44, y); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = '#555d67'; ctx.textAlign = 'right'; ctx.fillText((d < 0 ? '−' : '') + Math.abs(d) + '%', W - 8, y);
   }
-  ctx.textAlign = 'right'; ctx.fillStyle = 'rgba(230,240,248,.7)';
-  ctx.fillText('PPI, 12-month change (deeper = more inflation)', W - 8, G.yTop - 18);   // above the scale, clear of the label boxes
+  ctx.textAlign = 'right'; ctx.fillStyle = '#555d67';
+  if (W < 900) {                                  // smaller frames: one line low on the right, clear of the cards
+    const tw = ctx.measureText('Deeper = more inflation').width, ty = H - G.axisH - 30;
+    ctx.fillStyle = 'rgba(255,255,255,.85)'; ctx.fillRect(W - 14 - tw, ty - 10, tw + 10, 20);
+    ctx.fillStyle = '#555d67'; ctx.fillText('Deeper = more inflation', W - 8, ty);
+    G.title = null;
+  } else {                                        // two short lines above the scale; label cards keep clear of them
+    const a = 'PPI, 12-month change', b = 'Deeper = more inflation';
+    ctx.fillText(a, W - 8, G.yTop - 38); ctx.fillText(b, W - 8, G.yTop - 20);
+    const tw = Math.max(ctx.measureText(a).width, ctx.measureText(b).width);
+    G.title = { x0: W - 8 - tw - 6, x1: W, y0: G.yTop - 50, y1: G.yTop - 10 };
+  }
   // trail: the diver's path through past months (real values only, at month points)
-  ctx.strokeStyle = 'rgba(255,255,255,.45)'; ctx.lineWidth = 2; ctx.beginPath();
+  ctx.strokeStyle = 'rgba(11,92,171,.5)'; ctx.lineWidth = 2; ctx.beginPath();
   let started = false;
   for (let i = 0; i <= mi; i++) {
     const x = G.cx + (i - scroll) * G.monthPx; if (x < -20) continue;
@@ -464,38 +477,40 @@ function drawAxes(scroll, mi) {
   ctx.stroke();
   // date axis at the bottom: months scroll past under the diver
   const y0 = H - G.axisH;
-  ctx.fillStyle = 'rgba(4,16,28,.82)'; ctx.fillRect(0, y0, W, G.axisH);
+  ctx.fillStyle = '#ffffff'; ctx.fillRect(0, y0, W, G.axisH);
+  ctx.strokeStyle = '#dde1e5'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(0, y0 + 0.5); ctx.lineTo(W, y0 + 0.5); ctx.stroke();
   const lastRough = M.reduce((k, m, i) => m.precise ? k : i, -1);
   if (lastRough >= 0) {
     const xa = G.cx + (0 - scroll) * G.monthPx - G.monthPx / 2, xb = G.cx + (lastRough - scroll) * G.monthPx + G.monthPx / 2;
     if (xb > 0 && xa < W) {
-      ctx.fillStyle = 'rgba(250,178,25,.16)'; ctx.fillRect(Math.max(0, xa), y0, Math.min(W, xb) - Math.max(0, xa), G.axisH);
-      ctx.strokeStyle = 'rgba(250,178,25,.8)'; ctx.beginPath(); ctx.moveTo(xb, y0 - 30); ctx.lineTo(xb, H); ctx.stroke();
-      ctx.font = '600 11px -apple-system,Helvetica,Arial,sans-serif'; ctx.textBaseline = 'middle';
-      ctx.fillStyle = '#fab219'; ctx.textAlign = 'right';
-      if (xb > 260) ctx.fillText('\u2190 BLS index rounded to 1 decimal', xb - 6, y0 - 12);
+      ctx.fillStyle = 'rgba(154,116,0,.10)'; ctx.fillRect(Math.max(0, xa), y0, Math.min(W, xb) - Math.max(0, xa), G.axisH);
+      ctx.strokeStyle = '#9a7400'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(xb, y0 - 30); ctx.lineTo(xb, H); ctx.stroke();
+      ctx.font = font(13, 600); ctx.textBaseline = 'middle';
+      ctx.fillStyle = '#876600'; ctx.textAlign = 'right';
+      if (xb > 300) ctx.fillText('\u2190 BLS index rounded to 1 decimal', xb - 6, y0 - 12);
       ctx.textAlign = 'left';
-      if (xb < W - 220) ctx.fillText('3 decimals \u2192', xb + 6, y0 - 12);
-      ctx.font = '11px -apple-system,Helvetica,Arial,sans-serif';
+      if (xb < W - 240) ctx.fillText('3 decimals \u2192', xb + 6, y0 - 12);
+      ctx.font = font(tick);
     }
   }
   for (let i = 0; i < N; i++) {
     if (M[i].pass) continue;
     const x = G.cx + (i - scroll) * G.monthPx; if (x < -10 || x > W + 10) continue;
-    ctx.fillStyle = '#fab219'; ctx.beginPath(); ctx.arc(x, y0 + 3, 2.2, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#9a7400'; ctx.beginPath(); ctx.arc(x, y0 + 4, 2.5, 0, Math.PI * 2); ctx.fill();
   }
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   for (let i = 0; i < N; i++) {
     const x = G.cx + (i - scroll) * G.monthPx; if (x < -40 || x > W + 40) continue;
     const isJan = ORDER[i].endsWith('-01');
-    ctx.strokeStyle = 'rgba(220,235,245,.5)'; ctx.beginPath(); ctx.moveTo(x, y0); ctx.lineTo(x, y0 + (isJan ? 7 : 4)); ctx.stroke();
+    ctx.strokeStyle = '#c5ccd3'; ctx.beginPath(); ctx.moveTo(x, y0); ctx.lineTo(x, y0 + (isJan ? 7 : 4)); ctx.stroke();
     if (i === curIndex()) continue;
     if (isJan || G.monthPx > 70) {
-      ctx.fillStyle = isJan ? 'rgba(235,242,248,.9)' : 'rgba(200,215,228,.7)';
+      ctx.fillStyle = '#555d67';
       ctx.fillText(isJan ? ORDER[i].slice(0, 4) : M[i].short.slice(0, 3), x, y0 + 16);
     }
   }
-  ctx.fillStyle = '#ffffff'; ctx.font = '600 12px -apple-system,Helvetica,Arial,sans-serif';
+  ctx.fillStyle = '#ffffff'; ctx.fillRect(G.cx - 44, y0 + 6, 88, G.axisH - 6);
+  ctx.fillStyle = '#15181c'; ctx.font = font(tick, 700);
   ctx.fillText(M[curIndex()].short, G.cx, y0 + 15);
   ctx.beginPath(); ctx.moveTo(G.cx - 5, y0); ctx.lineTo(G.cx + 5, y0); ctx.lineTo(G.cx, y0 + 5); ctx.closePath(); ctx.fill();
 }
@@ -503,7 +518,7 @@ function drawDiver(x, y) {
   const kick = REDUCED ? 0 : Math.sin(clock * 0.008);
   ctx.save(); ctx.translate(x, y);
   // bubbles
-  ctx.strokeStyle = 'rgba(255,255,255,.6)'; ctx.lineWidth = 1;
+  ctx.strokeStyle = 'rgba(11,92,171,.45)'; ctx.lineWidth = 1;
   for (let b = 0; b < 4; b++) {
     const t = ((clock * 0.0006 + b * 0.25) % 1);
     ctx.beginPath(); ctx.arc(26 + Math.sin(t * 9 + b) * 3, -14 - t * 60, 2 + b * 0.6, 0, Math.PI * 2); ctx.stroke();
@@ -530,9 +545,9 @@ function drawDiver(x, y) {
   ctx.strokeStyle = '#f2b632'; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.ellipse(26.5, -3, 3.8, 3.3, 0, 0, Math.PI * 2); ctx.stroke();
   ctx.restore();
 }
-function anchorGlyph(x, y, r) {
+function anchorGlyph(x, y, r, lt) {
   const s = r * 0.55;
-  ctx.save(); ctx.translate(x, y); ctx.strokeStyle = 'rgba(255,255,255,.9)'; ctx.lineWidth = Math.max(1.2, r * 0.09); ctx.lineCap = 'round';
+  ctx.save(); ctx.translate(x, y); ctx.strokeStyle = lt ? 'rgba(21,24,28,.7)' : 'rgba(255,255,255,.9)'; ctx.lineWidth = Math.max(1.2, r * 0.09); ctx.lineCap = 'round';
   ctx.beginPath(); ctx.arc(0, -s * 0.78, s * 0.2, 0, Math.PI * 2); ctx.stroke();
   ctx.beginPath(); ctx.moveTo(0, -s * 0.58); ctx.lineTo(0, s * 0.85); ctx.stroke();
   ctx.beginPath(); ctx.moveTo(-s * 0.4, -s * 0.3); ctx.lineTo(s * 0.4, -s * 0.3); ctx.stroke();
@@ -556,7 +571,7 @@ function drawClusters(dx, dy) {
     const cy = lerp(sgn > 0 ? offA + (A.top + A.bot) / 2 : offA + (A.top + A.bot) / 2, offB + (B.top + B.bot) / 2, f);
     // tethers from the diver's belt to the cluster
     if (circles.length) {
-      ctx.strokeStyle = 'rgba(235,240,245,.55)'; ctx.lineWidth = 1.2;
+      ctx.strokeStyle = 'rgba(85,93,103,.45)'; ctx.lineWidth = 1.2;
       const tops = circles.filter(c => c.r > 3).sort((a, b) => b.r - a.r).slice(0, 5);
       for (const c of tops) { ctx.beginPath(); ctx.moveTo(dx - 2, dy + sgn * 6); ctx.lineTo(dx + c.x, dy + c.y - sgn * c.r * 0.9); ctx.stroke(); }
     }
@@ -567,19 +582,20 @@ function drawClusters(dx, dy) {
       const row = c.i >= 0 ? m.r[c.i] : null;
       const src = c.i >= 0 ? (row || M[i0].r[c.i] || M[i1].r[c.i]) : null;
       const yoy = src ? src[0] : null, est = src && (src[4] & 8);
-      ctx.fillStyle = c.i < 0 ? RAMP.gap : colorFor(yoy);
+      const fill = c.i < 0 ? RAMP.gap : colorFor(yoy), lt = lightFill(fill);
+      ctx.fillStyle = fill;
       ctx.beginPath(); ctx.arc(X, Y, c.r, 0, Math.PI * 2); ctx.fill();
       const hov = hover && hover.i === c.i && hover.side === side, warn = c.i < 0 && !m.pass;
-      ctx.strokeStyle = hov ? '#ffffff' : warn ? '#fab219' : 'rgba(8,24,40,.55)';
+      ctx.strokeStyle = hov ? '#15181c' : warn ? '#9a7400' : 'rgba(21,24,28,.32)';
       ctx.lineWidth = hov ? 2 : warn ? 2.5 : 0.8; ctx.stroke();
       if (est && !hov && c.r > 4) {                   // estimated change: dashed ring
-        ctx.setLineDash([3, 2.5]); ctx.strokeStyle = 'rgba(255,255,255,.9)'; ctx.lineWidth = 1.3;
+        ctx.setLineDash([3, 2.5]); ctx.strokeStyle = lt ? 'rgba(21,24,28,.75)' : 'rgba(255,255,255,.9)'; ctx.lineWidth = 1.3;
         ctx.beginPath(); ctx.arc(X, Y, Math.max(2, c.r - 2), 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
       }
-      if (sgn > 0 && c.r > 11 && c.i >= 0) anchorGlyph(X, Y, c.r);
+      if (sgn > 0 && c.r > 11 && c.i >= 0) anchorGlyph(X, Y, c.r, lt);
       if (sgn < 0 && c.r > 6) {                       // buoy highlight
-        ctx.fillStyle = 'rgba(255,255,255,.55)'; ctx.beginPath(); ctx.arc(X - c.r * 0.35, Y - c.r * 0.35, c.r * 0.22, 0, Math.PI * 2); ctx.fill();
-        ctx.strokeStyle = 'rgba(255,255,255,.75)'; ctx.lineWidth = Math.max(1, c.r * 0.12);
+        ctx.fillStyle = 'rgba(255,255,255,.6)'; ctx.beginPath(); ctx.arc(X - c.r * 0.35, Y - c.r * 0.35, c.r * 0.22, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = lt ? 'rgba(21,24,28,.35)' : 'rgba(255,255,255,.75)'; ctx.lineWidth = Math.max(1, c.r * 0.12);
         ctx.beginPath(); ctx.arc(X, Y, c.r * 0.62, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke();
       }
       frameHits.push({ side, i: c.i, x: X, y: Y, r: Math.max(c.r, 3) });
@@ -590,33 +606,59 @@ function drawClusters(dx, dy) {
   }
   if (!HERO) drawLabels(labels, dx, mi);
 }
+// The month readout (HTML over the canvas), in canvas pixels; label cards keep clear of it.
+let roBox = null;
+function readoutBox() {
+  if (roBox === null) {
+    const ro = $('#readout'), sr = cv.getBoundingClientRect(), r = ro.getBoundingClientRect();
+    roBox = ro.style.display === 'none' || !r.width ? false : { x0: r.left - sr.left - 6, x1: r.right - sr.left + 6, y0: r.top - sr.top - 6, y1: r.bottom - sr.top + 6 };
+  }
+  return roBox || null;
+}
 function drawLabels(groups, dx, mi) {
-  ctx.font = '12px -apple-system,Helvetica,Arial,sans-serif'; ctx.textBaseline = 'middle';
+  ctx.textBaseline = 'middle';
   for (const g of groups) {
     const lines = g.items.map(i => [ITEMS[i][0], fmt(M[mi].r[i][1]) + ' pts']);
-    const lh = 16, h = lines.length * lh + 22;
-    let x = dx + g.R + 24, y = g.cy - h / 2;
-    const w = Math.min(250, Math.max(...lines.map(l => ctx.measureText(l[0]).width)) + 66);
-    if (x + w > W - 8) x = Math.max(8, dx - g.R - 24 - w);
-    y = Math.max(G.sky + 4, Math.min(H - G.axisH - h - 4, y));
-    ctx.fillStyle = 'rgba(4,18,32,.62)'; roundRect(x, y, w, h, 7); ctx.fill();
-    ctx.fillStyle = '#c9d8e4'; ctx.font = '600 11px -apple-system,Helvetica,Arial,sans-serif';
-    ctx.textAlign = 'left'; ctx.fillText(g.sgn > 0 ? 'Biggest anchors (pushed up)' : 'Biggest floats (pulled down)', x + 9, y + 11);
-    ctx.font = '12px -apple-system,Helvetica,Arial,sans-serif';
+    const lh = 19, h = lines.length * lh + 30;
+    ctx.font = font(14);
+    const w0 = Math.min(300, Math.max(...lines.map(l => ctx.measureText(l[0]).width)) + 104);
+    const clampY = v => Math.max(G.sky + 4, Math.min(H - G.axisH - h - 4, v));
+    const hitR = (r, bx, by, bw) => r && bx + bw > r.x0 && bx < r.x1 && by + h > r.y0 && by < r.y1;
+    const ok = (bx, by, bw) => bw >= 190 && !hitR(G.title, bx, by, bw) && !hitR(readoutBox(), bx, by, bw);
+    // Right of the cluster, else left of it, narrowing the card (names shorten)
+    // to the room beside the cluster, clear of the scale labels, the scale title
+    // and the month readout.
+    const xr = dx + g.R + 24, wr = Math.min(w0, W - 48 - xr), wl = Math.min(w0, dx - g.R - 24 - 4);
+    let y = clampY(g.cy - h / 2), x = xr, w = wr;
+    if (!ok(xr, y, wr)) {
+      if (ok(dx - g.R - 24 - wl, y, wl)) { x = dx - g.R - 24 - wl; w = wl; }
+      else if (wr >= 190) {                       // right side, moved up or down until it is clear
+        w = wr; const y0 = y;
+        search: for (let t = 1; t <= 40; t++) for (const d of [8 * t, -8 * t]) { const yy = clampY(y0 + d); if (ok(x, yy, w)) { y = yy; break search; } }
+      }
+      else { w = Math.max(wl, 190); x = Math.max(4, dx - g.R - 24 - w); }
+    }
+    ctx.fillStyle = 'rgba(255,255,255,.94)'; ctx.fillRect(x, y, w, h);
+    ctx.strokeStyle = '#c5ccd3'; ctx.lineWidth = 1; ctx.strokeRect(x + 0.5, y + 0.5, w - 1, h - 1);
+    ctx.fillStyle = g.sgn > 0 ? '#b85000' : '#0b5cab'; ctx.font = font(14, 600);
+    ctx.textAlign = 'left'; ctx.fillText(g.sgn > 0 ? 'Biggest anchors (pushed up)' : 'Biggest floats (pulled down)', x + 10, y + 14);
+    ctx.font = font(14);
     lines.forEach((l, k) => {
-      const yy = y + 26 + k * lh;
-      let name = l[0]; const maxw = w - 18 - ctx.measureText(l[1]).width - 10;
+      const yy = y + 34 + k * lh;
+      let name = l[0]; const maxw = w - 20 - ctx.measureText(l[1]).width - 12;
       while (ctx.measureText(name).width > maxw && name.length > 4) name = name.slice(0, -2);
       if (name !== l[0]) name = name.trimEnd() + '…';
-      ctx.fillStyle = '#f2f6fa'; ctx.textAlign = 'left'; ctx.fillText(name, x + 9, yy);
-      ctx.textAlign = 'right'; ctx.fillText(l[1], x + w - 9, yy);
+      ctx.fillStyle = '#15181c'; ctx.textAlign = 'left'; ctx.fillText(name, x + 10, yy);
+      ctx.textAlign = 'right'; ctx.fillText(l[1], x + w - 10, yy);
     });
   }
 }
 function roundRect(x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
 
 function frame(ts) {
-  const dt = lastT ? Math.min(100, ts - lastT) : 16; lastT = ts; clock += dt;
+  const dt = lastT ? Math.min(100, ts - lastT) : 16; lastT = ts;
+  if ((playing || pos !== target) && !REDUCED) clock += dt;     // scenery moves only with the months
+  if (REDUCED && !playing) pos = target;
   if (playing) {
     target = Math.min(N - 1, pos + dt * speed / MS_PER_MONTH);
     pos = target;
@@ -669,25 +711,11 @@ function noteHtml(mi) {
   const ix = (v, ym) => v.toFixed(ym >= '2021-07' ? 3 : 1);
   return m.pass
     ? `<b>${m.label} passes our tie-out.</b> The items add up to BLS's 12-month change within 0.05 points (gap ${fmt(m.gap, 3)}), BLS published both index values to three decimals, and ${m.filled.toFixed(1)}% of final demand weight was estimated from parent categories.`
-    : `<span class="mark"></span><b>${m.label} misses our tie-out.</b> ${m.precise ? 'The gap is over 0.05 points.'
+    : `<b>${m.label} misses our tie-out.</b> ${m.precise ? 'The gap is over 0.05 points.'
        : Math.abs(m.gap) <= 0.05
          ? `The items land within 0.05 points, but BLS published the index for ${m.base} to one decimal (${ix(m.fdB, b)}), so the headline is rounded and a close match can be luck.`
          : 'Before July 2021 BLS published its indexes to one decimal, so the headline itself is rounded and the items cannot match it closely.'}${
        Math.abs(m.gap) > m.round_max ? ` This miss (${Math.abs(m.gap).toFixed(3)} points) is larger than rounding of BLS's headline index can cause this month (at most ${m.round_max.toFixed(3)}). The rest likely comes from items with no published index, plus rounding in the item indexes: ${m.filled.toFixed(1)}% of final demand weight was estimated from parent categories.` : ''}`;
-}
-let noteW = -1;
-function sizeNote() {
-  const el = $('#note'), w = Math.round(el.getBoundingClientRect().width);
-  if (w === noteW || !w) return; noteW = w;
-  const probe = el.cloneNode(false);
-  probe.removeAttribute('id'); probe.removeAttribute('aria-live');
-  probe.className = 'note-probe';
-  probe.style.cssText = `position:absolute;visibility:hidden;left:-9999px;top:0;width:${w}px;height:auto;min-height:0`;
-  el.parentNode.appendChild(probe);
-  let hmax = 0;
-  for (let k = 0; k < M.length; k++) { probe.innerHTML = noteHtml(k); hmax = Math.max(hmax, probe.offsetHeight); }
-  probe.remove();
-  el.style.height = hmax + 'px';
 }
 let lastReadout = -1;
 function updateReadout() {
@@ -696,9 +724,10 @@ function updateReadout() {
   const ix = (v, ym) => v.toFixed(ym >= '2021-07' ? 3 : 1);
   const r1 = Math.round(m.sum * 10) / 10;
   const work = `BLS index ${ix(m.fdT, t)} vs ${ix(m.fdB, b)} a year earlier = ${fmt(m.pub, 3)}%. Items add up to ${fmt(m.sum, 3)}. Rounded: BLS ${pct1(m.pub)}, items ${pct1(r1)}.`;
-  const flag = m.pass ? `<div class="ok">\u2713 Passes our tie-out (gap within 0.05 points).</div>`
-    : `<div class="flag">\u26A0 Misses our tie-out (see the note below)</div>`;
-  $('#note').innerHTML = noteHtml(mi);
+  const flag = m.pass ? `<div class="ok">\u2713 Passes our tie-out<span class="more"> (gap within 0.05 points)</span></div>`
+    : `<div class="flag">\u26A0 Misses our tie-out<span class="more"> (see Notes and disclaimers)</span></div>`;
+  $('#month-note').innerHTML = noteHtml(mi);
+  roBox = null;
   $('#readout').innerHTML = `<div class="m">${m.label}</div>
     <div class="v">Final demand prices: <b>${pct1(m.pub)}</b> from ${m.base}</div>
     <div class="g">${work}${m.prelim ? ' Preliminary: BLS revises the last four months.' : ''}</div>${flag}`;
@@ -742,34 +771,42 @@ function priceNote(row) {
   if (p && f & 1) parts.push(`BLS publishes this item's index for only part of these months. For the rest, it uses the change for ${p}.`);
   else if (p && f & 8) parts.push(`BLS does not publish this item's index for these months. It uses the change for ${p}, so this change is an estimate.`);
   else if (p) parts.push(`BLS skips this item's December index, which the weights need, so its contribution uses the change for ${p}.`);
-  return parts.length ? `<div class="note">${parts.join(' ')}</div>` : '';
+  return parts.length ? `<div class="d4-note">${parts.join(' ')}</div>` : '';
 }
-const tip = $('#tip');
-cv.addEventListener('mousemove', e => {
+const tip = $('#tip'), stage = $('#stage');
+function hideTip() { hover = null; tip.classList.remove('on'); }
+function pointAt(e) {
   const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+  const pad = e.pointerType === 'touch' ? 8 : 2;     // a hit area a little larger than the mark
   let hit = null;
-  for (let k = frameHits.length - 1; k >= 0; k--) { const h = frameHits[k]; if ((h.x - x) ** 2 + (h.y - y) ** 2 <= h.r * h.r) { hit = h; break; } }
+  for (let k = frameHits.length - 1; k >= 0; k--) { const h = frameHits[k]; if ((h.x - x) ** 2 + (h.y - y) ** 2 <= (h.r + pad) ** 2) { hit = h; break; } }
   hover = hit;
-  if (!hit) { tip.style.display = 'none'; return; }
+  if (!hit) { tip.classList.remove('on'); return; }
   const m = M[curIndex()];
   if (hit.i < 0) {
     tip.innerHTML = `<b>Not explained by the items</b><span class="k">Part of the 12-month change:</span> ${fmt(m.gap, 3)} points
-      <div class="note">The items add up to ${fmt(m.sum)} points; BLS's index gives ${fmt(m.pub)}. The difference comes from items whose prices BLS does not publish, which are estimated from their parent category, and from rounding.</div>`;
+      <div class="d4-note">The items add up to ${fmt(m.sum)} points; BLS's index gives ${fmt(m.pub)}. The difference comes from items whose prices BLS does not publish, which are estimated from their parent category, and from rounding.</div>`;
   } else {
     const row = m.r[hit.i], it = ITEMS[hit.i];
-    if (!row) { tip.style.display = 'none'; return; }
+    if (!row) { tip.classList.remove('on'); return; }
     tip.innerHTML = `<b>${it[1]}</b><span class="k">${it[3]}</span><br>
-      <span class="k">Added to the 12-month change:</span> ${fmt(row[1], 3)} points<br>
+      <span class="k">Added to the 12-month change:</span> <b style="display:inline">${fmt(row[1], 3)} points</b><br>
       <span class="k">${priceLabel(row)}:</span> ${row[0] == null ? 'n/a' : pct1(row[0])}<br>
       <span class="k">Weight:</span> ${row[2].toFixed(3)}% of final demand
       ${priceNote(row)}`;
   }
-  tip.style.display = 'block';
-  const tw = tip.offsetWidth, th = tip.offsetHeight;
-  tip.style.left = Math.min(innerWidth - tw - 8, e.clientX + 14) + 'px';
-  tip.style.top = Math.min(innerHeight - th - 8, e.clientY + 14) + 'px';
-});
-cv.addEventListener('mouseleave', () => { hover = null; tip.style.display = 'none'; });
+  tip.classList.add('on');
+  // Beside the pointer, flipped at the right and bottom edges, held inside the stage.
+  const sw = stage.clientWidth, sh = stage.clientHeight, tw = tip.offsetWidth, th = tip.offsetHeight;
+  let left = x + 14; if (left + tw > sw - 4) left = x - tw - 14;
+  let top = y + 14; if (top + th > sh - 4) top = y - th - 14;
+  tip.style.left = Math.max(4, Math.min(left, sw - tw - 4)) + 'px';
+  tip.style.top = Math.max(4, Math.min(top, sh - th - 4)) + 'px';
+}
+cv.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') pointAt(e); });
+cv.addEventListener('pointerdown', pointAt);                  // a tap shows the item
+cv.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') hideTip(); });
+document.addEventListener('pointerdown', e => { if (e.target !== cv) hideTip(); });
 
 // ---------- controls ----------
 function setPlaying(p) {
@@ -779,33 +816,50 @@ function setPlaying(p) {
 $('#play').onclick = () => setPlaying(!playing);
 $('#prev').onclick = () => { setPlaying(false); target = Math.max(0, Math.round(pos) - 1); };
 $('#next').onclick = () => { setPlaying(false); target = Math.min(N - 1, Math.round(pos) + 1); };
-document.querySelectorAll('#speed button').forEach(b => b.onclick = () => {
-  speed = +b.dataset.speed; document.querySelectorAll('#speed button').forEach(x => x.setAttribute('aria-pressed', x === b));
-});
+document.querySelectorAll('input[name=speed]').forEach(r => r.onchange = () => { speed = +r.value; });
 const slider = $('#slider'); slider.max = N - 1;
 slider.oninput = () => { setPlaying(false); target = +slider.value; };
-document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => {
-  const t = b.dataset.mode === 'table';
-  document.querySelectorAll('[data-mode]').forEach(x => x.setAttribute('aria-pressed', x === b));
+function setMode(t) {
   $('#table-wrap').classList.toggle('on', t); $('#readout').style.display = t ? 'none' : '';
-  if (t) table();
-});
+  hideTip(); if (t) table();
+}
+document.querySelectorAll('input[name=mode]').forEach(r => r.onchange = () => setMode(r.value === 'table'));
+
+// Notes and disclaimers: closed by default; in the frame they open over the chart.
+const notesBtn = $('#notes-btn'), notes = $('#notes'), footer = $('#footer');
+function setNotes(open) {
+  notesBtn.setAttribute('aria-expanded', String(open));
+  notes.hidden = !open;
+  if (open && EMBED) {
+    const aR = $('#app').getBoundingClientRect(), fR = footer.getBoundingClientRect();
+    notes.style.setProperty('--d4-notes-bottom', Math.ceil(aR.bottom - fR.top + 4) + 'px');
+    notes.scrollTop = 0;
+  }
+}
+notesBtn.addEventListener('click', () => setNotes(notes.hidden));
+
 document.addEventListener('keydown', e => {
-  if (e.target.closest && e.target.closest('input,th')) return;
+  if (e.key === 'Escape') { hideTip(); if (!notes.hidden) { setNotes(false); notesBtn.focus(); } return; }
+  if (e.target.closest && e.target.closest('input,th,button,a,select')) return;
   if (e.key === ' ') { e.preventDefault(); setPlaying(!playing); }
   if (e.key === 'ArrowLeft') $('#prev').click();
   if (e.key === 'ArrowRight') $('#next').click();
 });
 
+// Address state: ?month=2026-11 or #month=2026-11 (the hash form is kept for old links), ?view=table.
+try {
+  const q = new URLSearchParams(location.search);
+  const qm = q.get('month'); if (qm && ORDER.includes(qm)) pos = target = ORDER.indexOf(qm);
+  if (q.get('view') === 'table') { document.querySelector('input[name=mode][value=table]').checked = true; }
+} catch (e) {}
+
 readRamp(); legend(); resize();
 let lastSize = '';
-sizeNote();
-new ResizeObserver(sizeNote).observe($('#app'));
 new ResizeObserver(() => {
-  const r = $('#stage').getBoundingClientRect(), k = Math.round(r.width) + 'x' + Math.round(r.height);
+  const r = stage.getBoundingClientRect(), k = Math.round(r.width) + 'x' + Math.round(r.height);
   if (k !== lastSize) { lastSize = k; resize(); }
-}).observe($('#stage'));
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { readRamp(); legend(); lastReadout = -1; });
+}).observe(stage);
+if (document.querySelector('input[name=mode][value=table]').checked) setMode(true);
 requestAnimationFrame(frame);
 document.body.setAttribute('data-ready', '1');
 document.body.setAttribute('data-ms', Math.round(performance.now() - T0));

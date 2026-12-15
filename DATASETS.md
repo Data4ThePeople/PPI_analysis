@@ -228,7 +228,7 @@ estimated). The bound covers only the headline index; the item indexes were
 also rounded to one decimal in those years, which adds to the gap on the
 items side, so we attribute the excess to estimated items and item rounding
 together, not to either alone. The date axis shades the one-decimal
-months and marks every flagged month with an amber dot.
+months and marks every flagged month with a dot.
 
 ## What some PPI items measure (for the takeaways posts)
 
