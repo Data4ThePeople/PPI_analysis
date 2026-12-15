@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2d
+Step: 2e
 Since: 2026-12-15
 
 ## Steps
@@ -176,3 +176,4 @@ None.
 - 2026-12-15 Step 2d confirmed again by Eric.
 - 2026-12-15 Back to 2d (Eric): tractor moved just past November so the end of the line shows; alt text updated.
 - 2026-12-15 Step 2d confirmed by Eric (tractor moved).
+- 2026-12-15 Step 2e opened: meta title (50), description (152), 8 keywords; Article schema checked (same fields as October); FAQ question on machinery wholesaling proposed.
