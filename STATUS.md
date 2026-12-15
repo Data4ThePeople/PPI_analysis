@@ -17,6 +17,7 @@ Since: 2026-12-15
 | 2a | Draft with brackets resolved | 2026-12-15 | Claude-drafted at Eric's request; refinery utilization chart (03b) and EIA diesel 'our view' in gasoline; BLS 2015 quote in margins; #6 tractor example and what-if chart 07 (April 2027 largest pull); tie-out 0 differences in 1052 checks; publish December 16, 2026, 6:30 a.m. EST proposed |
 | 2b | Eric's edit, Claude's look-over | 2026-12-15 | Eric's opening on machinery margins vs. what people feel as inflation; edits 1-17 accepted (margins history chart 05b, CPI gasoline 'last week', diesel stocks and inventory viz link, DAT trucking paragraph restored, machinery wording); independent tie-out of new work resolved; charts on the December 15 palette; diver pause fix, embed v=20261215c; publish December 16, 2026, 6:30 a.m. EST |
 | 2c | Slice markup | 2026-12-15 | 101 slices; 9 chart images; 5px spacer under each section heading; diver embed 780px with ?v=20261215c; divider before the extras; 7 FAQ entries |
+| 2d | Hero 1680x1080 + alt text | 2026-12-15 | machinery and vehicle wholesaling margin index (May 2019-Nov 2026) as a farm hill, red tractor parked level at November 2026, peak 159.8 April 2026 and 127.7 labeled, title 'fell 20% from their April peak' (scripts/hero_november.py); alt 456 characters; hero check ok |
 
 ## Previous post: ppi-october-2026 (complete 2026-11-16)
 
@@ -169,3 +170,4 @@ None.
 - 2026-12-15 2d draft: tractor-on-a-hill hero from WPU571103 (scripts/hero_november.py), hero_alt 456 characters; hero check ok; waiting for Eric's reaction.
 - 2026-12-15 2d: hill now ends at November (Eric); tractor moved into the field, off the data line; alt text updated (462 characters); hero check ok.
 - 2026-12-15 2d: reverted to the first hero (tractor parked level at November, flat ground after), at Eric's request.
+- 2026-12-15 Step 2d confirmed by Eric.
