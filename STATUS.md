@@ -18,6 +18,7 @@ Since: 2026-12-15
 | 2b | Eric's edit, Claude's look-over | 2026-12-15 | Eric's opening on machinery margins vs. what people feel as inflation; edits 1-17 accepted (margins history chart 05b, CPI gasoline 'last week', diesel stocks and inventory viz link, DAT trucking paragraph restored, machinery wording); independent tie-out of new work resolved; charts on the December 15 palette; diver pause fix, embed v=20261215c; publish December 16, 2026, 6:30 a.m. EST |
 | 2c | Slice markup | 2026-12-15 | 101 slices; 9 chart images; 5px spacer under each section heading; diver embed 780px with ?v=20261215c; divider before the extras; 7 FAQ entries |
 | 2d | Hero 1680x1080 + alt text | 2026-12-15 | machinery and vehicle wholesaling margin index (May 2019-Nov 2026) as a farm hill, red tractor parked level just past November 2026, sun with the Data 4 The People D logo, peak 159.8 April 2026 and 127.7 labeled, title 'fell 20% from their April peak' (scripts/hero_november.py); alt 469 characters; hero check ok; reopened and reconfirmed the same day |
+| 2e | SEO | 2026-12-15 | meta title "November 2026 PPI: 6 Takeaways on Wholesale Prices"; description 152 characters; 8 keywords; Article schema; 8 FAQ (machinery wholesaling FAQ added) |
 
 ## Previous post: ppi-october-2026 (complete 2026-11-16)
 
@@ -178,3 +179,4 @@ None.
 - 2026-12-15 Step 2d confirmed by Eric (tractor moved).
 - 2026-12-15 Step 2e opened: meta title (50), description (152), 8 keywords; Article schema checked (same fields as October); FAQ question on machinery wholesaling proposed.
 - 2026-12-15 2e edit 1 accepted: FAQ 'What is machinery and vehicle wholesaling in the PPI?' (8 FAQ entries).
+- 2026-12-15 Step 2e confirmed by Eric.
