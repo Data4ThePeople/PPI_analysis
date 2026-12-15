@@ -181,3 +181,4 @@ None.
 - 2026-12-15 2e edit 1 accepted: FAQ 'What is machinery and vehicle wholesaling in the PPI?' (8 FAQ entries).
 - 2026-12-15 Step 2e confirmed by Eric.
 - 2026-12-15 Step 2f: dry run clean, then pushed. Prismic draft ayGn_BEAACgA6N-N, uid ppi-november-2026, in the Migration Release; 103 slices; 9 chart images + hero; tags and author empty. No read token, so not verified from this side.
+- 2026-12-15 2f: title changed to 'Six takeaways from the November 2026 PPI' (Eric: drop the diver from the title); Prismic draft ayGn_BEAACgA6N-N updated.

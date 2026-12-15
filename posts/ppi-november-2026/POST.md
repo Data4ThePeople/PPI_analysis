@@ -1,5 +1,5 @@
 ---
-title: "The PPI Scuba Diver: six takeaways from November 2026"
+title: "Six takeaways from the November 2026 PPI"
 subtitle: Wholesale prices rose 5.7% in the 12 months to November 2026, down from 6.3% in October. Gasoline fell 19.1% in one month, and long-distance trucking added more than any other item.
 slug: ppi-november-2026
 date: 2026-12-16
@@ -18,7 +18,7 @@ caption_spacer: 20px
 dividers: false
 ---
 
-# The PPI Scuba Diver: six takeaways from November 2026
+# Six takeaways from the November 2026 PPI
 
 The Bureau of Labor Statistics (BLS) released the November 2026 Producer Price Index on December 15, 2026. We ran it through the [PPI Scuba Diver](https://www.data4thepeople.com/p/ppi-scuba-diver), our free animated chart of every item in the PPI for final demand, which now covers December 2016 to November 2026.
 
