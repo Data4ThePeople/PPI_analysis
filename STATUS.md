@@ -166,3 +166,4 @@ None.
 - 2026-12-15 Step 2c opened: importer convert-only, 101 slices, 9 images, embed 780px (v=20261215c), 7 FAQ entries; hero and hero_alt warnings expected until 2d.
 - 2026-12-15 Step 2c confirmed by Eric.
 - 2026-12-15 Step 2d opened.
+- 2026-12-15 2d draft: tractor-on-a-hill hero from WPU571103 (scripts/hero_november.py), hero_alt 456 characters; hero check ok; waiting for Eric's reaction.
