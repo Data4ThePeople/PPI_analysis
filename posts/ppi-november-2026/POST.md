@@ -166,7 +166,7 @@ Given how large this item is, we probably should understand what it is. Machiner
 
 Here is an example with made-up numbers. A wholesaler buys a tractor from the factory for $100,000 and sells it to a farm for $112,000. BLS measures the $12,000 gap. If the next year the wholesaler pays $110,000 and sells for $118,000, the tractor's price went up, but the margin fell from $12,000 to $8,000, a 33% drop. That drop is what this index records, and it pulls PPI final demand down even though no machine got cheaper.
 
-Now, the issue we have with this one item is that its index has swung widely since 2023. It rose from late 2025 to a peak in April 2026, and fell 4.9% in October and 3.0% in November. In November, the comparison month became November 2025, when that rise began, so its 12-month change fell to −9.0%. Given its weight, this one item accounted for about half of the drop in the 12-month rate from October to November: 0.30 of the 0.59 points. In November it took 0.31 points off the 12-month rate.
+Now, the issue we have with this one item is that its index has swung widely since 2023. It rose from late 2025 to a peak in April 2026, and fell 4.9% in October and 3.0% in November. In November, the comparison month became November 2025, when that rise began, so its 12-month change fell to −9.0%. Given its weight, this one item accounted for about half of the drop in the 12-month rate from October to November. In October it had almost no effect on the rate. In November it took 0.31 points off, or about half of the 0.59-point drop.
 
 The chart below shows the volatility we are talking about in the index level for this item.
 

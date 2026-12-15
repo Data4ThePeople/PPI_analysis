@@ -159,3 +159,4 @@ None.
 - 2026-12-15 Edits 13-16 accepted ('last week' kept); independent tie-out findings resolved. Back in Step 2b.
 - 2026-12-15 Charts checked against the December 15 palette: headline now uses slots 1-3 in order (goods D4TP blue, services light orange, construction black; published rate in context gray, no transparency); drivers 'Pushed it up' in the dark orange text color to match its bars; refinery chart rebuilt (built before the palette update) with the 2025 orange line at 2.5px. Tie-out 0 differences.
 - 2026-12-15 Diver fix (Eric): Pause now settles on the month the readout shows instead of freezing between two months (src/template.html, dist rebuilt, Chrome check passed); post embed cache-buster now v=20261215c.
+- 2026-12-15 Edit 17 accepted: machinery 'about half' sentence reworded so 0.30 and 0.31 no longer read as two effects.
