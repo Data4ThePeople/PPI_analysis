@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2d (reopened)
+Step: 2d
 Since: 2026-12-15
 
 ## Steps
@@ -17,7 +17,7 @@ Since: 2026-12-15
 | 2a | Draft with brackets resolved | 2026-12-15 | Claude-drafted at Eric's request; refinery utilization chart (03b) and EIA diesel 'our view' in gasoline; BLS 2015 quote in margins; #6 tractor example and what-if chart 07 (April 2027 largest pull); tie-out 0 differences in 1052 checks; publish December 16, 2026, 6:30 a.m. EST proposed |
 | 2b | Eric's edit, Claude's look-over | 2026-12-15 | Eric's opening on machinery margins vs. what people feel as inflation; edits 1-17 accepted (margins history chart 05b, CPI gasoline 'last week', diesel stocks and inventory viz link, DAT trucking paragraph restored, machinery wording); independent tie-out of new work resolved; charts on the December 15 palette; diver pause fix, embed v=20261215c; publish December 16, 2026, 6:30 a.m. EST |
 | 2c | Slice markup | 2026-12-15 | 101 slices; 9 chart images; 5px spacer under each section heading; diver embed 780px with ?v=20261215c; divider before the extras; 7 FAQ entries |
-| 2d | Hero 1680x1080 + alt text | 2026-12-15 | machinery and vehicle wholesaling margin index (May 2019-Nov 2026) as a farm hill, red tractor parked level at November 2026, peak 159.8 April 2026 and 127.7 labeled, title 'fell 20% from their April peak' (scripts/hero_november.py); alt 456 characters; hero check ok |
+| 2d | Hero 1680x1080 + alt text | 2026-12-15 | machinery and vehicle wholesaling margin index (May 2019-Nov 2026) as a farm hill, red tractor parked level at November 2026, sun with the Data 4 The People D logo, peak 159.8 April 2026 and 127.7 labeled, title 'fell 20% from their April peak' (scripts/hero_november.py); alt 469 characters; hero check ok; reopened and reconfirmed the same day |
 
 ## Previous post: ppi-october-2026 (complete 2026-11-16)
 
@@ -173,3 +173,4 @@ None.
 - 2026-12-15 Step 2d confirmed by Eric.
 - 2026-12-15 Back to 2d at Eric's request (hero reopened after it was confirmed). No later steps had been confirmed, so nothing else is stale.
 - 2026-12-15 2d: sun with the Data 4 The People D (from the site icon) added to the hero, upper right; alt text updated (469 characters).
+- 2026-12-15 Step 2d confirmed again by Eric.
