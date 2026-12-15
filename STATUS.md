@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2b
+Step: 2c
 Since: 2026-12-15
 
 ## Steps
@@ -15,6 +15,7 @@ Since: 2026-12-15
 |---|---|---|---|
 | 1  | Exploration and analysis | 2026-12-15 | six takeaways (headline, drivers, gasoline, trucking, margins, machinery wholesaling); charts/2026-11, CLAIMS.md, tie-out 0 differences, independent tie-out and why check done |
 | 2a | Draft with brackets resolved | 2026-12-15 | Claude-drafted at Eric's request; refinery utilization chart (03b) and EIA diesel 'our view' in gasoline; BLS 2015 quote in margins; #6 tractor example and what-if chart 07 (April 2027 largest pull); tie-out 0 differences in 1052 checks; publish December 16, 2026, 6:30 a.m. EST proposed |
+| 2b | Eric's edit, Claude's look-over | 2026-12-15 | Eric's opening on machinery margins vs. what people feel as inflation; edits 1-17 accepted (margins history chart 05b, CPI gasoline 'last week', diesel stocks and inventory viz link, DAT trucking paragraph restored, machinery wording); independent tie-out of new work resolved; charts on the December 15 palette; diver pause fix, embed v=20261215c; publish December 16, 2026, 6:30 a.m. EST |
 
 ## Previous post: ppi-october-2026 (complete 2026-11-16)
 
@@ -160,3 +161,4 @@ None.
 - 2026-12-15 Charts checked against the December 15 palette: headline now uses slots 1-3 in order (goods D4TP blue, services light orange, construction black; published rate in context gray, no transparency); drivers 'Pushed it up' in the dark orange text color to match its bars; refinery chart rebuilt (built before the palette update) with the 2025 orange line at 2.5px. Tie-out 0 differences.
 - 2026-12-15 Diver fix (Eric): Pause now settles on the month the readout shows instead of freezing between two months (src/template.html, dist rebuilt, Chrome check passed); post embed cache-buster now v=20261215c.
 - 2026-12-15 Edit 17 accepted: machinery 'about half' sentence reworded so 0.30 and 0.31 no longer read as two effects.
+- 2026-12-15 Step 2b confirmed by Eric.
