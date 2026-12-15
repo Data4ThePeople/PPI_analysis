@@ -5,11 +5,17 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: ppi-october-2026
-Step: done
-Since: 2026-11-16
+Post: ppi-november-2026 (slug to confirm at 2a)
+Step: 1
+Since: 2026-12-15
 
 ## Steps
+
+| Step | What | Confirmed | Notes |
+|---|---|---|---|
+| 1  | Exploration and analysis | | top 5 or 6 takeaways from the November 2026 PPI, October post format |
+
+## Previous post: ppi-october-2026 (complete 2026-11-16)
 
 | Step | What | Confirmed | Notes |
 |---|---|---|---|
@@ -138,3 +144,4 @@ None.
 - 2026-12-15 Post edits 15-22 accepted (new-design wording, GitHub link text); #### chart title above the embed; cache-buster ?v=20261215b. Prismic draft atXuuhIAACgAouk0 updated in the Migration Release (85 slices).
 - 2026-12-15 Per Eric: item cards overlapped in some months (July 2019). Cards now avoid each other, both clusters, the diver, the readout and the scale title (moved to the bottom right); build checks every month at four widths. Pushed live.
 - 2026-12-15 Hero rebuilt in the new design (scripts/hero_diver.py, September 2026 data as before), approved by Eric; post points to images/v2 hero, alt text updated (458 characters), email JPG 156 KB. Chart title gap kept at 10px. Prismic draft atXuuhIAACgAouk0 updated.
+- 2026-12-15 Step 1 opened. Topic: top 5 or 6 takeaways from the November 2026 PPI (released December 15), modeled on the October post. Data already pulled December 15 (diver rebuilt through November).
