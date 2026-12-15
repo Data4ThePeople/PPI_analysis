@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2a
+Step: 1 (reopened during 2b for the margins history chart and new 2b claims; back to 2b once the independent tie-out is resolved)
 Since: 2026-12-15
 
 ## Steps
@@ -60,7 +60,7 @@ Since: 2026-12-15
 
 ## Stale
 
-None.
+- 2a (confirmed 2026-12-15): stale 2026-12-15. Eric's 2b bracket asked for a new chart (margins history, 05b) and his edits added new numbers (CPI gasoline, diesel stocks, machinery share of the drop), so the post is back in Step 1 until the independent tie-out is done.
 
 ## Log
 
@@ -154,3 +154,4 @@ None.
 - 2026-12-15 Per Eric (2a): #6 now explains the margin with a made-up forklift example, and models the item forward (chart 07: index held at its November level, plus 10% lower and higher), using the diver's formula. BLS publishes no product list for WPU571103. Tie-out 0 differences in 1052 checks.
 - 2026-12-15 Per Eric (2a): #6 example changed from a forklift to a tractor.
 - 2026-12-15 Step 2a confirmed by Eric.
+- 2026-12-15 2b: Eric's edits in. Built chart 05b-margins-history (his bracket) and scripts/fetch_context.py (CPI gasoline CUUR0000SETB01/SS47014, EIA WDISTUS1 distillate stocks); DATASETS sections added; tie-out 0 differences in 1313 checks. Post back in Step 1 until the independent tie-out of the new work is done; fresh agent running.

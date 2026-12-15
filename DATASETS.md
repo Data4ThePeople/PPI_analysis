@@ -296,7 +296,11 @@ items), the 6 whose contribution to the 12-month change rose most from
 October to November, with each item's 12-month change in both months; the
 trade total is the sum of all 33 items' contributions. The machinery chart is
 the index level of machinery and vehicle wholesaling (WPU571103), a margin
-index, from its flat-file start in May 2019; "lowest since" compares index levels.
+index, from its flat-file start in May 2019; "lowest since" compares index levels. The margins history chart
+(05b) draws, for every month the diver covers (December 2016 to November
+2026), the sum of the 33 trade items' contributions to the 12-month change, in
+percentage points, as bars, with the published 12-month change of WPUFD4 as a
+line on the same axis.
 
 **Drivers, month to month (`scripts/drivers.py`).** For each item, its
 contribution to the 12-month change in the latest month minus its contribution
@@ -382,6 +386,29 @@ the Texas freeze, when cold weather shut down several Gulf Coast refineries
 (EIA, Today in Energy, https://www.eia.gov/todayinenergy/detail.php?id=46936).
 EIA's monthly figure for November 2026 (96%, in the December 2026 Short-Term
 Energy Outlook) is a monthly average, not a weekly reading.
+
+## CPI gasoline (November 2026 post, margins text only)
+
+**What it is.** BLS Consumer Price Index, U.S. city average, not seasonally
+adjusted: CUUR0000SETB01 (gasoline, all types) and CUUR0000SS47014 (regular
+unleaded gasoline). Pulled through the BLS public API v1 by
+`scripts/fetch_context.py` and saved as fetched in
+`data/raw/cu/cpi_gasoline.json`. Used only to compare the one-month change in
+pump prices with the one-month change in the PPI for regular gasoline
+(WPU057104). The CPI price includes taxes and the retailer's margin; the PPI
+price is what refiners receive, so the gap between the two changes is not
+the margin itself.
+
+**Version and vintage.** Pulled December 15, 2026; November 2026 is the latest
+month.
+
+## EIA weekly distillate stocks (November 2026 post, diesel text only)
+
+**What it is.** EIA series WDISTUS1: U.S. ending stocks of distillate fuel oil
+(which includes diesel), thousand barrels, weekly (weeks ending Friday), from
+the Weekly Petroleum Status Report. Pulled through the EIA API v2 by
+`scripts/fetch_context.py` and saved in `data/raw/eia/WDISTUS1.json`, from
+January 2025. Pulled December 15, 2026; the last week ends December 4, 2026.
 
 ## Item breadth (exploration, November 2026)
 

@@ -358,6 +358,55 @@ def margins(items, n=6):
             "total_prev": tot[PREV], "total": tot[MONTH], "n_trade": len(a)}
 
 
+# ---- 05b margins history ------------------------------------------------------------
+def margins_history(items, summary):
+    """Points the 33 trade (margin) items added to the 12-month rate, every month the diver covers."""
+    trade = items[items.code.str[:2].isin(TRADE)]
+    tot = trade.groupby("month").contrib.sum()
+    n_items = trade.groupby("month").code.count()
+    pub = summary.set_index("month").published
+    months = list(tot.index)
+    vals = [tot[m] for m in months]
+    last = tot[MONTH]
+    avg = sum(vals) / len(vals)
+    above = sum(v > last for v in vals)
+    pk, lo = tot.idxmax(), tot.idxmin()
+    fig, ax = d4.figure()
+    xs = [xpos(m) for m in months]
+    ax.bar(xs, vals, width=1 / 12 * 0.78, color=d4.SERIES[0], linewidth=0)
+    ax.plot(xs, [pub[m] for m in months], color=d4.CONTEXT, lw=d4.LINE_PT, zorder=3)
+    note(ax, xs[-1], last, f"{mlabel(MONTH)}: {last:.2f}", dx=8, ha="left", va="center",
+         color=d4.SERIES_TEXT[0], weight="semibold")
+    note(ax, xpos(pk), tot[pk], f"{mlabel(pk)}: {tot[pk]:.2f}", dy=8,
+         color=d4.SERIES_TEXT[0])
+    note(ax, xpos(lo), tot[lo], f"{mlabel(lo)}: {tot[lo]:.2f}".replace("-", "−"), dy=-6, va="top",
+         color=d4.SERIES_TEXT[0])
+    d4.zero_line(ax)
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}".replace("-", "−")))
+    year_ticks(ax, months[0], MONTH, every=2)
+    ax.set_xlim(xs[0] - 0.2, xs[-1] + 1.6)
+    ax.set_ylim(min(min(vals), pub[months].min()) - 0.8, pub.max() + 1.4)
+    legend_words(ax, [("Margins, points added", d4.SERIES_TEXT[0]),
+                      ("PPI final demand, 12-month change", d4.TEXT_MUTED)])
+    d4.save(fig, OUT / "05b-margins-history.png")
+    plt.close(fig)
+    rows = [(m, round(tot[m], 6), "trade_margins_pts") for m in months]
+    rows += [(m, round(pub[m], 4), "published_pct") for m in months]
+    write("05b-margins-history", rows,
+          "What retail and wholesale margins added to the 12-month rate",
+          f"Bars: percentage points the 33 retail and wholesale trade items added to the 12-month change in "
+          f"PPI final demand, {label(months[0])} to {label(MONTH)}. Line: the published 12-month change, "
+          f"percent. Not seasonally adjusted. Contributions computed by Data 4 The People.",
+          f"Bar chart of the points that retail and wholesale margins added to the 12-month change in PPI final "
+          f"demand each month from {label(months[0])} to {label(MONTH)}, with the published rate as a line. "
+          f"Margins added between 0 and about 1 point in most months before 2021, rose to a high of "
+          f"{tot[pk]:.2f} points in {label(pk)}, when the rate was {pub[pk]:.1f}%, and fell to {tot[lo]:.2f} "
+          f"in {label(lo)}. In {label(MONTH)} they added {last:.2f} points of a {pub[MONTH]:.1f}% rate.")
+    return {"last": last, "avg": avg, "months_above": above, "n_months": len(vals), "peak": (pk, tot[pk]),
+            "low": (lo, tot[lo]), "n_items": int(n_items[MONTH]), "first": months[0],
+            "share_last": last / pub[MONTH]}
+
+
 # ---- 06 machinery and vehicle wholesaling ---------------------------------------------
 def machinery(items):
     lv = raw_levels(f"WPU{MACHINERY}")
@@ -490,6 +539,7 @@ def main():
     summary = pd.read_csv(PROCESSED / "monthly_summary.csv")
     facts = {"headline": headline(items, summary), "drivers": drivers(items, summary),
              "gasoline": gasoline(items), "trucking": trucking(items), "margins": margins(items),
+             "margins_history": margins_history(items, summary),
              "machinery": machinery(items), "outlook": machinery_outlook(items)}
     for k, v in facts.items():
         print(k, v)
