@@ -1,0 +1,11 @@
+{
+  "title": "The PPI Scuba Diver",
+  "caption": "Each item's contribution to the 12-month change in PPI final demand, percentage points, monthly.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "source_ids": [],
+  "alt": "A cartoon scuba diver in light blue water at the depth of 5.7%, the 12-month change in PPI final demand in November 2026. Orange and blue bubbles, one per item, hang below as anchors and float above, sized by how much each added or took away. The largest anchor is long-distance motor carrying (+0.49 points) and the largest float is machinery and vehicle wholesaling (-0.31).",
+  "width": "wide",
+  "data_through": "2026-11",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

@@ -1,0 +1,824 @@
+date,value,series
+2026-11,0.49091,Long-distance motor carrying
+2026-11,0.42942,Unleaded regular gasoline
+2026-11,0.33474,Portfolio management
+2026-11,-0.30645,Machinery and vehicle wholesaling
+2026-11,0.27821,No. 2 diesel fuel
+2026-11,0.21195,Other commodities wholesaling
+2026-11,0.19967,Airline passenger services
+2026-11,0.16938,"Securities brokerage, dealing, and investment advice"
+2026-11,0.16933,Food retailing
+2026-11,0.14599,Jet fuel
+2026-11,0.14229,Legal services
+2026-11,0.12789,Hospital inpatient care
+2026-11,0.12033,Food wholesaling
+2026-11,-0.12011,System software publishing
+2026-11,0.10791,"Health and beauty care retailing, including optical goods"
+2026-11,0.10605,"Metals, minerals, and ores wholesaling"
+2026-11,0.10495,Automotive fuels and lubricants retailing
+2026-11,0.09885,Chemicals and allied products wholesaling
+2026-11,0.09874,Unleaded premium gasoline
+2026-11,0.08717,Other merchandise retailing (partial)
+2026-11,0.08319,Parts and supplies for machinery and equipment wholesaling
+2026-11,0.08069,Local motor carrying
+2026-11,0.07879,Natural gas liquids
+2026-11,0.06673,Automobile retailing (Partial)
+2026-11,0.0663,"Search, detection, navigation & guidance systems and equipment"
+2026-11,0.06499,"Cigarettes, excluding electronic"
+2026-11,-0.06318,"Pork products, fresh, frozen, or processed, except sausage"
+2026-11,0.05858,Hospital outpatient care
+2026-11,0.05358,Residential real estate loans (partial)
+2026-11,0.05282,"Printed circuit assemblies, loaded boards, modules and consumer external modems"
+2026-11,0.05278,Health and medical insurance
+2026-11,0.05257,Physician care
+2026-11,0.05223,"Apparel, footwear, and accessories retailing"
+2026-11,-0.0493,"Computer hardware, software, and supplies retailing"
+2026-11,0.04876,Home heating oil and distillates
+2026-11,0.04548,Bundled wired telecommunications access services
+2026-11,0.04488,"Automotive parts, including tires, retailing"
+2026-11,-0.04131,Eggs for fresh use
+2026-11,0.03954,New office building construction
+2026-11,0.03953,Nursing home care
+2026-11,-0.03931,Deposit services (partial)
+2026-11,0.03815,Dental care
+2026-11,0.03751,Primary basic organic chemicals
+2026-11,0.03725,"Application software publishing, cross-industry, vertical market, utilities, and other"
+2026-11,0.03629,Residential electric power
+2026-11,0.03454,Crude petroleum (domestic production)
+2026-11,0.03346,New school building construction
+2026-11,0.03201,Guestroom or unit rental
+2026-11,0.03171,Motor vehicle repair and maintenance (partial)
+2026-11,0.03007,"Trucks, truck tractors, & bus chassis 14,000 lb or less, incl. minivans & suvs"
+2026-11,0.03,Information technology (IT) technical support and consulting services (partial)
+2026-11,0.02944,"Aeronautical, nautical, and navigational instruments"
+2026-11,0.02786,Civilian aircraft
+2026-11,0.02777,New warehouse building construction
+2026-11,0.02684,New health care building construction
+2026-11,0.02666,"Computer storage devices (except parts, attachments and accessories)"
+2026-11,0.02629,"Residual fuels (heavy fuel oils, incl. #5, #6, & other residual fuels)"
+2026-11,0.02605,Engineering services
+2026-11,0.02477,"Other petroleum and coal products, including coke oven products, n.e.c."
+2026-11,0.02415,Other basic organics
+2026-11,0.02361,Cable and satellite subscriber services
+2026-11,0.02347,Hardware and building materials and supplies retailing
+2026-11,-0.0231,"Turkeys, including frozen, whole, and in parts"
+2026-11,0.02291,Membership dues
+2026-11,0.02223,Thermoplastic resins and plastics materials
+2026-11,0.02151,Investment banking
+2026-11,0.01923,Potatoes
+2026-11,0.01916,"Lawn, garden, and farm equipment and supplies retailing"
+2026-11,-0.01878,Furniture retailing
+2026-11,0.01846,"Courier and messenger services, except air"
+2026-11,0.01818,"Residential property sales and rental, brokerage fees and commissions"
+2026-11,0.01809,Jewelry retailing
+2026-11,0.01802,"Hot rolled steel sheet and strip, including tin mill products"
+2026-11,0.01781,Lubricating and similar oils
+2026-11,0.01772,Other fruits and berries
+2026-11,0.01771,Property and casualty insurance
+2026-11,0.01758,"Air mail and package delivery services, excluding by USPS"
+2026-11,-0.01666,"Other meats, fresh, frozen, or canned"
+2026-11,0.01654,Motor vehicles parts
+2026-11,0.01563,New industrial building construction
+2026-11,0.0153,Household fuels retailing
+2026-11,0.01506,"Dry milk products, including feed grade"
+2026-11,0.01503,Deep sea water transportation of freight
+2026-11,0.01483,Lubricating oil base stocks
+2026-11,0.01444,Candy and nuts
+2026-11,0.0141,"Hosting, ASP and other IT infrastructure provisioning services"
+2026-11,0.01391,Prepared fresh and frozen seafood
+2026-11,0.01388,Writing and printing papers
+2026-11,0.01385,Intellectual and developmental disability center care
+2026-11,0.01367,"Application software publishing, game software"
+2026-11,0.0136,Carbon steel scrap
+2026-11,0.01347,Switchgear and switchboard apparatus
+2026-11,0.01337,Packaged fluid milk and related products
+2026-11,0.01321,"TV, video, and photographic equipment and supplies retailing"
+2026-11,-0.01278,Residential Internet access services
+2026-11,0.0125,Internet advertising sales
+2026-11,0.01213,"All other consumer, institutional, and commercial products"
+2026-11,0.01174,Commercial machinery repair and maintenance
+2026-11,0.0116,"Sales of technical, scientific, and professional books"
+2026-11,0.01156,Alcohol retailing
+2026-11,0.01143,Kerosene
+2026-11,0.01137,Alcohol wholesaling
+2026-11,0.01108,Home health and hospice care
+2026-11,0.01078,"Other communications and related equipment, including broadcast and wireless"
+2026-11,0.01072,Residential natural gas
+2026-11,0.01067,Truck trailers
+2026-11,-0.0105,Natural gas
+2026-11,0.01042,Pharmaceuticals acting on the central nervous system and the sense organs
+2026-11,0.0104,Nonferrous wire and cable
+2026-11,-0.01023,Annuities
+2026-11,0.01017,Electronic computers
+2026-11,0.01014,"Soft drinks, carbonated, bottle/can, all types"
+2026-11,0.01011,Support activities for oil and gas operations
+2026-11,0.01001,Oilseeds
+2026-11,0.00974,"Building materials, paint, and hardware wholesaling"
+2026-11,0.00974,X-ray and electromedical equipment
+2026-11,0.00973,Other miscellaneous chemical products
+2026-11,-0.00943,Gaming receipts (partial)
+2026-11,0.00941,Copper base scrap
+2026-11,0.00918,U.S. Postal Service
+2026-11,0.00911,Food and nonalcoholic beverages for immediate consumption (partial)
+2026-11,0.00904,All other industrial machinery
+2026-11,0.00901,Bare printed circuit boards
+2026-11,0.00897,Admissions and recreational facilities use fees (partial)
+2026-11,0.00869,Solid waste collection
+2026-11,0.00846,Military aircraft
+2026-11,0.00833,Aluminum mill shapes
+2026-11,0.00826,Other miscellaneous processed foods
+2026-11,0.008,Other metal products
+2026-11,0.00764,Heat exchangers and steam condensers
+2026-11,-0.00762,Professional and commercial equipment wholesaling
+2026-11,0.00742,Tax preparation and planning
+2026-11,0.0074,Frozen specialty food
+2026-11,0.00738,Unleaded mid-premium gasoline
+2026-11,0.00723,Cold rolled steel sheet and strip
+2026-11,0.00708,Packaging and industrial converting paper
+2026-11,0.00694,Other oilseed processing
+2026-11,0.00677,Primary nonferrous metals
+2026-11,0.00671,"Inorganic chemicals, other than alkalies and chlorine"
+2026-11,0.00661,"Directory, mailing list, and related compilations publishing sales"
+2026-11,0.00655,Upholstered household furniture
+2026-11,0.00647,Lubricating grease
+2026-11,0.00641,Vehicle loans (partial)
+2026-11,0.00635,Medical and surgical appliances and supplies
+2026-11,0.00568,"Nonresidential property sales and leases including land, brokerage fees and commissions"
+2026-11,0.00567,Drilling oil and gas wells services
+2026-11,0.00565,Industrial controls and related parts and accessories
+2026-11,0.00562,Alcoholic beverages for immediate consumption (partial)
+2026-11,-0.00533,"Fresh vegetables, except potatoes"
+2026-11,0.00524,Tree nuts
+2026-11,0.00504,Business loans (partial)
+2026-11,0.00503,"Other credit intermediation services, including trust services (partial)"
+2026-11,0.0049,"Outboard motorboats, including commercial and military (except sailboats and lifeboats)"
+2026-11,0.0049,Travel trailers
+2026-11,0.00489,Other aircraft parts and equipment
+2026-11,0.0048,Paper and plastics products wholesaling
+2026-11,-0.00477,"Sporting goods, including boats, retailing"
+2026-11,0.00476,"Unsupported plastics film, sheet, and other shapes"
+2026-11,0.00463,Soaps and other detergents
+2026-11,0.00452,Aluminum base scrap
+2026-11,0.00446,Aviation gasoline
+2026-11,0.00437,Passenger car rental
+2026-11,0.00436,Commercial refrigeration equipment
+2026-11,0.00431,Service industry machinery and parts
+2026-11,0.00428,"Other nonferrous scrap (including lead, zinc and precious metals)"
+2026-11,0.00423,"Power and distribution transformers, except parts"
+2026-11,0.00422,"Packing, packaging, and bottling machinery and parts"
+2026-11,0.00421,"Credit cards, overdraft credit, and related plans (partial)"
+2026-11,0.00418,Paper boxes and containers
+2026-11,0.00418,Rail transportation of freight and mail
+2026-11,0.00414,Other plastics products
+2026-11,0.00414,Bedding
+2026-11,0.00414,"Frozen vegetables, other than potato products"
+2026-11,0.00413,Air transportation of freight
+2026-11,0.00412,Other milk products
+2026-11,0.00411,Other tobacco products
+2026-11,0.00411,Industrial molds and mold boxes
+2026-11,0.00411,"Bread (white, wheat, rye, etc.), including frozen"
+2026-11,0.00403,Liquid milk products
+2026-11,0.00399,Maintenance and repair of nonresidential buildings (partial)
+2026-11,0.00392,Surgical and medical instruments
+2026-11,0.00391,Steel pipe and tube
+2026-11,0.00389,Broadcast and network television advertising time sales
+2026-11,0.00387,"Fats and oils, inedible"
+2026-11,0.00375,Paving mixtures and blocks
+2026-11,0.00375,"Special tools, dies, jigs, and fixtures"
+2026-11,-0.00374,Pharmaceuticals acting on the cardiovascular system
+2026-11,0.00374,Major household appliance retailing
+2026-11,-0.00369,Miscellaneous electrical industrial apparatus
+2026-11,0.00369,"Soft drinks, energy and sport"
+2026-11,0.00366,Air and gas compressors and vacuum pumps
+2026-11,0.0036,Wood office furniture and store fixtures
+2026-11,0.00357,"Shortening, cooking oil, and margarine"
+2026-11,0.00354,Janitorial services
+2026-11,0.00349,Commercial electric power
+2026-11,0.00346,Industrial gases
+2026-11,-0.00341,Confectionery materials
+2026-11,0.0034,"Coffee (whole bean, ground, & instant)"
+2026-11,0.00338,Office supplies and accessories
+2026-11,-0.00337,Butter
+2026-11,0.00331,Cyclic intermediate chemicals and dyes
+2026-11,0.0033,"Integrated circuit packages, including microprocessors"
+2026-11,-0.00325,Book retailing
+2026-11,-0.00324,"Canned and fresh fruit juices, nectars, and concentrates"
+2026-11,0.00322,Formula feeds
+2026-11,0.00319,"All other farm machinery and equipment, excluding parts, including attachments"
+2026-11,0.00318,"Miscellaneous rubber products, n.e.c."
+2026-11,0.00318,"Sanitary paper products, including stock"
+2026-11,0.00317,Oil field and gas field production machinery (except pumps and parts sold separately)
+2026-11,0.00315,"Conveying equipment, except parts and accessories"
+2026-11,0.00314,Passenger cars and chassis
+2026-11,0.00312,Nitrogenates
+2026-11,0.00311,"Retail properties, gross rents"
+2026-11,-0.0031,"Process, physical distribution, and logistics consulting services"
+2026-11,0.00309,"Sales of blood and blood products, organs, and tissues"
+2026-11,0.00309,Copper and brass mill shapes
+2026-11,0.00305,Inland waterways transportation of freight
+2026-11,0.00305,Corrugated recyclable paper
+2026-11,0.00298,"Vitamin, nutrient, and hematinic preparations"
+2026-11,0.00296,"Frozen juices, ades, drinks, and cocktails, including orange juice"
+2026-11,-0.0029,"Other semiconductor devices, incl. transistors, diodes, and semiconductor parts such as wafers"
+2026-11,0.00288,Chicken hens and other poultry/small game
+2026-11,0.00287,Laboratory analytical instruments
+2026-11,0.00284,Sales of general reference books
+2026-11,0.00281,Cleaning supplies and paper products retailing
+2026-11,0.00278,Corn
+2026-11,0.00276,Copper and nickel ores
+2026-11,0.00275,Synthetic rubber
+2026-11,0.0027,Miscellaneous feedstuffs other than pet food
+2026-11,-0.00267,Slaughter barrows and gilts
+2026-11,0.00264,Medical laboratory and diagnostic imaging center care
+2026-11,0.00263,"Hot rolled steel bars, plates, and structural shapes"
+2026-11,-0.00263,Life insurance
+2026-11,0.00263,Polish and other sanitation goods
+2026-11,0.00256,"Truck, truck trailer and RV leasing"
+2026-11,0.00256,Co-employment staffing services
+2026-11,0.00255,"Soft drinks, non-carbonated and bottled water"
+2026-11,-0.00255,Citrus fruits
+2026-11,0.00251,"Metal valves, except fluid power"
+2026-11,0.00247,Other fabricated ferrous wire products
+2026-11,0.00247,Semifinished steel mill products
+2026-11,0.00247,Raw cotton
+2026-11,0.00244,Nonwood commercial furniture
+2026-11,0.00244,"Industrial trucks, trailers, and stackers"
+2026-11,0.00236,"Cereal and mill products, other than flour"
+2026-11,0.00235,Complete vehicles on purchased chassis
+2026-11,-0.00231,"Natural cheese, except cottage cheese"
+2026-11,0.00228,"Rolls (bread-type), muffins, bagels, and croissants"
+2026-11,0.00226,Wheat
+2026-11,0.00225,Nonwood partitions and fixtures
+2026-11,0.00223,Industrial and other fabricated products
+2026-11,0.00223,Other miscellaneous general purpose equipment
+2026-11,0.00222,Pressure-sensitive products
+2026-11,0.00221,"Office buildings, gross rents"
+2026-11,0.00221,Wood pulp
+2026-11,0.0022,Industrial process control instruments
+2026-11,0.0022,Frozen fruits
+2026-11,0.00217,Cut stone and stone products
+2026-11,0.00215,Metal tanks
+2026-11,0.00212,"Other commercial printing, incl. screen, engraving, digital, & general job exc. labels/wrappers"
+2026-11,0.00209,Other travel arrangements (partial)
+2026-11,0.00207,Flour base mixes and doughs
+2026-11,0.00204,Local business wired telephone service
+2026-11,0.00204,Adhesives and sealants
+2026-11,0.00203,Sporting and athletic goods
+2026-11,-0.00202,Refined sugar products and byproducts
+2026-11,0.002,Marketing consulting services
+2026-11,0.00197,Parts for transportation equipment
+2026-11,0.00195,Physical properties and kinematic testing equipment
+2026-11,0.00193,Sales of textbooks
+2026-11,0.0019,"Trucks, over 14,000 lbs GVW"
+2026-11,0.00188,"Paper, plastic, and foil bags"
+2026-11,0.00188,"Other transportation equipment, incl. golf carts, vehicle trailers, and all-terrain vehicles"
+2026-11,0.00187,Plastics packaging products
+2026-11,0.00182,"Consumer lawn, garden, and snow equipment"
+2026-11,0.00178,Administrative and general management consulting services
+2026-11,0.00178,Surface active agents
+2026-11,0.00178,"Test equipment for electrical, radio, & communication circuits & motors"
+2026-11,0.00176,Pressed and blown glassware
+2026-11,0.00172,Phosphates
+2026-11,0.00172,Dry vegetables
+2026-11,0.00171,"All other miscellaneous secondary nonferrous metals, including lead and zinc"
+2026-11,0.00167,Pet food
+2026-11,0.00166,Plastics-working and rubber-working machinery and equipment
+2026-11,-0.00166,Paint colors
+2026-11,0.00165,Farm-type (power take-off hp) wheel tractors (2/4-wheel drive)
+2026-11,0.00163,Photographic supplies
+2026-11,0.00162,Railroad cars and locomotives
+2026-11,0.00161,"Other pumps, including parts and attachments"
+2026-11,0.00159,Arrangement of international flights
+2026-11,0.00159,Unprocessed shellfish
+2026-11,0.00158,Tires
+2026-11,0.00156,"Microwave components, electron tubes, and other electronic components, n.e.c."
+2026-11,0.00155,Label and wrapper printing for packaging
+2026-11,0.00155,Noncellulosic and cellulosic organic fibers
+2026-11,0.00154,Real estate appraisal fees
+2026-11,0.00153,"Diesel, semidiesel, and dual-fuel engines (except automotive)"
+2026-11,-0.00152,Household refrigeration equipment
+2026-11,0.00152,Noncurrent-carrying wiring devices
+2026-11,0.00151,Thermosetting resins and plastics materials
+2026-11,0.00151,Household cooking appliances
+2026-11,0.0015,Mining machinery and equipment (except parts sold separately)
+2026-11,0.00149,Screen printed textile and apparel materials and embroideries
+2026-11,0.00148,Wood household furniture (nonupholstered)
+2026-11,0.00148,Other cosmetics and toilet preparations
+2026-11,0.00148,"Arc welding machines, components, and accessories, excluding electrodes and stud welding equip"
+2026-11,0.00146,"Corn oil, made by wet milling"
+2026-11,0.00143,Hand and edge tools
+2026-11,0.00141,"Young chickens, including bulk, chilled, frozen, whole, and in parts"
+2026-11,0.00141,"Commercial furniture and fixtures, n.e.c."
+2026-11,0.00138,"Industrial pumps, except hydraulic fluid power pumps"
+2026-11,0.00136,"Electronic systems and equipment, n.e.c."
+2026-11,0.00135,Turbines and turbine generator sets (excluding parts)
+2026-11,0.00135,Musical instruments
+2026-11,0.00134,"Motor homes, built on purchased chassis"
+2026-11,0.00133,"Unitary air-conditioners, except air source heat pumps"
+2026-11,0.00132,"Data management, information transformation and other services"
+2026-11,0.00132,Commercial natural gas
+2026-11,-0.00131,Securities brokerage and dealing related services (partial)
+2026-11,0.00131,"Rolling mill and other metalworking machinery, including assembly machines"
+2026-11,0.00129,Wood pallets and pallet containers
+2026-11,0.00127,All other jewelry and personal goods (excluding costume)
+2026-11,0.00127,Machine shop products
+2026-11,0.00127,Coastal and intercoastal water transportation of freight
+2026-11,0.00126,Other construction machinery and equipment (excluding parts)
+2026-11,0.00126,Specialty canning
+2026-11,0.00126,Carpet and rugs
+2026-11,0.00126,Dental equipment and supplies
+2026-11,0.00126,"Fan, blower, air purification equipment"
+2026-11,0.00125,"Retail bakery products, excluding retail trade"
+2026-11,0.00125,Canned vegetables and juices
+2026-11,0.00122,"Dry macaroni, spaghetti, and egg noodle products, made from purchased flour"
+2026-11,0.00121,Sales of general adult and juvenile books
+2026-11,0.0012,Miscellaneous apparel and accessories
+2026-11,0.00119,Coal
+2026-11,-0.00117,Breaker stock and checks and undergrades
+2026-11,0.00116,"Heat transfer equipment, including heat pumps"
+2026-11,0.00116,Secondary aluminum
+2026-11,0.00116,"Diesel, semidiesel, and dual-fuel engines for automobiles, trucks, and buses"
+2026-11,0.00115,Manufactured mobile homes and nonresidential mobile buildings
+2026-11,0.00113,Asphalt
+2026-11,0.00112,Arrangement of vehicle rentals and lodging (partial)
+2026-11,0.00108,"Nonwood commercial storage units, files, and tables"
+2026-11,0.00106,"Mixers, pavers, and related equipment (excluding parts)"
+2026-11,0.00106,"Fabricated metal pipe, tube, and fittings"
+2026-11,-0.00105,Unprocessed finfish
+2026-11,-0.00105,Signs and advertising displays
+2026-11,0.00103,Other nonferrous mill shapes
+2026-11,0.00101,Lead and zinc ores
+2026-11,0.00099,Melons
+2026-11,0.00097,Malt beverages
+2026-11,0.00097,Architectural coatings
+2026-11,0.00097,Ophthalmic goods
+2026-11,0.00096,"Construction, mining, and forestry machinery and equipment rental and leasing"
+2026-11,0.00096,Aircraft engine and engine parts
+2026-11,0.00096,Nonwoven fabrics and felts
+2026-11,0.00095,Sheet metal products
+2026-11,0.00095,Connectors for electronic circuitry
+2026-11,0.00095,"Switches, mechanical, for electronic circuitry"
+2026-11,0.00095,"Women's, girls', and infants' cut and sew apparel"
+2026-11,-0.00094,Human resources consulting services
+2026-11,0.00094,Explosives and blasting accessories
+2026-11,0.00093,Aluminum cans and can components
+2026-11,0.00093,Textured and twisted yarns
+2026-11,0.00093,"Canned seafood (including soups, stews, and chowders)"
+2026-11,-0.00092,Jewelry (gold and platinum) and silverware
+2026-11,0.00092,Diagnostics
+2026-11,-0.00092,Processed cheese and related products
+2026-11,-0.00092,"RVs, trailers, and campers retailing"
+2026-11,0.00091,Stainless and other alloy steel scrap
+2026-11,0.00091,"Chewing gum, bubble gum, and chewing gum base"
+2026-11,0.0009,Telephone and wireline data networking equipment
+2026-11,0.00089,Other traveler accommodation services
+2026-11,0.00089,"Soft cakes, excluding frozen"
+2026-11,0.00089,"Hoists, overhead cranes, and monorail systems"
+2026-11,0.00089,Small cutting tools
+2026-11,0.00089,"Self-service storage and miniwarehouses, gross rents"
+2026-11,0.00088,"Construction sand, gravel and crushed stone"
+2026-11,-0.00088,Apparel wholesaling
+2026-11,0.00087,Carbon and graphite products
+2026-11,0.00087,"Frozen potato products (French-fried, patties, puffs, etc.)"
+2026-11,0.00087,Current-carrying wiring devices
+2026-11,0.00086,"Biological products, excluding diagnostic, for human use"
+2026-11,0.00085,"Camping trailers, campers, pick-up covers, and parts"
+2026-11,0.00084,Textile house furnishings
+2026-11,-0.00084,Other loans and loan services (partial)
+2026-11,-0.00084,Private line wired telephone service
+2026-11,0.00083,"Parts, attachments and accessories for computer storage devices"
+2026-11,0.00082,Great Lakes-St Lawrence Seaway water transportation of freight
+2026-11,0.00082,"Alkalies and chlorine, including natural sodium carbonate and sulfate"
+2026-11,0.00081,Ball and roller bearings
+2026-11,0.0008,Wheat flour
+2026-11,0.00079,Public building furniture
+2026-11,0.00079,Metal foil and leaf
+2026-11,0.00079,Fabricated structural metal
+2026-11,0.00076,All other miscellaneous wood products
+2026-11,0.00076,"Other corrugated and solid fiber products, including containers, pallets, pads, etc."
+2026-11,0.00076,Gold ores
+2026-11,0.00076,Pharmaceuticals acting on the respiratory system
+2026-11,-0.00076,Secondary precious metals
+2026-11,0.00075,Temporary help services
+2026-11,0.00075,Fluid power valves
+2026-11,0.00075,"Corrugated paperboard in sheets and rolls, lined and unlined"
+2026-11,0.00075,"Truck, truck trailer and RV rental"
+2026-11,0.00075,Pipeline transportation of petroleum products
+2026-11,0.00075,"Wines, brandy, and brandy spirits"
+2026-11,0.00073,"Special purpose coatings, incl. marine, industrial & construction coatings"
+2026-11,0.00073,"Prepared sauces, excluding tomato-based sauces and sauces comprised of 20 percent or more meat"
+2026-11,0.00073,"Commercial turf and grounds care equipment, including parts and attachments"
+2026-11,0.00073,Photographic and photocopying equipment
+2026-11,0.00072,"Beef and veal products, fresh or frozen"
+2026-11,0.00071,"Winches, aerial work platforms, and automotive wrecker hoists, including parts and attachments"
+2026-11,0.00071,Hospital beds and specialized hospital furniture
+2026-11,0.0007,"Speed changers, drives, gears"
+2026-11,0.00069,"Fluid power cylinders, actuators, accumulators, cushions, & parts"
+2026-11,0.00069,"Resistance welders, components, accessories, and electrodes"
+2026-11,0.00067,Precision measuring tools
+2026-11,0.00067,Other power transmission equipment
+2026-11,0.00066,"Metal pipe fittings, flanges, and unions"
+2026-11,0.00066,Fluid meters and counting devices
+2026-11,0.00066,Mixed fertilizers
+2026-11,0.00065,"Farm dairy equipment, sprayers and dusters, farm blowers, and attachments"
+2026-11,0.00065,Specialty glass
+2026-11,0.00064,Broilers and other meat type chickens
+2026-11,0.00064,Costume jewelry and novelties
+2026-11,0.00064,"Construction machinery for mounting (excluding parts, winches, snow clearing attachments)"
+2026-11,0.00064,Head rice
+2026-11,0.00064,Nickel and nickel-base alloy mill shapes
+2026-11,0.00063,Domestic water heaters
+2026-11,0.00063,"Construction wheel and crawler tractors, dozers, self-propelled log skidders, etc."
+2026-11,0.00062,Other agricultural chemicals
+2026-11,0.00062,Raw liquid whey
+2026-11,0.00062,Advertising agency services
+2026-11,0.00062,Security guard services
+2026-11,0.00061,Bookkeeping and compilation
+2026-11,0.00061,"Warehousing, storage, and related services"
+2026-11,-0.00061,Bulk fluid milk and cream
+2026-11,0.00061,Commercial food products machinery (except packaging and cooking equipment)
+2026-11,0.00061,"Motorcycles, including three-wheel motorbikes, motorscooters, mopeds, and parts"
+2026-11,0.00059,Storage batteries
+2026-11,-0.00058,Cellular phone and other wireless telecommunication services
+2026-11,0.00058,Ready-mix concrete
+2026-11,0.00057,Fluid power hose and tube fittings
+2026-11,0.00055,Miscellaneous textile products/services
+2026-11,0.00054,Domestic water systems
+2026-11,0.00054,Other motors and generators
+2026-11,0.00053,Personal safety equipment and clothing
+2026-11,0.00053,"Electronic coils, transformers, and other inductors"
+2026-11,0.00053,"Industrial food products machinery for processing foods, beverages, & animal & fowl feed"
+2026-11,0.00053,Truck and bus bodies sold separately
+2026-11,0.00052,Desktop and portable device application software publishing
+2026-11,0.00052,"Barrels, drums, pails and other metal containers"
+2026-11,0.00052,"Canned fruits, excluding baby foods"
+2026-11,0.00052,Flooring and floor coverings retailing
+2026-11,0.00051,"Paperboard, excluding corrugated paperboard in sheets and rolls"
+2026-11,0.00051,Ornamental and architectural metal work
+2026-11,0.00051,Financial auditing
+2026-11,0.00051,"Ship repair, military"
+2026-11,0.00051,Glass containers (including value of packaging)
+2026-11,0.00051,Cold finished steel bars and bar shapes
+2026-11,0.00051,Sales of religious books
+2026-11,0.0005,General millwork
+2026-11,0.00049,Particleboard and fiberboard
+2026-11,0.00048,Residential property management fees
+2026-11,0.00048,Miscellaneous engine equipment
+2026-11,0.00047,Ice cream and frozen desserts
+2026-11,0.00046,OEM finishes excluding marine coatings
+2026-11,0.00046,"Industrial process furnaces and ovens, except parts and attachments"
+2026-11,0.00046,Miscellaneous converted paper and paperboard products
+2026-11,-0.00046,Other wired telephone services
+2026-11,0.00046,Sawmill and woodworking machinery
+2026-11,0.00045,Bookkeeping and compilation (partial)
+2026-11,0.00045,Cast iron scrap
+2026-11,0.00045,"Gum and wood chemicals, including wood distillation products"
+2026-11,0.00044,Softwood veneer and plywood
+2026-11,0.00044,Business process management services (partial)
+2026-11,0.00044,Builders' hardware
+2026-11,0.00043,"Inboard motorboats, including commercial and military (except sailboats and lifeboats)"
+2026-11,0.00043,"Other heating equipment, non-electric, including parts"
+2026-11,0.00043,"Gasoline engines (except aircraft, automobile, highway truck, bus & tank)"
+2026-11,0.00042,Books printing
+2026-11,0.00042,Electrical integrating instruments and other instruments to measure electricity
+2026-11,0.00041,"Other nonresidential buildings, gross rents"
+2026-11,0.00041,Financial and legal printing (lithographic)
+2026-11,0.00041,Men's and boys' cut and sew apparel
+2026-11,0.0004,All other coated and processed papers
+2026-11,0.0004,Small arms
+2026-11,0.0004,Prefabricated structural members
+2026-11,0.0004,"Nonmilitary self-propelled ships, new construction"
+2026-11,0.0004,Clay and stone mining and quarrying
+2026-11,0.00039,Paper industries machinery
+2026-11,0.00039,"Softwood lumber, not edge worked"
+2026-11,-0.00039,Pharmaceuticals acting on the digestive or the genito-urinary systems
+2026-11,0.00039,Rough rice
+2026-11,0.00038,"Brooms, brushes and mops"
+2026-11,0.00038,Pharmaceuticals for veterinary use
+2026-11,0.00037,"Ordnance and ordnance accessories, n.e.c."
+2026-11,0.00037,Cottage cheese
+2026-11,0.00037,Local residential wired telephone service
+2026-11,0.00037,Metal machining centers
+2026-11,0.00037,Integral horsepower motors and generators (excluding land transportation types)
+2026-11,0.00036,"Secondary copper, alloyed and unalloyed"
+2026-11,0.00035,Industrial spraying equipment
+2026-11,0.00035,"Mirrors (decorated and undecorated), made from purchased glass"
+2026-11,-0.00035,Radio advertising time sales
+2026-11,0.00035,Gaskets and gasketing material
+2026-11,0.00034,"Parts & accesories for turbines, turbine generators, and turbine generator sets"
+2026-11,0.00034,News and other low grade recyclable paper
+2026-11,0.00034,Magazine and periodical printing
+2026-11,0.00034,Catalog and directory printing
+2026-11,0.00034,"Other accounting services, including billing and review (partial)"
+2026-11,0.00033,"Industrial buildings, gross rents"
+2026-11,0.00033,Recyclable plastics
+2026-11,0.00033,Recreational activity instruction fees (partial)
+2026-11,0.00033,Furnishings wholesaling
+2026-11,0.00033,"Farm service buildings and other prefabricated and portable buildings, steel and aluminum"
+2026-11,0.00032,"Nonmetallic coated abrasive products and buffing wheels, polishing wheels, and laps"
+2026-11,0.00032,Capacitors and resistors for electronic circuitry
+2026-11,0.00032,"Finished manmade, silk, and other natural fiber (exc. cotton and wool) broadwoven fabrics"
+2026-11,0.00032,"Parts and attachments for consumer lawn, garden, and snow equipment"
+2026-11,0.00032,Metal stampings n.e.c.
+2026-11,0.00032,High grade recyclable paper (including pulp substitutes and deinking)
+2026-11,0.00031,"Vitreous china, porcelain, and earthenware table and kitchenware and other pottery products"
+2026-11,0.00031,Sorghum
+2026-11,0.00031,Nonresidential property management fees
+2026-11,0.0003,"Men's footwear (size 6 and larger), excluding athletic"
+2026-11,0.0003,"Furnaces and heaters, including parts"
+2026-11,0.0003,"Panels, parts, and sections for prefabricated buildings, steel and aluminum"
+2026-11,0.0003,Architectural services
+2026-11,0.0003,Fluid power pumps and parts
+2026-11,-0.0003,Local cable system advertising time sales
+2026-11,0.00029,"Perfumes, toilet waters, and colognes"
+2026-11,0.00029,Spun cotton yarns
+2026-11,0.00029,"Filters, crystals, and transducers"
+2026-11,0.00029,Sales and subscriptions of periodicals
+2026-11,0.00028,Precast concrete products
+2026-11,0.00028,Newsprint
+2026-11,0.00027,Dairy and milk products plant machinery and equipment
+2026-11,0.00027,"Planting, seeding, and fertilizing machinery and attachments"
+2026-11,0.00026,"Hides, skins, and pelts, made in slaughtering plants"
+2026-11,0.00026,All other boats (excluding military and commercial)
+2026-11,0.00026,Parts and accessories for air conditioning and heat transfer equipment
+2026-11,0.00026,All other miscellaneous optical instruments and lenses
+2026-11,-0.00025,Iron ores
+2026-11,0.00025,"Electric lamp bulbs, tubes, and components"
+2026-11,-0.00025,Long distance residential wired telephone service
+2026-11,0.00025,"Affiliate agreements, programming sales, and retransmission fees for cable and broadcast tv"
+2026-11,-0.00025,"Lamb/mutton, fresh or frozen, not canned or made into sausage, made in slaughtering plants"
+2026-11,0.00024,Other metal ores
+2026-11,0.00024,Nuclear radiation detection & monitoring instruments
+2026-11,0.00023,Steam and hot water equipment
+2026-11,0.00023,"Parts & accessories for internal combustion engines, ex. aircraft & gasoline automotive engines"
+2026-11,0.00023,"Greige manmade, silk, and other natural fiber (exc cotton/wool) broadwoven fabrics"
+2026-11,0.00023,"Biological products, excluding diagnostic, for veterinary, industrial, and all other misc. uses"
+2026-11,0.00022,Other ferrous scrap
+2026-11,0.00022,Harvesting machinery (except hay and straw) and attachments
+2026-11,-0.00022,"Processed eggs (dried, frozen, or liquid)"
+2026-11,-0.00022,Hay and hayseeds
+2026-11,0.00021,"Refrigerant compressors, except automotive"
+2026-11,0.00021,Rubber and plastic belts and belting
+2026-11,-0.0002,Other beverage materials
+2026-11,0.0002,"Soybean cake, meal, and byproducts"
+2026-11,0.0002,Pharmaceuticals affecting parasitic and infective diseases
+2026-11,0.00019,Sweet potatoes
+2026-11,0.00019,"Parts for construction machinery and equipment, sold separately"
+2026-11,0.00018,Vehicle and industrial scales
+2026-11,0.00018,Nonmetallic abrasive products (including diamond abrasives)
+2026-11,0.00018,Aluminum castings
+2026-11,0.00017,"Relays for electronic circuitry, industrial control overload, and switchgear type"
+2026-11,0.00017,Hardwood veneer and plywood
+2026-11,0.00017,Other machine tool attachments and accessories
+2026-11,0.00017,"Affiliate agreements, programming sales, and network compensation for radio"
+2026-11,0.00017,Wood boxes
+2026-11,0.00017,Parts and attachments for industrial process furnaces and ovens
+2026-11,-0.00017,Arrangement of domestic flights (partial)
+2026-11,0.00016,Rebuilt metal-forming machine tools and parts for metal-forming machine tools
+2026-11,0.00016,"Nonmetallic sized grains, powders, and flour abrasives (incl. graded only)"
+2026-11,0.00016,"Fiber cans, tubes, and similar fiber products"
+2026-11,0.00016,"Roofing asphalts, pitches, coatings, and cement"
+2026-11,0.00016,Arrangement of freight and cargo
+2026-11,0.00016,Ice cream mixes and related products
+2026-11,0.00016,Packing and sealing
+2026-11,0.00016,Heavy gauge springs
+2026-11,0.00016,Steel cans and tinware end products
+2026-11,0.00016,Fabricated steel plate
+2026-11,0.00016,Parts and supplies for motors and generators
+2026-11,-0.00016,"Tea in consumer packages, exc. canned ice tea"
+2026-11,0.00015,Hair preparations (including shampoos)
+2026-11,0.00015,"Commercial, institutional and industrial electric lighting fixtures"
+2026-11,-0.00015,"Milled rice (incl second heads, screenings, brewers, bran, sharps, rice flour, and byproducts)"
+2026-11,0.00015,Business Internet access services
+2026-11,0.00015,Rebuilt metal-cutting machine tools and parts for metal-cutting machine tools
+2026-11,0.00015,Railway maintenance of way equipment and parts
+2026-11,0.00014,Parts and attachments for air and gas compressors and vacuum pumps
+2026-11,0.00014,"Creams, lotions, and oils, excluding shaving, hair, and deodorant"
+2026-11,-0.00014,Other major household appliances including room air-conditioners
+2026-11,0.00014,Other general job printing
+2026-11,0.00014,"Prefabricated metal building systems (excl. farm service bldgs, residential bldgs, and parts)"
+2026-11,0.00014,Other spun noncellulosic and natural fiber (excluding cotton and wool) yarns
+2026-11,0.00014,Mineral wool for thermal and acoustical envelope insulation
+2026-11,0.00014,Other gray and ductile iron castings
+2026-11,0.00014,Spun synthetic yarns
+2026-11,0.00014,"Gas welding and cutting equipment, parts, attachments, and accessories"
+2026-11,0.00013,"Pharmaceuticals affecting neoplasms, the endocrine system, & metabolic diseases"
+2026-11,0.00013,Allied and miscellaneous paint products
+2026-11,0.00013,Other printing machinery and equipment
+2026-11,0.00013,All other miscellaneous refrigeration and air-conditioning equipment
+2026-11,0.00013,Measuring and dispensing pumps and parts and attachments
+2026-11,-0.00013,"Power cranes, draglines, & shovels (excavators) (incl. surface mining equip.) (excluding parts)"
+2026-11,0.00013,Metal coating and allied services
+2026-11,0.00013,"Vitreous plumbing fixtures, china lavatories, & flush tanks, incl. plumbing accessories"
+2026-11,0.00013,Filters and strainers
+2026-11,0.00012,"Pies (fruit, cream, and custard), excluding frozen"
+2026-11,0.00012,Newspaper subscription and single copy sales
+2026-11,0.00012,"Farm plows, harrows, rollers, pulverizers, etc., and attachments"
+2026-11,0.00012,Steel investment castings
+2026-11,0.00012,Parts and attachments for elevators and moving stairs (sold separately)
+2026-11,-0.00012,Arrangement of cruises and tours
+2026-11,0.00012,"Metal grinding, polishing, buffing, honing, and lapping machines"
+2026-11,0.00012,All other nonmetallic mineral products
+2026-11,0.00012,Apparel made in knitting mills
+2026-11,0.00012,Other lighting equipment
+2026-11,0.00012,"Externally threaded fasteners, except aircraft types"
+2026-11,0.00012,Greige cotton broadwoven fabrics
+2026-11,0.00011,Prepared asphalt and tar roofing and siding products
+2026-11,0.00011,"Parts, attachments, and accessories for computer terminals and peripherals"
+2026-11,0.00011,"Other sweet goods, excluding frozen"
+2026-11,-0.00011,Speakers and commercial sound equipment
+2026-11,0.00011,"Arc welding electrodes, metal"
+2026-11,0.00011,All-distance business wired telephone service (partial)
+2026-11,0.00011,Raw cane sugar and sugarcane mill products and byproducts
+2026-11,0.00011,"Other welding equipment, components, and accessories (excluding arc, resistance, and gas)"
+2026-11,0.00011,Computer terminals (including POS and funds-transfer devices) and other computer peripherals
+2026-11,0.00011,Advertising printing
+2026-11,0.00011,Resilient floor coverings
+2026-11,-0.00011,Metal and nonmetallic minerals mining services
+2026-11,0.0001,"Off-highway trucks, haulers, truck-type tractor chassis, trailers, etc. (excluding parts)"
+2026-11,0.0001,"Steel nails, staples, tacks, spikes and brads"
+2026-11,0.0001,"Plumbing fixtures, fittings, and trim"
+2026-11,0.0001,"Women's footwear (size 4 and larger), excluding athletic"
+2026-11,0.0001,Rubber and plastics hose
+2026-11,0.0001,"Checkbooks, blankbooks, looseleaf binders, and devices"
+2026-11,0.0001,Slaughter turkeys
+2026-11,0.0001,"Nonpropelled ships, new construction"
+2026-11,0.0001,Transportation equipment hardware
+2026-11,9e-05,"Parts for farm machinery, for sale separately"
+2026-11,9e-05,Treated wood
+2026-11,-9e-05,Pipeline transportation of natural gas
+2026-11,9e-05,"Coated fabrics, not rubberized"
+2026-11,9e-05,Barley
+2026-11,9e-05,"Canned, cooked, smoked or prepared poultry"
+2026-11,-9e-05,"Molded pulp goods, including egg cartons, florists pots, food trays, etc."
+2026-11,9e-05,"Nonthreaded metal fasteners, except aircraft types"
+2026-11,-9e-05,Primary batteries
+2026-11,9e-05,Industrial patterns
+2026-11,8e-05,Parts and accessories for conveyors and conveying systems
+2026-11,8e-05,Parts and attachments for oil and gas field machinery and equipment
+2026-11,8e-05,"Rubber and plastics footwear, including athletic footwear"
+2026-11,8e-05,Recyclable glass
+2026-11,8e-05,"Lead pencils, art goods, office supplies and small office equipment, excluding paper"
+2026-11,8e-05,"Logs, bolts, timber, pulpwood and wood chips"
+2026-11,8e-05,"Leather belts, made from purchased materials"
+2026-11,8e-05,Other parts and components for manufacturing
+2026-11,8e-05,"Hardwood lumber, not edge worked"
+2026-11,8e-05,"Warp knit goods, knit and finished in the same establishment"
+2026-11,-8e-05,Dried and dehydrated food
+2026-11,-8e-05,"Flat glass (float, sheet, and plate process)"
+2026-11,7e-05,Finished cotton broadwoven fabrics
+2026-11,7e-05,"Mineral wool for industrial, equipment, and appliance insulation"
+2026-11,7e-05,Haying machinery and attachments
+2026-11,7e-05,"Pressure and soil pipe and fittings, cast iron"
+2026-11,7e-05,Metal household furniture
+2026-11,7e-05,"Other footwear, excluding rubber and plastic soled footwear"
+2026-11,-7e-05,Other metal-cutting machine tools
+2026-11,7e-05,Manifold business forms printing
+2026-11,7e-05,Parts for fluid power valves
+2026-11,7e-05,Household vacuum cleaners and other floor care machines (including parts and attachments)
+2026-11,-7e-05,"Window shades, blinds, and accessories"
+2026-11,7e-05,Metal heat treating
+2026-11,7e-05,"Inboard-outdrive boats, including commercial and military (except sailboats and lifeboats)"
+2026-11,6e-05,Aircraft repair and maintenance (partial)
+2026-11,6e-05,"Canned jams, jellies, and preserves"
+2026-11,6e-05,"Power-driven handtools, including parts and attachments"
+2026-11,6e-05,Pickles and other pickled products
+2026-11,6e-05,Electrometallurgical ferroalloy products
+2026-11,6e-05,Titanium and titanium-base alloy mill shapes
+2026-11,6e-05,Metal doors and frames (except storm)
+2026-11,6e-05,Aircraft engine instruments
+2026-11,6e-05,"Metal abrasives including steel and iron grid, shot, and sand, and other metal abrasives"
+2026-11,6e-05,Thread
+2026-11,6e-05,"Spun wool yarns, including new, reused, and reprocessed"
+2026-11,-5e-05,Other transformers and parts for transformers
+2026-11,5e-05,Refrigeration condensing units
+2026-11,-5e-05,Pharmaceuticals acting on the skin
+2026-11,-5e-05,Luggage and small leather goods
+2026-11,-5e-05,"Aircraft fasteners, except plastics (including aerospace)"
+2026-11,5e-05,Shaving preparations
+2026-11,5e-05,Elevators and moving stairways
+2026-11,5e-05,"Cookies, crackers, and related products"
+2026-11,5e-05,Metal plating and polishing
+2026-11,-5e-05,Other miscellaneous hardware
+2026-11,-5e-05,"Calendars, yearbooks, and other miscellaneous publishing sales"
+2026-11,-5e-05,"Leather and leather-like goods, n.e.c."
+2026-11,-4e-05,"Medicinal and botanical chemicals, drugs, and other products"
+2026-11,4e-05,"Sighting, tracking, and fire-control equipment, optical type"
+2026-11,4e-05,Furniture hardware
+2026-11,4e-05,Advertising space sales in periodicals
+2026-11,4e-05,"Pens, markers, mechanical pencils, and associated parts"
+2026-11,4e-05,Reproduction of audio and video media and software
+2026-11,-4e-05,Kaolin and ball clay
+2026-11,4e-05,"High alloy steel castings, excluding investment"
+2026-11,4e-05,Building or common brick
+2026-11,4e-05,"All other electrical equipment and components, except industrial"
+2026-11,-4e-05,Greeting card publishing sales
+2026-11,4e-05,Parts and attachments for mining machinery and equipment (sold separately)
+2026-11,-4e-05,"Toothpastes, denture cleaners, and mouthwashes"
+2026-11,4e-05,Jewelers' material and lapidary work
+2026-11,4e-05,Small arms ammunition
+2026-11,4e-05,Printing presses
+2026-11,3e-05,Executive search services
+2026-11,-3e-05,Household laundry equipment and parts
+2026-11,3e-05,Porch and lawn furniture
+2026-11,-3e-05,Cheese substitutes and imitations
+2026-11,-3e-05,Employment placement services
+2026-11,-3e-05,"Distilled and bottled liquor, excluding brandy"
+2026-11,3e-05,Industrial sand
+2026-11,-3e-05,All other miscellaneous fabricated products and recyclable materials
+2026-11,-3e-05,Support activities for coal mining
+2026-11,3e-05,Marking devices
+2026-11,3e-05,"Ferrous wire rope, cable, forms and strand"
+2026-11,3e-05,"Small electric household appliances, including fans"
+2026-11,-3e-05,"Cutlery, flatware (except precious), razors and razor blades"
+2026-11,-3e-05,"Military self-propelled ships, new construction"
+2026-11,3e-05,"Other alloy steel castings, except investment"
+2026-11,3e-05,Nonclay refractories (excluding dead-burned magnesia)
+2026-11,3e-05,"Nonupholstered household furniture, except wood and metal"
+2026-11,3e-05,Prestressed concrete products
+2026-11,-3e-05,"Graders, rollers & compactors, rough-terrain forklifts, scrapers, trenchers, etc. (excl. parts)"
+2026-11,-3e-05,"Metal kitchen utensil, pots, and pans"
+2026-11,-3e-05,Finished and unfinished leather
+2026-11,2e-05,Fractional horsepower motors and generators
+2026-11,2e-05,"Automatic environmental controls for monitoring residential, commercial, and appliance use"
+2026-11,2e-05,Gypsum products
+2026-11,2e-05,Clay refractories
+2026-11,2e-05,"Clay floor and wall tile, glazed and unglazed (including quarry tile and ceramic mosaic tile)"
+2026-11,2e-05,"Ammunition, except for small arms"
+2026-11,2e-05,"Portable residential lighting fixtures, including parts and accessories"
+2026-11,2e-05,Print advertising space sales in directories and mailing lists
+2026-11,2e-05,"Ship repair, nonmilitary"
+2026-11,2e-05,Tire cord and tire fabrics
+2026-11,2e-05,"Watches, clocks, watchcases, and parts"
+2026-11,2e-05,"Toys, games, and children's vehicles"
+2026-11,-2e-05,Domestic heating stoves
+2026-11,2e-05,All-distance residential wired telephone service
+2026-11,-2e-05,"Tractor shovel loaders (skid steer, wheel, crawler, and integral design backhoes)"
+2026-11,2e-05,"Retail, commercial, household, and mailing scales and balances"
+2026-11,2e-05,Marine cargo handling
+2026-11,1e-05,"Carbon steel castings, except investment"
+2026-11,-1e-05,"Formed products, except fasteners, made by cold-, warm-, or hot-heading processes"
+2026-11,1e-05,"Parts, attachments, and accessories for scales and balances"
+2026-11,1e-05,"Tread rubber, tire sundries, and repair materials"
+2026-11,1e-05,"Textile machinery (except parts, attachments, and accessories)"
+2026-11,1e-05,Long distance business wired telephone and other toll service
+2026-11,1e-05,"Fasteners, zippers, buttons, needles, pins, and buckles"
+2026-11,1e-05,"Other airport operations, excluding aircraft maintenance and repair"
+2026-11,1e-05,"Commercial, geophysical, meteorological, surveying & all other measuring & controlling devices"
+2026-11,1e-05,"Weft (circular) knit fabrics, knit and finished in the same establishment (excluding hosiery)"
+2026-11,-1e-05,"Internally threaded fasteners, except aircraft types"
+2026-11,0.0,Woven and braided narrow fabrics
+2026-11,-0.0,Concrete pipe
+2026-11,0.0,Hardwood cut stock and dimension
+2026-11,0.0,Aircraft repair and maintenance
+2026-11,0.0,Textile machinery parts and attachments
+2026-11,0.0,Other forge shop products
+2026-11,-0.0,Hardwood flooring
+2026-11,0.0,"Warp knit fabrics, greige goods (excluding hosiery)"
+2026-11,0.0,Metal-forming machine tools (except rebuilt and parts)
+2026-11,0.0,Printing machinery and equipment
+2026-11,0.0,Tradebinding and related work
+2026-11,0.0,"Prepress services, including platemaking"
+2026-11,0.0,"Residential electric lighting fixtures, except portable"
+2026-11,-0.0,"Hardwood lumber, made from purchased lumber, cut stock, and dimension"
+2026-11,0.0,"Other home electronic equipment, including television receivers and automotive A/V equipment"
+2026-11,0.0,Advertising space sales in newspapers
+2026-11,-0.0,"Cement, hydraulic"
+2026-11,0.0,Oats
+2026-11,0.0,Rye
+2026-11,-0.0,Slaughter sows
+2026-11,0.0,Slaughter lambs
+2026-11,0.0,Slaughter ducks
+2026-11,0.0,"Lard, made in slaughtering plants"
+2026-11,0.0,"Weft (circular) knit fabrics, greige goods (excluding hosiery)"
+2026-11,0.0,Finished wool broadwoven fabrics and felts
+2026-11,0.0,"Lace & net goods, all leavers & Nottingham lace machine products, incl. bobbinets/barmen laces"
+2026-11,0.0,Softwood cut stock and dimension
+2026-11,0.0,"Softwood lumber, made from purchased lumber"
+2026-11,0.0,"Softwood lumber, made from purchased lumber, cut stock, and dimension"
+2026-11,0.0,"Hardwood lumber, made from purchased lumber"
+2026-11,0.0,"Wood ties, siding, shingles, and shakes, and contract sawing of logs owned by others"
+2026-11,0.0,"Sawn wood fence stock, wood lath, and contract resawing and planing"
+2026-11,0.0,Prefabricated wood buildings and components
+2026-11,0.0,Contract wood preservation
+2026-11,0.0,Hardboard products
+2026-11,0.0,Standard and pearlitic malleable iron castings
+2026-11,0.0,Steel wire
+2026-11,0.0,"Castings, nonferrous (except aluminum)"
+2026-11,0.0,Enameled iron and metal sanitary ware
+2026-11,0.0,"Ferrous wire cloth, other woven wire products"
+2026-11,0.0,Wire springs
+2026-11,0.0,"Oil and gas field drilling, surveying, and cementing machinery (except parts sold separately)"
+2026-11,0.0,"Parts and attachments for small electric household appliances, including fan parts"
+2026-11,0.0,Structural concrete block
+2026-11,0.0,Decorative concrete block
+2026-11,0.0,Concrete brick
+2026-11,0.0,Concrete pavers
+2026-11,0.0,"Glazed brick and other brick (paving, floor, and sewer)"
+2026-11,0.0,"Structural clay products, n.e.c."
+2026-11,0.0,Stemmed and redried tobacco
+2026-11,0.0,Candles
+2026-11,0.0,Rail transportation of passengers
+2026-11,0.0,"Towing, tugging, docking and related services"
+2026-11,0.0,Operation of port waterfront terminals
+2026-11,0.0,"Disability insurance, including accidental death"

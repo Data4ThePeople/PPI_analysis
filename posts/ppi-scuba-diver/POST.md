@@ -1,10 +1,10 @@
 ---
 title: "Exploring the hidden depths of the Producer Price Index"
-subtitle: A free, animated chart of every item in the Producer Price Index for final demand, sized by how much it added to or took away from the 12-month change, every month from November 2016 to October 2026.
+subtitle: A free, animated chart of every item in the Producer Price Index for final demand, sized by how much it added to or took away from the 12-month change, every month from December 2016 to November 2026.
 slug: ppi-scuba-diver
 date: 2026-10-19
 time: 07:00:00-04:00
-updated: 2026-11-13
+updated: 2026-12-15
 updated_time: 08:45:00-05:00
 prismic_id: atXuuhIAACgAouk0
 section: Visualization
@@ -14,9 +14,9 @@ meta_title: "Producer Price Index (PPI) by Item, Every Month Since 2016"
 description: "Explore the Producer Price Index (PPI) item by item: what pushed wholesale prices up or down each month since 2016. A free, interactive tool."
 keywords: producer price index, PPI, PPI final demand, PPI by item, PPI components, PPI data, what is driving PPI, wholesale inflation
 schema_type: dataset
-dataset_name: Contributions of each commodity to the 12-month change in PPI final demand, November 2016 to October 2026
-dataset_description: "How many percentage points each of the roughly 820 most detailed commodities in the Producer Price Index for final demand (series WPUFD4, not seasonally adjusted) added to or took away from the 12-month change, every month from November 2016 to October 2026, from BLS commodity indexes and final demand relative importance tables. Items with no published index use their parent category's change. Each month is checked against the published change and flagged when it misses a strict tie-out; months before July 2022 are flagged because BLS published one-decimal indexes then."
-temporal: 2016-11/2026-10
+dataset_name: Contributions of each commodity to the 12-month change in PPI final demand, December 2016 to November 2026
+dataset_description: "How many percentage points each of the roughly 820 most detailed commodities in the Producer Price Index for final demand (series WPUFD4, not seasonally adjusted) added to or took away from the 12-month change, every month from December 2016 to November 2026, from BLS commodity indexes and final demand relative importance tables. Items with no published index use their parent category's change. Each month is checked against the published change and flagged when it misses a strict tie-out; months before July 2022 are flagged because BLS published one-decimal indexes then."
+temporal: 2016-12/2026-11
 spatial: United States
 measured: Contribution to 12-month PPI final demand change|percentage points; 12-month price change by commodity|percent; Relative importance (share of final demand)|percent
 sources: https://www.bls.gov/ppi/|https://www.bls.gov/ppi/tables/
@@ -28,8 +28,8 @@ same_as: https://github.com/Data4ThePeople/PPI_analysis
 app_url: https://data4thepeople.github.io/PPI_analysis/dist/index.html
 app_name: The PPI Scuba Diver
 app_category: EducationalApplication
-app_description: Free animated chart of which items pushed U.S. wholesale prices (PPI final demand) up and down each month since November 2016, drawn as a scuba diver weighed down by anchors and lifted by floats.
-app_features: Every commodity in PPI final demand, sized by its contribution|Every month from November 2016 to October 2026|Play at 1x, 2x or 4x|Hover or tap any item for its price change and weight|Table view of every item, sortable|Tie-out shown for every month|Free, no sign-up
+app_description: Free animated chart of which items pushed U.S. wholesale prices (PPI final demand) up and down each month since December 2016, drawn as a scuba diver weighed down by anchors and lifted by floats.
+app_features: Every commodity in PPI final demand, sized by its contribution|Every month from December 2016 to November 2026|Play at 1x, 2x or 4x|Hover or tap any item for its price change and weight|Table view of every item, sortable|Tie-out shown for every month|Free, no sign-up
 drop_cap: false
 heading_spacer: 20px
 caption_spacer: 20px
@@ -38,7 +38,7 @@ dividers: false
 
 # Exploring the hidden depths of the Producer Price Index
 
-<iframe src="https://data4thepeople.github.io/PPI_analysis/dist/index.html#embed=1" width="100%" height="780" loading="lazy" style="border:0" title="The PPI Scuba Diver: every item in PPI final demand, November 2016 to October 2026"></iframe>
+<iframe src="https://data4thepeople.github.io/PPI_analysis/dist/index.html?v=20261215#embed=1" width="100%" height="780" loading="lazy" style="border:0" title="The PPI Scuba Diver: every item in PPI final demand, December 2016 to November 2026"></iframe>
 
 ::: spacer 40px
 
@@ -52,7 +52,7 @@ dividers: false
 
 ::: spacer
 
-This chart breaks the Producer Price Index for final demand into every item the Bureau of Labor Statistics (BLS) weights in it, about 820 in a typical month, and shows how much each one added to or took away from the 12-month change. It covers every month from November 2016 to October 2026. It is free to use and needs no sign-in. It is the companion to our [CPI Hot Air Balloon](https://www.data4thepeople.com/p/what-is-driving-cpi), which does the same for consumer prices.
+This chart breaks the Producer Price Index for final demand into every item the Bureau of Labor Statistics (BLS) weights in it, about 820 in a typical month, and shows how much each one added to or took away from the 12-month change. It covers every month from December 2016 to November 2026. It is free to use and needs no sign-in. It is the companion to our [CPI Hot Air Balloon](https://www.data4thepeople.com/p/what-is-driving-cpi), which does the same for consumer prices.
 
 The Producer Price Index (PPI) measures the prices U.S. businesses receive for what they sell. "Final demand" is the part sold to final buyers: households, businesses buying equipment, governments and buyers overseas. It covers goods, services and construction. It is not what consumers pay at the register, and it includes the margins that wholesalers and retailers earn, which is why items such as "car dealers' margins" appear in the chart.
 
@@ -64,7 +64,7 @@ Our items add up closely to BLS's published figure from July 2022 on. Before tha
 
 ::: spacer
 
-**1. Press Play.** The diver moves through every month from November 2016 to October 2026. The 1x, 2x and 4x buttons set the speed. The space bar starts and stops it.
+**1. Press Play.** The diver moves through every month from December 2016 to November 2026. The 1x, 2x and 4x buttons set the speed. The space bar starts and stops it.
 
 **2. Pick a month.** Drag the slider, use the ‹ and › buttons, or press the left and right arrow keys to move one month at a time.
 
@@ -87,11 +87,11 @@ Our items add up closely to BLS's published figure from July 2022 on. Before tha
 - **Gray circle.** The part of BLS's published change that our items do not add up to. Point at it to see its size. In recent months it is too small to see with the naked eye (which shows how closely our items match BLS's figure) but it is still there.
 - **Labels.** The five largest anchors and floats are labeled on wider screens.
 - **Date axis.** The shaded months are the ones where BLS published its index to one decimal place. An amber dot marks every month that misses our tie-out test.
-- **Preliminary months.** BLS revises the PPI for four months after it first comes out. July to October 2026 are preliminary and will change.
+- **Preliminary months.** BLS revises the PPI for four months after it first comes out. August to November 2026 are preliminary and will change.
 
 ### What it shows right now
 
-In October 2026, PPI final demand was 6.5% higher than a year earlier. It was the largest 12-month increase since November 2022, and 14 items with their own published index rose more than 50%. BLS's index was 160.248, against 150.439 in October 2025. Our 823 items add up to 6.527%, which is 0.007 points more than BLS's figure, so the month passes our tie-out test. Of those items, 114 had no published index for the months needed, and they carried 1.5% of final demand.
+In November 2026, PPI final demand was 5.7% higher than a year earlier, down from 6.3% in October. Fourteen items with their own published index rose more than 50%. BLS's index was 159.184, against 150.580 in November 2025. Our 823 items add up to 5.719%, which is 0.005 points more than BLS's figure, so the month passes our tie-out test. Of those items, 114 had no published index for the months needed, and they carried 1.5% of final demand.
 
 Gasoline added the most, 0.76 points, with a price 66.1% higher than a year earlier. Fuel retailing margins took away the most, 0.12 points.
 
@@ -151,7 +151,7 @@ In December 2019, December 2021 and December 2024, BLS printed 0.000 for a few i
 
 ### Step 5: Pick the months
 
-The chart shows 10 years, November 2016 to October 2026. Before we looked at any results, we set three rules a month must meet to pass our tie-out test:
+The chart shows 10 years, December 2016 to November 2026. Before we looked at any results, we set three rules a month must meet to pass our tie-out test:
 
 1. Both of BLS's index values in the 12-month change were published to three decimal places.
 2. Our items add up to BLS's published change within 0.05 points, half of the 0.1 point BLS rounds its 12-month changes to.
@@ -161,11 +161,11 @@ We show every month, including the ones that fail, and flag those that do.
 
 ### Step 6: Check the numbers
 
-The 52 months from July 2022 to October 2026 pass. In those months, our items are off from BLS's figure by 0.013 points on average, and by 0.040 points at most (May 2026). In 43 of them, they are within 0.02 points.
+The 53 months from July 2022 to November 2026 pass. In those months, our items are off from BLS's figure by 0.012 points on average, and by 0.040 points at most (May 2026). In 44 of them, they are within 0.02 points.
 
-The 68 months from November 2016 to June 2022 are flagged, all because the index a year earlier was published to one decimal place. Rounding to one decimal can move a 12-month change by up to about 0.09 points by itself. Thirty-three of those months also miss by more than 0.05 points, by as much as 0.26 points in October 2019. The months from July 2021 to June 2022 land within 0.05 points, but because the earlier index was rounded, a close match there may be luck.
+The 67 months from December 2016 to June 2022 are flagged, all because the index a year earlier was published to one decimal place. Rounding to one decimal can move a 12-month change by up to about 0.09 points by itself. Thirty-two of those months also miss by more than 0.05 points, by as much as 0.26 points in October 2019. The months from July 2021 to June 2022 land within 0.05 points, but because the earlier index was rounded, a close match there may be luck.
 
-In 21 months, from November 2016 to January 2021, the miss is larger than rounding of BLS's headline index can explain by itself. The note under the chart says so in those months. The rest very likely comes from the estimated items, which carried 6% to 9% of the weight before 2021, together with rounding in the item indexes, which were also published to one decimal place then.
+In 20 months, from December 2016 to January 2021, the miss is larger than rounding of BLS's headline index can explain by itself. The note under the chart says so in those months. The rest very likely comes from the estimated items, which carried 6% to 9% of the weight before 2021, together with rounding in the item indexes, which were also published to one decimal place then.
 
 In 49 of the 120 months, our items round to a different one-decimal figure than BLS's. The chart shows both.
 
@@ -193,11 +193,11 @@ BLS releases the PPI each month and revises the last four months each time. We p
 
 **Estimated items are less reliable.** About 1% to 2% of final demand had no published index in recent months, and 6% to 9% before 2021. Each of those items moves with its category, which may not match its own price.
 
-**The 2026 gap runs one way.** In every month of 2026 so far, our items add up to a little more than BLS's figure, by 0.007 to 0.040 points. We have not found the cause.
+**The 2026 gap runs one way.** In every month of 2026 so far, our items add up to a little more than BLS's figure, by 0.004 to 0.040 points. We have not found the cause.
 
 **Some weights are our estimates.** The weights we filled in for December 2019, 2021 and 2024 are close to what BLS later printed but not the same.
 
-**Recent months will change.** July to October 2026 are preliminary.
+**Recent months will change.** August to November 2026 are preliminary.
 
 **The data is not seasonally adjusted.** Seasonal items, such as fresh fruit and vegetables, can swing widely from one month to the next.
 
@@ -217,11 +217,11 @@ The code, the build steps and the published files are at [github.com/Data4ThePeo
 
 ### What is the PPI Scuba Diver?
 
-An animated chart of every item in the Producer Price Index for final demand. The diver sits as deep as the 12-month change. Items that added to it hang below as anchors, and items that took away from it float above. It covers every month from November 2016 to October 2026.
+An animated chart of every item in the Producer Price Index for final demand. The diver sits as deep as the 12-month change. Items that added to it hang below as anchors, and items that took away from it float above. It covers every month from December 2016 to November 2026.
 
 ### What is the Producer Price Index (PPI)?
 
-The Producer Price Index (PPI) measures the prices U.S. businesses receive for the goods, services and construction they sell. The Bureau of Labor Statistics publishes it each month. Its headline measure is final demand, the part sold to final buyers. In September 2026, PPI final demand was 6.3% higher than a year earlier.
+The Producer Price Index (PPI) measures the prices U.S. businesses receive for the goods, services and construction they sell. The Bureau of Labor Statistics publishes it each month. Its headline measure is final demand, the part sold to final buyers. In November 2026, PPI final demand was 5.7% higher than a year earlier.
 
 ### What is PPI final demand?
 
@@ -233,7 +233,7 @@ The CPI measures prices consumers pay. The PPI measures prices businesses receiv
 
 ### What is driving PPI right now?
 
-In October 2026, PPI final demand was 6.5% higher than a year earlier. Gasoline added the most, 0.82 points, with a price 78.5% higher than a year earlier. System software publishing took away the most, 0.18 points.
+In November 2026, PPI final demand was 5.7% higher than a year earlier. Long-distance trucking added the most, 0.49 points, with a price 24.6% higher than a year earlier. Machinery and vehicle wholesaling took away the most, 0.31 points.
 
 ### Why do some months miss your tie-out test?
 

@@ -122,11 +122,13 @@ def encode(m):
     }
 
 
-def write_page(payload, filename, description):
+def write_page(payload, filename, description, template="template.html"):
     data = json.dumps(payload, separators=(",", ":")).replace("</", "<\\/")
     (PROCESSED / "page_data.json").write_text(data)
-    t = (SRC / "template.html").read_text()
+    t = (SRC / template).read_text()
     assert t.count("/*DATA*/{}") == 1
+    if "/*__D4CSS__*/" in t:                    # the shared chart theme, kept in src/ so the repo rebuilds alone
+        t = t.replace("/*__D4CSS__*/", (SRC / "d4tp_chart.css").read_text())
     t = t.replace("/*DATA*/{}", data)
 
     jsc = "/System/Library/Frameworks/JavaScriptCore.framework/Versions/Current/Helpers/jsc"
@@ -146,7 +148,7 @@ def write_page(payload, filename, description):
             f'<meta name="description" content="{description}">\n'
             + t[:head_end].replace('<meta charset="utf-8">\n', "") + "\n</head>\n<body>\n"
             + t[head_end:] + "\n</body>\n</html>\n")
-    DIST.mkdir(exist_ok=True)
+    (DIST / filename).parent.mkdir(parents=True, exist_ok=True)
     (DIST / filename).write_text(full)
 
     chrome = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -194,6 +196,11 @@ def main():
                f"Which items pushed U.S. wholesale prices (PPI final demand) up and down in every month from "
                f"{a} to {b}, drawn as a scuba diver weighed down by anchors and lifted by floats. "
                "Built by Data 4 The People.")
+    # The new site design (CHARTS.md, December 2026), built beside the live page until Eric approves it.
+    write_page(payload, "v2/index.html",
+               f"Which items pushed U.S. wholesale prices (PPI final demand) up and down in every month from "
+               f"{a} to {b}, drawn as a scuba diver weighed down by anchors and lifted by floats. "
+               "Built by Data 4 The People.", template="template_v2.html")
 
 
 if __name__ == "__main__":
