@@ -16,6 +16,7 @@ Since: 2026-12-15
 | 1  | Exploration and analysis | 2026-12-15 | six takeaways (headline, drivers, gasoline, trucking, margins, machinery wholesaling); charts/2026-11, CLAIMS.md, tie-out 0 differences, independent tie-out and why check done |
 | 2a | Draft with brackets resolved | 2026-12-15 | Claude-drafted at Eric's request; refinery utilization chart (03b) and EIA diesel 'our view' in gasoline; BLS 2015 quote in margins; #6 tractor example and what-if chart 07 (April 2027 largest pull); tie-out 0 differences in 1052 checks; publish December 16, 2026, 6:30 a.m. EST proposed |
 | 2b | Eric's edit, Claude's look-over | 2026-12-15 | Eric's opening on machinery margins vs. what people feel as inflation; edits 1-17 accepted (margins history chart 05b, CPI gasoline 'last week', diesel stocks and inventory viz link, DAT trucking paragraph restored, machinery wording); independent tie-out of new work resolved; charts on the December 15 palette; diver pause fix, embed v=20261215c; publish December 16, 2026, 6:30 a.m. EST |
+| 2c | Slice markup | 2026-12-15 | 101 slices; 9 chart images; 5px spacer under each section heading; diver embed 780px with ?v=20261215c; divider before the extras; 7 FAQ entries |
 
 ## Previous post: ppi-october-2026 (complete 2026-11-16)
 
@@ -163,3 +164,4 @@ None.
 - 2026-12-15 Edit 17 accepted: machinery 'about half' sentence reworded so 0.30 and 0.31 no longer read as two effects.
 - 2026-12-15 Step 2b confirmed by Eric.
 - 2026-12-15 Step 2c opened: importer convert-only, 101 slices, 9 images, embed 780px (v=20261215c), 7 FAQ entries; hero and hero_alt warnings expected until 2d.
+- 2026-12-15 Step 2c confirmed by Eric.
