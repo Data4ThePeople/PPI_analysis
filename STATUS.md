@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2c
+Step: 2d
 Since: 2026-12-15
 
 ## Steps
@@ -165,3 +165,4 @@ None.
 - 2026-12-15 Step 2b confirmed by Eric.
 - 2026-12-15 Step 2c opened: importer convert-only, 101 slices, 9 images, embed 780px (v=20261215c), 7 FAQ entries; hero and hero_alt warnings expected until 2d.
 - 2026-12-15 Step 2c confirmed by Eric.
+- 2026-12-15 Step 2d opened.
