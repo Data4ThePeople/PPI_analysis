@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2b
+Step: 2c
 Since: 2026-12-15
 
 ## Steps
@@ -162,3 +162,4 @@ None.
 - 2026-12-15 Diver fix (Eric): Pause now settles on the month the readout shows instead of freezing between two months (src/template.html, dist rebuilt, Chrome check passed); post embed cache-buster now v=20261215c.
 - 2026-12-15 Edit 17 accepted: machinery 'about half' sentence reworded so 0.30 and 0.31 no longer read as two effects.
 - 2026-12-15 Step 2b confirmed by Eric.
+- 2026-12-15 Step 2c opened: importer convert-only, 101 slices, 9 images, embed 780px (v=20261215c), 7 FAQ entries; hero and hero_alt warnings expected until 2d.
