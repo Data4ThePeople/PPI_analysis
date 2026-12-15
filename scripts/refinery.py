@@ -7,8 +7,7 @@ record-for-the-week checks the post leans on.
 
 Weeks are ISO weeks of the year, with week 53 folded into week 52. The gray band
 is the lowest and highest reading for each week in 2021-2025; the dotted line is
-the highest for each week in 1991-2025 (the weekly series starts in late 1990,
-so 1991 is its first full year).
+the highest for each week from the series start (November 1990) through 2025.
 """
 from __future__ import annotations
 
@@ -67,7 +66,7 @@ def main():
     df = load()
     base = df[(df.yr >= 2021) & (df.yr <= 2025)]
     lo, hi, avg = base.groupby("wk").v.min(), base.groupby("wk").v.max(), base.groupby("wk").v.mean()
-    rec = df[(df.yr >= 1991) & (df.yr <= 2025)].groupby("wk").v.max()
+    rec = df[df.yr <= 2025].groupby("wk").v.max()
     y25 = df[df.yr == 2025].groupby("wk").v.mean()
     y26 = df[df.yr == 2026]
     wks = np.arange(1, 53)
@@ -87,7 +86,7 @@ def main():
             color=d4.SERIES_TEXT[0], linespacing=1.05)
     ax.text(53.1, y25.values[-1] - 0.4, "2025", va="top", ha="left", fontsize=d4.LABEL_PT, fontweight="semibold",
             color=d4.SERIES_TEXT[1])
-    ax.text(5, 95.2, "Highest,\n1991-2025", color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT, ha="left", va="bottom",
+    ax.text(5, 95.2, "Highest,\n1990-2025", color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT, ha="left", va="bottom",
             linespacing=1.05)
     ax.annotate("Range,\n2021-2025", (12, 81), xytext=(16.5, 74), color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT,
                 ha="left", va="center", linespacing=1.05,
@@ -115,7 +114,7 @@ def main():
     wk_date = {w: dt.date.fromisocalendar(2026, int(w), 5).isoformat() for w in wks}
     rows = []
     for name, s in [("2021-2025 low", lo), ("2021-2025 high", hi), ("2021-2025 average", avg.round(2)),
-                    ("Highest 1991-2025", rec)]:
+                    ("Highest 1990-2025", rec)]:
         rows += [(wk_date[w], s[w], name) for w in wks if w in s.index]
     rows += [(d.date().isoformat(), v, "2025") for d, v in df[df.yr == 2025].v.items()]
     rows += [(d.date().isoformat(), v, "2026") for d, v in y26.v.items()]

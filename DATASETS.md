@@ -360,7 +360,7 @@ data come in, so older weeks can change.
 **Coverage.** Starts the week ending November 2, 1990. The chart folds weeks
 into ISO weeks of the year (week 53 counted as week 52). The gray band is the
 lowest and highest reading for each week in 2021-2025; the dotted line is the
-highest for each week in 1991-2025. "Highest for that week since 1990"
+highest for each week from November 1990 through 2025. "Highest for that week since 1990"
 compares a 2026 week with every earlier reading for the same ISO week,
 1990 included.
 
