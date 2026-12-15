@@ -172,4 +172,4 @@ None.
 - 2026-12-15 2d: reverted to the first hero (tractor parked level at November, flat ground after), at Eric's request.
 - 2026-12-15 Step 2d confirmed by Eric.
 - 2026-12-15 Back to 2d at Eric's request (hero reopened after it was confirmed). No later steps had been confirmed, so nothing else is stale.
-- 2026-12-15 2d: sun with the Data 4 The People D (from the site icon) added to the hero, upper right; alt text updated (481 characters).
+- 2026-12-15 2d: sun with the Data 4 The People D (from the site icon) added to the hero, upper right; alt text updated (469 characters).
