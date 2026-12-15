@@ -344,6 +344,32 @@ Topics, second quarter 2011), describes transportation PPIs falling as
 surcharges fell in 2009. BLS does not split surcharges from base rates in
 this index.
 
+## EIA weekly refinery utilization (November 2026 post, gasoline section)
+
+**What it is.** U.S. Energy Information Administration series PET.WPULEUS3.W:
+percent utilization of operable refining capacity, United States, weekly
+(weeks ending Friday), from the Weekly Petroleum Status Report. Pulled through
+the EIA API v2 by `scripts/refinery.py` (key from the shared d4tp `.env`) and
+cached in `data/raw/eia/WPULEUS3.json`.
+
+**Version and vintage.** Pulled December 15, 2026; the last week is the week
+ending December 4, 2026 (report of December 9). The next report, December 16,
+adds the week ending December 11. EIA revises weekly estimates when monthly
+data come in, so older weeks can change.
+
+**Coverage.** Starts the week ending November 2, 1990. The chart folds weeks
+into ISO weeks of the year (week 53 counted as week 52). The gray band is the
+lowest and highest reading for each week in 2021-2025; the dotted line is the
+highest for each week in 1991-2025. "Highest for that week since 1990"
+compares a 2026 week with every earlier reading for the same ISO week,
+1990 included.
+
+**Known quirks.** The February 2021 low (56.0%, week ending February 26) is
+the Texas freeze, when cold weather shut down several Gulf Coast refineries
+(EIA, Today in Energy, https://www.eia.gov/todayinenergy/detail.php?id=46936).
+EIA's monthly figure for November 2026 (96%, in the December 2026 Short-Term
+Energy Outlook) is a monthly average, not a weekly reading.
+
 ## Item breadth (exploration, November 2026)
 
 **The question.** How unusual was each month's price change at the item level,

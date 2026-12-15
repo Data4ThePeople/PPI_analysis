@@ -14,6 +14,9 @@ are kept here.
 | EIA, Today in Energy, "Crude oil and petroleum product prices increased sharply in the first quarter of 2026" | https://www.eia.gov/todayinenergy/detail.php?id=67424 |
 | EIA, Today in Energy, "Elevated crack spreads and crude oil prices contribute to higher prices at the pump" (September 2026) | https://www.eia.gov/todayinenergy/detail.php?id=68104 |
 | DAT Freight & Analytics press release, December 11, 2026 (GlobeNewswire) | https://www.quiverquant.com/news/DAT+Freight+&+Analytics+Reports+Record+High+Reefer+Spot+Rates+in+November+as+Diesel+Prices+Fall |
+| EIA, Short-Term Energy Outlook, December 2026 | https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf |
+| EIA, Today in Energy, "Cold weather led to refinery shutdowns in U.S. Gulf Coast region" (2021) | https://www.eia.gov/todayinenergy/detail.php?id=46936 |
+| BLS, Beyond the Numbers, "As crude oil plunges, retail gasoline margins spike, then retreat," vol. 4, no. 13 (December 2015) | https://www.bls.gov/opub/btn/volume-4/as-crude-oil-plunges-retail-gasoline-margins-spike-then-retreat.htm |
 | TheTrucker.com on the same DAT release (cross-check) | https://www.thetrucker.com/trucking-news/business/dat-reefer-spot-rate-hits-record-3-64-per-mile-as-carriers-gain-negotiating-leverage |
 | FreightWaves, "Spot Rates Up 50%, Rail Volumes at Highs" (November 2026) | https://www.freightwaves.com/news/spot-rates-up-50-rail-volumes-at-highs |
 
@@ -34,6 +37,15 @@ are kept here.
 BLS's monthly figures in the release are seasonally adjusted; our charts use
 the unadjusted indexes (gasoline −19.1% unadjusted, −15.6% adjusted; fuel
 retailing margins +28.5% unadjusted, +27.4% adjusted).
+
+## Added December 15, 2026 (refinery chart, Eric's request; margins question)
+
+12. EIA STEO: "Falling retail gasoline prices in the fourth quarter of 2026 (4Q26) are primarily driven by strong refinery runs, which are incentivized by high diesel margins, as well as lower seasonal demand for gasoline in the winter."
+13. EIA STEO: "As of November, global distillate markets remained tight, and distillate prices remained high, leading to U.S. refiners running at a 96% utilization rate, the highest for any November on record."
+14. EIA STEO: "The margins for diesel fuel increased by more than the margins for gasoline and created a price incentive for U.S. refiners to maximize utilization."
+15. EIA STEO: "Because of strong international demand for distillate fuel, U.S. refiners exported most of the increase in distillate production"
+16. BLS Beyond the Numbers: "During periods of falling prices for crude oil and retail gasoline, declines in crude oil generally outpaced decreases in selling prices at the pump, resulting in a jump in retail margins."
+17. BLS Beyond the Numbers: "This delay in passing along wholesale price changes to consumers typically results in lower margins during periods of rising crude oil prices and higher margins during periods of declining crude oil prices."
 
 ## Computed from our data (no outside source needed)
 

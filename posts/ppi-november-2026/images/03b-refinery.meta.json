@@ -1,0 +1,13 @@
+{
+  "title": "U.S. refineries ran at record rates for late fall",
+  "caption": "Percent of operable refining capacity in use, weekly.",
+  "source": "U.S. Energy Information Administration, Weekly Petroleum Status Report",
+  "source_ids": [
+    "PET.WPULEUS3.W"
+  ],
+  "alt": "Line chart of U.S. refinery utilization by week of the year. In 2026 it ran above the 2021-2025 range for most of the year and reached 97.7% in the week ending December 4, higher than any reading for that week since the weekly data began in 1990. In 2025 it was 94.5% that week. A dip to 56% in February 2021 marks the Texas freeze.",
+  "width": "column",
+  "data_through": "2026-12-04",
+  "cadence": "weekly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

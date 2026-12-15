@@ -88,6 +88,17 @@ Gasoline is still 40.1% more expensive than a year earlier, down from 78.0% in O
 
 Fuel prices jumped this year after military action in the Middle East on February 28 and the closure of the Strait of Hormuz, according to the U.S. Energy Information Administration ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=67424)).
 
+In the last few months, U.S. refineries have been running harder than usual for this time of year. In its December outlook, EIA said falling retail gasoline prices in late 2026 "are primarily driven by strong refinery runs, which are incentivized by high diesel margins, as well as lower seasonal demand for gasoline in the winter" ([EIA, Short-Term Energy Outlook, December 2026](https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf)). The chart below shows how much of their capacity U.S. refineries used each week of 2026, compared with the same week in earlier years.
+
+#### U.S. refineries ran at record rates for late fall
+
+![Line chart of U.S. refinery utilization by week of the year. In 2026 it ran above the 2021-2025 range for most of the year and reached 97.7% in the week ending December 4, higher than any reading for that week since the weekly data began in 1990. In 2025 it was 94.5% that week. A dip to 56% in February 2021 marks the Texas freeze.](images/03b-refinery.png)
+*Percent of operable refining capacity in use, weekly, through the week ending December 4, 2026. The February 2021 dip is the Texas freeze. U.S. Energy Information Administration, Weekly Petroleum Status Report.*
+
+Refineries used 97.7% of their capacity in the week ending December 4, the highest for that week of the year since EIA's weekly data began in 1990. The previous high for that week was 95.8% in 1997. The weeks ending November 6, 20 and 27 also set records for their weeks. In 38 of the 49 weeks of 2026 so far, refineries ran above the highest reading for the same week in 2021 to 2025. EIA puts November as a whole at 96%, "the highest for any November on record."
+
+EIA ties the high runs to diesel. Margins for diesel rose more than margins for gasoline, which gave refiners a reason to run as much as they could, and "U.S. refiners exported most of the increase in distillate production," the fuel group that includes diesel. EIA also said diesel prices remained high in November, so its explanation is about gasoline.
+
 The fuels and power group, which includes gasoline, diesel, jet fuel, heating oil, electricity and natural gas, added 1.27 points to the 12-month change, down from 1.97 in October. That is 22% of the 5.72 points our items add up to, from a group that is 5.1% of final demand in BLS's December 2025 weights. Diesel fell 9.2% from October but is still 78.0% more expensive than a year earlier.
 
 ::: spacer
@@ -185,7 +196,7 @@ The diver below is set to November 2026. Each anchor below the diver is an item 
 
 For the full method, see the [PPI Scuba Diver post](https://www.data4thepeople.com/p/ppi-scuba-diver) and our [method notes on GitHub](https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md).
 
-**Data.** Most numbers in this post come from the PPI Scuba Diver. The exceptions: the gasoline chart uses that index's one-month changes, checked against its full history back to 1977; the trucking chart uses the full BLS history of that index back to 2010; and the machinery chart uses that index's full history back to 2019. The diver uses the BLS price index for each item in PPI final demand, not seasonally adjusted, and each item's weight from the relative importance tables BLS publishes each December. Item sizes in this post use BLS's December 2025 weights. Our code and data are on [GitHub](https://github.com/Data4ThePeople/PPI_analysis).
+**Data.** Most numbers in this post come from the PPI Scuba Diver. The exceptions: the gasoline chart uses that index's one-month changes, checked against its full history back to 1977; the trucking chart uses the full BLS history of that index back to 2010; and the machinery chart uses that index's full history back to 2019. The refinery chart uses EIA's weekly refinery utilization for the United States, which starts in November 1990; the February 2021 dip is when cold weather shut down several Gulf Coast refineries ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=46936)). The diver uses the BLS price index for each item in PPI final demand, not seasonally adjusted, and each item's weight from the relative importance tables BLS publishes each December. Item sizes in this post use BLS's December 2025 weights. Our code and data are on [GitHub](https://github.com/Data4ThePeople/PPI_analysis).
 
 **Preliminary data.** BLS revises PPI for four months after first release. August to November 2026 are preliminary. This release also revised July to October.
 
