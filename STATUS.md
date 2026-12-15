@@ -190,3 +190,4 @@ None.
 - 2026-12-15 2g: Eric's revised machinery paragraph in the email.
 - 2026-12-15 2g: second 'right now' removed from the machinery paragraph (Eric).
 - 2026-12-15 2g: hook sentence says directly that the item would bring the rate down (Eric: 'pull' is confusing).
+- 2026-12-15 2g: hook sentence in Eric's wording; checked against chart 07 (flat case larger than November's 0.31 every month December to April).

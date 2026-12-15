@@ -58,7 +58,7 @@ The other five takeaways:
 
 5. Gas station margins went from 2.2% lower than a year earlier to 22.2% higher. Pump prices fell less than what stations paid for fuel.
 
-The bigger effect from machinery margins may still be ahead. If that index simply stays at its November level, it would bring the 12-month PPI rate down even more than it did in November, by the most in April 2027. The full post shows what that would mean, plus nine charts and the PPI Scuba Diver, now through November 2026.
+The bigger effect from machinery margins may still be ahead. If that index simply stays at its November level, it may continue to bring measured wholesale inflation down to an even greater degree than it did in November, all the way through April 2027. The full post shows what that would mean, plus nine charts and the PPI Scuba Diver, now through November 2026.
 ```
 
 ## 6. Call to action
