@@ -27,16 +27,21 @@ noted. August to November 2026 are preliminary.
    of any item (+0.49 points). It is the 6th-highest of 198 months since June
    2010, against an average of +3.8% before November. The trucking index rose
    0.2% from October while diesel fell 9.2%. BLS revised October from 28.8% to
-   26.2%, so May 2022 (26.9%) is again the record.
+   26.2%, so May 2022 (26.9%) is again the highest since June 2010, when the
+   series' 12-month changes start.
 
-5. **Margins widened as fuel prices fell.** Gas station margins went from −2.2%
-   to +22.2% over 12 months; car dealers −2.3% to +10.7%; food wholesaling 3.7%
-   to 9.5%; health and beauty retailing 1.4% to 7.0%. The 33 trade services
-   items together added 1.00 point to the rate, up from 0.89 in October.
+5. **Margins' 12-month changes jumped in November.** Gas station margins went
+   from −2.2% to +22.2% over 12 months; car dealers −2.3% to +10.7%; food
+   wholesaling 3.7% to 9.5%; health and beauty retailing 1.4% to 7.0%. From
+   October to November, the gas station margin index rose 28.5%, food
+   wholesaling 5.0% and health and beauty 0.8%. Car dealer margins fell 0.2%
+   from October; their 12-month change jumped because November 2025 was a low
+   month. The 33 trade services items together added 1.00 point to the rate,
+   up from 0.89 in October.
 
 6. **Machinery and vehicle wholesaling margins fell 9.0% over 12 months** (from
    +0.7% in October). The index peaked at 159.8 in April 2026 and fell to 127.7
    in November, down 20% from the peak and 3.0% from October, the lowest since
    July 2024. October looked flat over 12 months because October 2025 (130.7)
-   was itself a low month; November 2025 was 140.3. Its weight is about 3.1% of
-   final demand.
+   was itself a low month; November 2025 was 140.3. It is about 3.5% of final
+   demand in BLS's 2026 weights (December 2025 relative importance).

@@ -3,7 +3,7 @@
   "caption": "Producer price index for unleaded regular gasoline, percent change from the month before, not seasonally adjusted, December 2016 to November 2026.",
   "source": "U.S. Bureau of Labor Statistics",
   "source_ids": [],
-  "alt": "Bar chart of the one-month change in the producer price of regular gasoline from December 2016 to November 2026. Most months move less than 10% either way. The largest drops are -54.3% in April 2020 and -19.1% in November 2026, the largest one-month drop since then.",
+  "alt": "Bar chart of the one-month change in the producer price of regular gasoline from December 2016 to November 2026. Most months move less than 10% either way. The largest drops are -54.3% in April 2020 and -21.9% in March 2020. November 2026's -19.1% is the largest one-month drop since April 2020.",
   "width": "wide",
   "data_through": "2026-11",
   "cadence": "monthly",

@@ -163,8 +163,8 @@ def headline(items, summary):
           f"12-month change in PPI final demand, percent, monthly, {label(months[0])} to {label(MONTH)}. "
           "Bars split our item contributions into goods, services and construction.",
           f"Line and bar chart of the 12-month change in PPI final demand from {label(months[0])} to {label(MONTH)}. "
-          f"It runs near 2% to 3% until 2020, peaks at {pub[pk]:.1f}% in {label(pk)}, falls near zero in 2023, "
-          f"and climbs again in 2026 to {prev:.1f}% in {label(PREV)} before easing to {last:.1f}% in {label(MONTH)}, "
+          f"It runs between about 1% and 3.5% until 2020, peaks at {pub[pk]:.1f}% in {label(pk)}, falls near zero in 2023, "
+          f"and climbs again in 2026 to {prev:.1f}% in September and {label(PREV)} before easing to {last:.1f}% in {label(MONTH)}, "
           f"the lowest since {label(since)}. Services add more than goods in {label(MONTH)}.")
     return {"last": last, "prev": prev, "since": since, "peak": (pk, pub[pk]),
             "goods": g.loc[MONTH, "Goods"], "services": g.loc[MONTH, "Services"],
@@ -263,8 +263,8 @@ def gasoline(items):
           f"not seasonally adjusted, {label(months[0])} to {label(MONTH)}.",
           f"Bar chart of the one-month change in the producer price of regular gasoline from {label(months[0])} to "
           f"{label(MONTH)}. Most months move less than 10% either way. The largest drops are "
-          f"{mom[since]:.1f}% in {label(since)} and {last:.1f}% in {label(MONTH)}, the largest one-month drop since "
-          f"then.")
+          f"{mom[since]:.1f}% in {label(since)} and {mom['2020-03']:.1f}% in {label('2020-03')}. "
+          f"{label(MONTH)}'s {last:.1f}% is the largest one-month drop since {label(since)}.")
     return {"mom": last, "since": since, "since_val": mom[since], "yoy_prev": it.yoy[PREV], "yoy": it.yoy[MONTH],
             "fuels_prev": fu[PREV], "fuels": fu[MONTH], "first": min(ks)}
 
@@ -278,6 +278,7 @@ def trucking(items):
     avg = sum(vals[:-1]) / len(vals[:-1])
     rank = sorted(vals, reverse=True).index(last) + 1
     rec = max(months, key=y.get)
+    low = min(months, key=y.get)
     fig, ax = d4.figure()
     xs = [xpos(m) for m in months]
     ax.plot(xs, vals, color=d4.SERIES[0])
@@ -305,7 +306,7 @@ def trucking(items):
           f"{label(MONTH)}.",
           f"Line chart of the 12-month change in long-distance trucking prices from {label(months[0])} to "
           f"{label(MONTH)}. It stays between about minus 5% and plus 10% for most years, against an average of "
-          f"{avg:+.1f}%, peaks at {y[rec]:+.1f}% in {label(rec)}, falls below zero in 2023, and climbs again in "
+          f"{avg:+.1f}%, peaks at {y[rec]:+.1f}% in {label(rec)}, falls as low as {y[low]:.1f}% in {label(low)}, and climbs again in "
           f"2026 to {y[PREV]:+.1f}% in {label(PREV)} and {last:+.1f}% in {label(MONTH)}.")
     return {"last": last, "prev": y[PREV], "avg": avg, "rank": rank, "n": len(vals), "record": (rec, y[rec]),
             "contrib": it.contrib, "weight": it.weight_base, "first": months[0]}
@@ -347,7 +348,7 @@ def margins(items, n=6):
     rows += [(m, round(tot[m], 6), "trade_margins_pts") for m in (PREV, MONTH)]
     f0 = top.iloc[0]
     write("05-margins", rows,
-          "Margins widened as fuel prices fell",
+          "Retail and wholesale margins, 12-month change",
           f"12-month change in the margins sellers keep, percent, {label(PREV)} and {label(MONTH)}. "
           f"The six trade items that added the most to the 12-month rate from {label(PREV)} to {label(MONTH)}.",
           f"Bar chart comparing 12-month changes in six retail and wholesale margins in {label(PREV)} and "
