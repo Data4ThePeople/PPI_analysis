@@ -31,8 +31,8 @@ WP_DIR_URL = "https://download.bls.gov/pub/time.series/wp/"
 
 HEADLINE = "WPUFD4"          # PPI final demand, not seasonally adjusted
 # The release month this analysis runs through, and the earliest month shown.
-TARGET = (2026, 10)
-START = (2016, 11)           # ten years of 12-month changes, through TARGET
+TARGET = (2026, 11)
+START = (2016, 12)           # ten years of 12-month changes, through TARGET
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
            "September", "October", "November", "December"]
 TARGET_STR = f"{TARGET[0]}-{TARGET[1]:02d}"

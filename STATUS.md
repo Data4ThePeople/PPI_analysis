@@ -132,3 +132,4 @@ None.
 - 2026-11-16 Step 4b opened. Nine drafts written in OUTREACH.md (110-135 words, no URLs, every number in the post). Not saved to Gmail: no Gmail connector in this session.
 - 2026-11-16 4b: all nine drafts saved to Gmail as drafts (not sent); OUTREACH.md updated.
 - 2026-11-16 Step 4b confirmed by Eric; all nine emails sent by Eric. Post ppi-october-2026 complete.
+- 2026-12-15 Diver rebuilt through November 2026 (December 2016-November 2026) from the December 15 pull and pushed live, at Eric's December 14 request. November 12-month change 5.71% (preliminary); BLS revised October from 6.52% to 6.30% and September from 6.29% to 6.35%. Tie-out: 53 pass (July 2022-November 2026), 67 flagged, none newly missing. DATASETS, README, TIEOUT updated. Diver post edits sent to Eric, not applied.

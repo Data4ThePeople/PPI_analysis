@@ -1,5 +1,4 @@
 month,status,published,items,gap,published_1dp,fd_T,fd_B,preliminary,items_n,filled_items,filled_share,weights,why_out
-2016-11,flagged,1.2797,1.1196,-0.1601,1.3,110.8,109.4,False,860,140,9.202,"Dec 2014 rolled to 2015-11, then Dec 2015",one-decimal index at base month; gap over 0.05
 2016-12,flagged,1.7415,1.6142,-0.1273,1.7,111.0,109.1,False,860,141,9.362,"Dec 2014 rolled to 2015-12, then Dec 2015",one-decimal index at base month; gap over 0.05
 2017-01,flagged,1.732,1.8167,0.0847,1.7,111.6,109.7,False,851,131,6.756,"Dec 2015 rolled to 2016-01, then Dec 2016",one-decimal index at base month; gap over 0.05
 2017-02,flagged,2.0073,2.1002,0.0929,2.0,111.8,109.6,False,851,132,6.808,"Dec 2015 rolled to 2016-02, then Dec 2016",one-decimal index at base month; gap over 0.05
@@ -115,7 +114,8 @@ month,status,published,items,gap,published_1dp,fd_T,fd_B,preliminary,items_n,fil
 2026-04,pass,5.6983,5.7335,0.0352,5.7,156.443,148.009,False,823,97,1.325,"Dec 2024 rolled to 2025-04, then Dec 2025",
 2026-05,pass,5.9235,5.9633,0.0398,5.9,157.219,148.427,False,823,100,1.341,"Dec 2024 rolled to 2025-05, then Dec 2025",
 2026-06,pass,5.5839,5.6071,0.0232,5.6,157.149,148.838,False,823,99,1.396,"Dec 2024 rolled to 2025-06, then Dec 2025",
-2026-07,pass,4.8746,4.8918,0.0172,4.9,157.205,149.898,True,823,101,1.397,"Dec 2024 rolled to 2025-07, then Dec 2025",
-2026-08,pass,5.4909,5.5076,0.0167,5.5,157.673,149.466,True,823,102,1.375,"Dec 2024 rolled to 2025-08, then Dec 2025",
-2026-09,pass,6.2858,6.2984,0.0126,6.3,159.535,150.1,True,823,107,1.392,"Dec 2024 rolled to 2025-09, then Dec 2025",
-2026-10,pass,6.5203,6.5267,0.0065,6.5,160.248,150.439,True,823,114,1.488,"Dec 2024 rolled to 2025-10, then Dec 2025",
+2026-07,pass,4.9287,4.9455,0.0168,4.9,157.286,149.898,False,823,98,1.348,"Dec 2024 rolled to 2025-07, then Dec 2025",
+2026-08,pass,5.5364,5.5531,0.0167,5.5,157.741,149.466,True,823,98,1.324,"Dec 2024 rolled to 2025-08, then Dec 2025",
+2026-09,pass,6.3478,6.3603,0.0126,6.3,159.628,150.1,True,823,101,1.37,"Dec 2024 rolled to 2025-09, then Dec 2025",
+2026-10,pass,6.3042,6.3079,0.0037,6.3,159.923,150.439,True,823,103,1.387,"Dec 2024 rolled to 2025-10, then Dec 2025",
+2026-11,pass,5.7139,5.7186,0.0047,5.7,159.184,150.58,True,823,114,1.526,"Dec 2024 rolled to 2025-11, then Dec 2025",

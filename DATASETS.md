@@ -16,11 +16,12 @@ browser-like User-Agent with a contact address. No key or request limit.
 `data/processed/indexes.json`. The same series appears in more than one file;
 a repeated month must carry the same value or the build stops.
 
-**Version and vintage.** Pulled November 13, 2026, after the October 2026
-release. BLS revises PPI indexes for four months after first release; July to
-October 2026 carry the "P" (preliminary) footnote and will change. This pull
-revised June to September 2026 (final demand's September 12-month change went
-from 6.34% to 6.29%). We pin the November 13 pull. A refresh is
+**Version and vintage.** Pulled December 15, 2026, after the November 2026
+release. BLS revises PPI indexes for four months after first release; August to
+November 2026 carry the "P" (preliminary) footnote and will change. This pull
+revised July to October 2026 (final demand's October 12-month change went
+from 6.52% to 6.30%; September from 6.29% to 6.35%). November 2026 is 5.71%.
+We pin the December 15 pull. A refresh is
 `fetch.py --force`.
 
 **Coverage and precision.** Index levels were published to one decimal
@@ -34,8 +35,8 @@ alone. This is what sets where the page starts (see Tie-out).
 demand but does not publish their index, usually because too few companies
 report to publish without revealing one of them. Others stopped being
 published partway through (military aircraft after May 2024, processed eggs
-after January 2022). In October 2026, items with no index for the months a
-term needs carried 1.49% of final demand weight (the filled share); from July
+after January 2022). In November 2026, items with no index for the months a
+term needs carried 1.53% of final demand weight (the filled share); from July
 2022 on it ranges from 1.04% to 2.20%. Before 2021 it was 6% to 9%, mostly machinery and
 equipment wholesaling (about 4% of weight, no published index 2014-2018).
 
@@ -62,7 +63,8 @@ starts too late for the first term (027B01, 094A01, 101712, 131108, 336101,
 
 **Missing data.** None for FD4 in the window. October 2025 was published
 (unlike the CPI): FD4 and all 4,341 commodity series with 2025 data have an
-October 2025 value, so October 2026 has a full 12-month change.
+October 2025 value, so October 2026 has a full 12-month change. FD4 has a
+November 2025 value, so November 2026 does too.
 
 **License.** U.S. government work, public domain.
 
@@ -184,7 +186,7 @@ positive every month (+0.012 to +0.040); we have not identified a cause.
 
 ## Tie-out (`scripts/monthly.py`, `scripts/tieout.py`, `TIEOUT.md`)
 
-Every month from November 2016 to October 2026 (120 months) is shown. The
+Every month from December 2016 to November 2026 (120 months) is shown. The
 tool is educational, so months that miss our tie-out stay in and are flagged
 on the page with the reason (Eric, October 17, 2026).
 
@@ -196,10 +198,10 @@ The strict tie-out, fixed before looking at results. A month passes when:
 3. filled items carry 10% of weight or less (the filled share, defined under
    Method).
 
-**Result.** 52 months pass, July 2022 to October 2026: mean absolute gap
-0.013 points, largest 0.040 (May 2026), 43 within 0.02. 68 months are flagged,
-November 2016 to June 2022, all for rule 1 (a one-decimal base month); 33 of
-them also miss by more than 0.05, up to 0.26 points (October 2019). In 49 of
+**Result.** 53 months pass, July 2022 to November 2026: mean absolute gap
+0.012 points, largest 0.040 (May 2026), 44 within 0.02. 67 months are flagged,
+December 2016 to June 2022, all for rule 1 (a one-decimal base month); 32 of
+them also miss by more than 0.05, up to 0.26 points (October 2019). In 50 of
 the 120 months the items round to a different one-decimal figure than BLS
 publishes; the page shows both.
 
@@ -207,7 +209,7 @@ publishes; the page shows both.
 a one-decimal index, which BLS never revised to three decimals. Rounding alone
 can move a 12-month change by up to about 0.09 points. The months from July
 2021 to June 2022 land within 0.05, but their base month is one-decimal, so a
-close match there can be luck. The window starts at November 2016, ten
+close match there can be luck. The window starts at December 2016, ten
 years before the latest month.
 
 **What the page shows for each month.** BLS's index values (one or three
@@ -220,7 +222,7 @@ decimal, and whether the month passes.
 half of the last published digit on each (0.05 before July 2021, 0.0005
 after), carried through T/B. When a flagged month's gap is bigger than that,
 the flag says so and gives the share of weight estimated from parent
-categories. This happens in 21 months (November 2016 to January 2021, largest
+categories. This happens in 20 months (December 2016 to January 2021, largest
 October 2019: 0.257 against a bound of 0.086, with 6.1% of weight
 estimated). The bound covers only the headline index; the item indexes were
 also rounded to one decimal in those years, which adds to the gap on the
@@ -260,7 +262,8 @@ flights, a producer price, not the consumer fare in the CPI.
 **Preliminary months.** BLS's "P" footnote covers the latest four months. The
 September 2026 post used the October 17 pull (June to September preliminary);
 the October 2026 post uses the November 13 pull (July to October preliminary),
-which revised June to September.
+which revised June to September. The diver now uses the December 15 pull
+(August to November preliminary), which revised July to October.
 
 **Charts and tie-out.** `scripts/takeaways.py` draws the five charts into
 `charts/2026-09/` (the numbers behind each in `charts/2026-09/numbers/`);
@@ -325,8 +328,8 @@ this index.
 judged against each item's own history, and how does September 2026 compare
 with 2021-2022? `scripts/item_breadth.py` computes it from
 `data/processed/indexes.json` (the charts in `charts/2026-09-breadth/` were
-built from the October 17, 2026 pull; rerunning now uses the November 13 pull
-and writes `charts/2026-10-breadth/`) and
+built from the October 17, 2026 pull; rerunning now uses the December 15 pull
+and writes `charts/2026-11-breadth/`) and
 `scripts/item_breadth_charts.py` draws `charts/2026-09-breadth/`.
 
 **Items.** Each month, the six-digit leaves in that year's weight tree. An item
