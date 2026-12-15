@@ -1,0 +1,72 @@
+{
+  "images/01-headline.png": {
+    "id": "nA57Pgm2_LkMKkSy",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/nA57Pgm2_LkMKkSy_01-headline.png?auto=format,compress",
+    "stamp": "110254:1797365825"
+  },
+  "images/02-drivers.png": {
+    "id": "73U7RJx-4_0r-Vlf",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/73U7RJx-4_0r-Vlf_02-drivers.png?auto=format,compress",
+    "stamp": "166236:1797365825"
+  },
+  "images/03-gasoline.png": {
+    "id": "kAz5d-mkyUFjHL4k",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/kAz5d-mkyUFjHL4k_03-gasoline.png?auto=format,compress",
+    "stamp": "51612:1797365825"
+  },
+  "images/03b-refinery.png": {
+    "id": "62P38QWvewSnIq6I",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/62P38QWvewSnIq6I_03b-refinery.png?auto=format,compress",
+    "stamp": "177675:1797365825"
+  },
+  "images/04-trucking.png": {
+    "id": "_1T4PHkpujAHN_ne",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/_1T4PHkpujAHN_ne_04-trucking.png?auto=format,compress",
+    "stamp": "107634:1797365825"
+  },
+  "images/05-margins.png": {
+    "id": "JIO51l5O4vSVR-T2",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/JIO51l5O4vSVR-T2_05-margins.png?auto=format,compress",
+    "stamp": "119311:1797365825"
+  },
+  "images/05b-margins-history.png": {
+    "id": "xLZ5vLLQQ0Bo_2od",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/xLZ5vLLQQ0Bo_2od_05b-margins-history.png?auto=format,compress",
+    "stamp": "109308:1797365825"
+  },
+  "images/06-machinery.png": {
+    "id": "h21C-l90HXy1R9iI",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/h21C-l90HXy1R9iI_06-machinery.png?auto=format,compress",
+    "stamp": "112076:1797365825"
+  },
+  "images/07-machinery-outlook.png": {
+    "id": "3bivETZBKlddSAjc",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/3bivETZBKlddSAjc_07-machinery-outlook.png?auto=format,compress",
+    "stamp": "79333:1797365825"
+  },
+  "images/ppi-november-2026-hero-1680x1080.png": {
+    "id": "Uxc6pZCGpG_vYMln",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/Uxc6pZCGpG_vYMln_ppi-november-2026-hero-1680x1080.png?auto=format,compress",
+    "stamp": "304997:1797367558"
+  }
+}

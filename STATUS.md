@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2e
+Step: 2f
 Since: 2026-12-15
 
 ## Steps
@@ -180,3 +180,4 @@ None.
 - 2026-12-15 Step 2e opened: meta title (50), description (152), 8 keywords; Article schema checked (same fields as October); FAQ question on machinery wholesaling proposed.
 - 2026-12-15 2e edit 1 accepted: FAQ 'What is machinery and vehicle wholesaling in the PPI?' (8 FAQ entries).
 - 2026-12-15 Step 2e confirmed by Eric.
+- 2026-12-15 Step 2f: dry run clean, then pushed. Prismic draft ayGn_BEAACgA6N-N, uid ppi-november-2026, in the Migration Release; 103 slices; 9 chart images + hero; tags and author empty. No read token, so not verified from this side.
