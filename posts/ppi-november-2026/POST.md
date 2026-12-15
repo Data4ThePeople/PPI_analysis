@@ -153,7 +153,7 @@ Together, the 33 retail and wholesale items added 1.00 point to the 12-month cha
 
 Machinery and vehicle wholesaling is not the price of a machine or a vehicle. It is the margin wholesalers make selling them: what a wholesaler charges its customer minus what it paid for the same machine or vehicle. Parts and supplies are in a separate BLS index.
 
-Here is an example with made-up numbers. A wholesaler buys a forklift from the factory for $30,000 and sells it to a warehouse for $36,000. BLS measures the $6,000 gap. If the next year the wholesaler pays $33,000 and sells for $37,000, the forklift's price went up, but the margin fell from $6,000 to $4,000, a 33% drop. That drop is what this index records, and it pulls PPI final demand down even though no machine got cheaper.
+Here is an example with made-up numbers. A wholesaler buys a tractor from the factory for $100,000 and sells it to a farm for $112,000. BLS measures the $12,000 gap. If the next year the wholesaler pays $110,000 and sells for $118,000, the tractor's price went up, but the margin fell from $12,000 to $8,000, a 33% drop. That drop is what this index records, and it pulls PPI final demand down even though no machine got cheaper.
 
 This item is 3.5% of final demand in BLS's December 2025 weights, the fourth-largest of the 783 items BLS gives a weight. Its margin was 9.0% lower than a year earlier in November, after being 0.7% higher in October. It took 0.31 points off the 12-month change.
 
