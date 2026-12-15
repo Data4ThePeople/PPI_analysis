@@ -20,6 +20,7 @@ Since: 2026-12-15
 | 2d | Hero 1680x1080 + alt text | 2026-12-15 | machinery and vehicle wholesaling margin index (May 2019-Nov 2026) as a farm hill, red tractor parked level just past November 2026, sun with the Data 4 The People D logo, peak 159.8 April 2026 and 127.7 labeled, title 'fell 20% from their April peak' (scripts/hero_november.py); alt 469 characters; hero check ok; reopened and reconfirmed the same day |
 | 2e | SEO | 2026-12-15 | meta title "November 2026 PPI: 6 Takeaways on Wholesale Prices"; description 152 characters; 8 keywords; Article schema; 8 FAQ (machinery wholesaling FAQ added) |
 | 2f | Pushed to Prismic (draft) | 2026-12-15 | draft ayGn_BEAACgA6N-N in the Migration Release; 103 slices; 9 chart images + hero; tags and author empty; title "Six takeaways from the November 2026 PPI"; publish December 15, 2026, 4:00 p.m. EST |
+| 2g | Mailchimp teaser | 2026-12-15 | subject "Six takeaways from the November PPI"; hero, machinery chart 06, other five takeaways one line each; Eric's machinery paragraph and April 2027 hook; hero email JPG 133 KB |
 
 ## Previous post: ppi-october-2026 (complete 2026-11-16)
 
@@ -191,3 +192,4 @@ None.
 - 2026-12-15 2g: second 'right now' removed from the machinery paragraph (Eric).
 - 2026-12-15 2g: hook sentence says directly that the item would bring the rate down (Eric: 'pull' is confusing).
 - 2026-12-15 2g: hook sentence in Eric's wording; checked against chart 07 (flat case larger than November's 0.31 every month December to April).
+- 2026-12-15 Step 2g confirmed by Eric.
