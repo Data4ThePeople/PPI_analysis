@@ -19,6 +19,7 @@ Since: 2026-12-15
 | 2c | Slice markup | 2026-12-15 | 101 slices; 9 chart images; 5px spacer under each section heading; diver embed 780px with ?v=20261215c; divider before the extras; 7 FAQ entries |
 | 2d | Hero 1680x1080 + alt text | 2026-12-15 | machinery and vehicle wholesaling margin index (May 2019-Nov 2026) as a farm hill, red tractor parked level just past November 2026, sun with the Data 4 The People D logo, peak 159.8 April 2026 and 127.7 labeled, title 'fell 20% from their April peak' (scripts/hero_november.py); alt 469 characters; hero check ok; reopened and reconfirmed the same day |
 | 2e | SEO | 2026-12-15 | meta title "November 2026 PPI: 6 Takeaways on Wholesale Prices"; description 152 characters; 8 keywords; Article schema; 8 FAQ (machinery wholesaling FAQ added) |
+| 2f | Pushed to Prismic (draft) | 2026-12-15 | draft ayGn_BEAACgA6N-N in the Migration Release; 103 slices; 9 chart images + hero; tags and author empty; title "Six takeaways from the November 2026 PPI"; publish December 15, 2026, 4:00 p.m. EST |
 
 ## Previous post: ppi-october-2026 (complete 2026-11-16)
 
@@ -183,3 +184,4 @@ None.
 - 2026-12-15 Step 2f: dry run clean, then pushed. Prismic draft ayGn_BEAACgA6N-N, uid ppi-november-2026, in the Migration Release; 103 slices; 9 chart images + hero; tags and author empty. No read token, so not verified from this side.
 - 2026-12-15 2f: title changed to 'Six takeaways from the November 2026 PPI' (Eric: drop the diver from the title); Prismic draft ayGn_BEAACgA6N-N updated.
 - 2026-12-15 2f: publish date set to December 15, 2026, 4:00 p.m. EST (Eric); draft updated.
+- 2026-12-15 Step 2f confirmed by Eric.
