@@ -122,7 +122,7 @@ def main():
 
     ax = fig.add_axes([0.0, 0.0, 1.0, 0.70])
     ax.set_facecolor("none")
-    x0, x1 = xs[0] - 0.35, xs[-1] + 1.45
+    x0, x1 = xs[0] - 0.35, xs[-1] + 1.75
     ax.set_xlim(x0, x1)
     ax.set_ylim(YLO, YHI)
     ax.set_axis_off()
@@ -154,8 +154,8 @@ def main():
 
     # Tractor parked level where the track ends, rear wheel on the November point.
     xa, ya = xpos(MONTH), now
-    tractor(ax, xa, ya, 0, 150)
-    ax.text(xa + 0.45, ya + 26, f"{now:.1f}\n{month_label(MONTH)}", ha="center", va="bottom", fontsize=30,
+    tractor(ax, xa + 0.32, ya, 0, 150)   # parked just past November so the end of the line shows
+    ax.text(xa + 0.75, ya + 26, f"{now:.1f}\n{month_label(MONTH)}", ha="center", va="bottom", fontsize=30,
             fontweight="bold", color="#1b1b1b", zorder=11, linespacing=1.05)
 
     fig.text(0.05, 0.93, "Wholesalers' margins on machinery", fontsize=56, color="#0b2545", fontweight="bold",

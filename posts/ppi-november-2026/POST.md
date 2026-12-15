@@ -6,7 +6,7 @@ date: 2026-12-16
 time: 06:30:00-05:00
 section: Data 4 Thought
 hero: images/ppi-november-2026-hero-1680x1080.png
-hero_alt: "Illustration of a red farm tractor on a green hill under a sun with the Data 4 The People D logo. The ridge of the hill traces the BLS index for machinery and vehicle wholesaling margins, May 2019 to November 2026. It starts at 100, dips to 88.4 in January 2021, peaks at 159.8 in April 2026, then falls to 127.7 in November 2026, where the tractor sits. Title: Wholesalers' margins on machinery fell 20% from their April peak. Six takeaways from the November 2026 PPI."
+hero_alt: "Illustration of a red farm tractor on a green hill under a sun with the Data 4 The People D logo. The ridge of the hill traces the BLS index for machinery and vehicle wholesaling margins, May 2019 to November 2026. It starts at 100, dips to 88.4 in January 2021, peaks at 159.8 in April 2026, then falls to 127.7 in November 2026, just left of the tractor. Title: Wholesalers' margins on machinery fell 20% from their April peak. Six takeaways from the November 2026 PPI."
 meta_title:
 description:
 keywords:

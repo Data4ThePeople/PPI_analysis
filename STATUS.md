@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2d
+Step: 2d (reopened)
 Since: 2026-12-15
 
 ## Steps
@@ -174,3 +174,4 @@ None.
 - 2026-12-15 Back to 2d at Eric's request (hero reopened after it was confirmed). No later steps had been confirmed, so nothing else is stale.
 - 2026-12-15 2d: sun with the Data 4 The People D (from the site icon) added to the hero, upper right; alt text updated (469 characters).
 - 2026-12-15 Step 2d confirmed again by Eric.
+- 2026-12-15 Back to 2d (Eric): tractor moved just past November so the end of the line shows; alt text updated.
