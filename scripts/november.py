@@ -377,8 +377,9 @@ def margins_history(items, summary):
     ax.plot(xs, [pub[m] for m in months], color=d4.CONTEXT, lw=d4.LINE_PT, zorder=3)
     note(ax, xs[-1], last, f"{mlabel(MONTH)}: {last:.2f}", dx=8, ha="left", va="center",
          color=d4.SERIES_TEXT[0], weight="semibold")
-    note(ax, xpos(pk), tot[pk], f"{mlabel(pk)}: {tot[pk]:.2f}", dy=8,
-         color=d4.SERIES_TEXT[0])
+    ax.annotate(f"{mlabel(pk)}: {tot[pk]:.2f}", (xpos(pk), tot[pk]), xytext=(2017.6, 5.6), ha="left",
+                va="center", fontsize=d4.NOTE_PT, color=d4.SERIES_TEXT[0],
+                arrowprops=dict(arrowstyle="-", color=d4.SERIES_TEXT[0], lw=1, shrinkA=4, shrinkB=2))
     note(ax, xpos(lo), tot[lo], f"{mlabel(lo)}: {tot[lo]:.2f}".replace("-", "−"), dy=-6, va="top",
          color=d4.SERIES_TEXT[0])
     d4.zero_line(ax)
@@ -394,14 +395,14 @@ def margins_history(items, summary):
     rows += [(m, round(pub[m], 4), "published_pct") for m in months]
     write("05b-margins-history", rows,
           "What retail and wholesale margins added to the 12-month rate",
-          f"Bars: percentage points the 33 retail and wholesale trade items added to the 12-month change in "
+          f"Bars: percentage points all retail and wholesale trade items ({int(n_items[MONTH])} in {label(MONTH)}) added to the 12-month change in "
           f"PPI final demand, {label(months[0])} to {label(MONTH)}. Line: the published 12-month change, "
           f"percent. Not seasonally adjusted. Contributions computed by Data 4 The People.",
           f"Bar chart of the points that retail and wholesale margins added to the 12-month change in PPI final "
           f"demand each month from {label(months[0])} to {label(MONTH)}, with the published rate as a line. "
-          f"Margins added between 0 and about 1 point in most months before 2021, rose to a high of "
+          f"Margins added between 0 and about 1 point in every month before 2021, rose to a high of "
           f"{tot[pk]:.2f} points in {label(pk)}, when the rate was {pub[pk]:.1f}%, and fell to {tot[lo]:.2f} "
-          f"in {label(lo)}. In {label(MONTH)} they added {last:.2f} points of a {pub[MONTH]:.1f}% rate.")
+          f"in {label(lo)}. In {label(MONTH)} they added {last:.2f} point of a {pub[MONTH]:.1f}% rate.")
     return {"last": last, "avg": avg, "months_above": above, "n_months": len(vals), "peak": (pk, tot[pk]),
             "low": (lo, tot[lo]), "n_items": int(n_items[MONTH]), "first": months[0],
             "share_last": last / pub[MONTH]}

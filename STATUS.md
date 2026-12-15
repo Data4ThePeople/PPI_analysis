@@ -155,3 +155,4 @@ Since: 2026-12-15
 - 2026-12-15 Per Eric (2a): #6 example changed from a forklift to a tractor.
 - 2026-12-15 Step 2a confirmed by Eric.
 - 2026-12-15 2b: Eric's edits in. Built chart 05b-margins-history (his bracket) and scripts/fetch_context.py (CPI gasoline CUUR0000SETB01/SS47014, EIA WDISTUS1 distillate stocks); DATASETS sections added; tie-out 0 differences in 1313 checks. Post back in Step 1 until the independent tie-out of the new work is done; fresh agent running.
+- 2026-12-15 2b edits 1-12 accepted (DAT trucking paragraph restored at Eric's request). Independent tie-out of the new work: every 05b number and new claim ties; chart 05b label and caption wording fixed ('33' items not true every month); findings 13-16 sent to Eric.

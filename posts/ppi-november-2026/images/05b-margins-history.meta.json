@@ -1,9 +1,9 @@
 {
   "title": "What retail and wholesale margins added to the 12-month rate",
-  "caption": "Bars: percentage points the 33 retail and wholesale trade items added to the 12-month change in PPI final demand, December 2016 to November 2026. Line: the published 12-month change, percent. Not seasonally adjusted. Contributions computed by Data 4 The People.",
+  "caption": "Bars: percentage points all retail and wholesale trade items (33 in November 2026) added to the 12-month change in PPI final demand, December 2016 to November 2026. Line: the published 12-month change, percent. Not seasonally adjusted. Contributions computed by Data 4 The People.",
   "source": "U.S. Bureau of Labor Statistics",
   "source_ids": [],
-  "alt": "Bar chart of the points that retail and wholesale margins added to the 12-month change in PPI final demand each month from December 2016 to November 2026, with the published rate as a line. Margins added between 0 and about 1 point in most months before 2021, rose to a high of 3.69 points in March 2022, when the rate was 11.7%, and fell to -0.29 in December 2023. In November 2026 they added 1.00 points of a 5.7% rate.",
+  "alt": "Bar chart of the points that retail and wholesale margins added to the 12-month change in PPI final demand each month from December 2016 to November 2026, with the published rate as a line. Margins added between 0 and about 1 point in every month before 2021, rose to a high of 3.69 points in March 2022, when the rate was 11.7%, and fell to -0.29 in December 2023. In November 2026 they added 1.00 point of a 5.7% rate.",
   "width": "wide",
   "data_through": "2026-11",
   "cadence": "monthly",
