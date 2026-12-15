@@ -1,8 +1,5 @@
 """Hero for ppi-november-2026: the machinery and vehicle wholesaling margin index as a farm hill.
 
-The hill ends at the last month of data; the tractor works the field below the
-ridge and is not placed on the line.
-
 The ridge line is the real index (WPU571103), every month from its start in
 May 2019 to the release month, read from the BLS flat files. The hill fill,
 field rows, dirt track, sky and tractor are decoration. The two labeled values
@@ -95,7 +92,7 @@ def main():
 
     ax = fig.add_axes([0.0, 0.0, 1.0, 0.70])
     ax.set_facecolor("none")
-    x0, x1 = xs[0] - 0.35, xs[-1] + 2.1
+    x0, x1 = xs[0] - 0.35, xs[-1] + 1.45
     ax.set_xlim(x0, x1)
     ax.set_ylim(YLO, YHI)
     ax.set_axis_off()
@@ -106,9 +103,9 @@ def main():
     ax.fill_between(far_x, YLO, far_y, color="#a9c99a", zorder=1)
 
     # The data hill: everything under the real index line.
-    hx = np.r_[x0, xs[0], xs]          # the hill ends at the last month: no ground past the data
-    hy = np.r_[ys[0], ys[0], ys]
-    poly = Polygon(np.column_stack([np.r_[hx, xs[-1], x0], np.r_[hy, YLO, YLO]]), closed=True,
+    hx = np.r_[x0, xs[0], xs, x1]
+    hy = np.r_[ys[0], ys[0], ys, ys[-1]]
+    poly = Polygon(np.column_stack([np.r_[hx, x1, x0], np.r_[hy, YLO, YLO]]), closed=True,
                    transform=ax.transData, fc="none", ec="none")
     ax.add_patch(poly)
     gradient(ax, (x0, x1, YLO, YHI), "#7fb069", "#3d6b35", clip=poly, z=2)
@@ -125,11 +122,11 @@ def main():
     ax.text(xp, peak + 10, f"{peak:.1f}\n{month_label(pk)}", ha="center", va="bottom", fontsize=30,
             fontweight="bold", color="#1b1b1b", zorder=7, linespacing=1.05)
 
-    # Tractor working the field below the ridge, decoration only (not on the data line).
-    tractor(ax, 2024.55, 84, 0, 165)
-    ax.text(xs[-1] + 0.1, now, f"{now:.1f}\n{month_label(MONTH)}", ha="left", va="center", fontsize=30,
+    # Tractor parked level where the track ends, rear wheel on the November point.
+    xa, ya = xpos(MONTH), now
+    tractor(ax, xa, ya, 0, 150)
+    ax.text(xa + 0.45, ya + 26, f"{now:.1f}\n{month_label(MONTH)}", ha="center", va="bottom", fontsize=30,
             fontweight="bold", color="#1b1b1b", zorder=11, linespacing=1.05)
-    ax.plot([xs[-1]], [now], "o", color="#1b1b1b", ms=9, zorder=6)
 
     fig.text(0.05, 0.93, "Wholesalers' margins on machinery", fontsize=56, color="#0b2545", fontweight="bold",
              va="top")

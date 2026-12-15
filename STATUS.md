@@ -168,3 +168,4 @@ None.
 - 2026-12-15 Step 2d opened.
 - 2026-12-15 2d draft: tractor-on-a-hill hero from WPU571103 (scripts/hero_november.py), hero_alt 456 characters; hero check ok; waiting for Eric's reaction.
 - 2026-12-15 2d: hill now ends at November (Eric); tractor moved into the field, off the data line; alt text updated (462 characters); hero check ok.
+- 2026-12-15 2d: reverted to the first hero (tractor parked level at November, flat ground after), at Eric's request.
