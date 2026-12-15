@@ -189,3 +189,4 @@ None.
 - 2026-12-15 2g: Eric's wording for the first paragraph of body part two (machinery index).
 - 2026-12-15 2g: Eric's revised machinery paragraph in the email.
 - 2026-12-15 2g: second 'right now' removed from the machinery paragraph (Eric).
+- 2026-12-15 2g: hook sentence says directly that the item would bring the rate down (Eric: 'pull' is confusing).
