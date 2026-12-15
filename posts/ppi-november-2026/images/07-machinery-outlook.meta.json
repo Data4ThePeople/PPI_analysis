@@ -1,0 +1,11 @@
+{
+  "title": "If machinery wholesaling margins stay flat, the drag grows",
+  "caption": "Contribution of machinery and vehicle wholesaling to the 12-month change in PPI final demand, percentage points, monthly. Actual through November 2026; after that, what it would be if the index stayed at its November 2026 level. Lines show the index 10% lower to 10% higher.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "source_ids": [],
+  "alt": "Bar chart of machinery and vehicle wholesaling's contribution to the 12-month PPI rate, January 2025 to November 2027. Actual bars swing between about +0.5 and -0.4 points and reach -0.31 in November 2026. If the index stays at its November 2026 level, the drag deepens to about -0.53 in December 2026 and -0.72 in April 2027, when April 2026's peak becomes the comparison month, then fades to zero by November 2027.",
+  "width": "wide",
+  "data_through": "2026-11",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

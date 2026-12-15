@@ -170,6 +170,27 @@ def main():
     check("06 claims", "lowest since", "2024-07", low)
     check("06 claims", "2026 peak month", "2026-04", max((m for m in mv if m >= "2026-01"), key=mv.get))
 
+    # 7. Machinery outlook: recomputed with the index held flat, from raw levels and the BLS weights
+    rawF = raw({"WPUFD4"})["WPUFD4"]
+    RI = {"2024-12": 3.133, "2025-12": 3.493}
+    def cc(T, I):
+        y, m = int(T[:4]), int(T[5:]); B, DN, DP = f"{y-1}-{m:02d}", f"{y-1}-12", f"{y-2}-12"
+        wB = RI[DP] * (I[B] / I[DP]) / (rawF[B] / rawF[DP])
+        t2 = 0.0 if I[T] == I[DN] else (rawF[DN] / rawF[B]) * RI[DN] * (I[T] / I[DN] - 1)   # flat index: no term 2
+        return (0 if m == 12 else wB * (I[DN] / I[B] - 1)) + t2
+    c = chart_csv("07-machinery-outlook")
+    for T in ("2026-09", "2026-10", "2026-11"):
+        check("07 outlook", f"formula reproduces diver {T}", c["actual_pts"][T], cc(T, mv), 1e-4)
+    for m, v in c["actual_pts"].items():
+        check("07 outlook", f"actual {m}", v, items[(items.month == m) & (items.code == "571103")].contrib.iloc[0], 1e-6)
+    for T, v in c["flat_pts"].items():
+        I = dict(mv); I.update({k: mv[MONTH] for k in c["flat_pts"]})
+        check("07 outlook", f"flat {T}", v, cc(T, I), 1e-6)
+        check("07 outlook", f"flat 12-month % {T}", c["flat_yoy_pct"][T], (I[T] / I[f"{int(T[:4])-1}{T[4:]}"] - 1) * 100)
+    ks = ("flat_pts", "index_10pct_lower_pts", "index_10pct_higher_pts")
+    check("07 claims", "April 2027 deepest in all three", "yes", "yes" if all(min(c[k], key=c[k].get) == "2027-04" for k in ks) else "no")
+    check("07 claims", "negative through April 2027 in all three", "yes", "yes" if all(c[k][T] < 0 for k in ("flat_pts", "index_10pct_lower_pts", "index_10pct_higher_pts") for T in c["flat_pts"] if T <= "2027-04") else "no")
+
     # 3b. Refinery utilization (EIA weekly), recomputed from the raw JSON with plain Python dates
     import datetime as dt
     import json

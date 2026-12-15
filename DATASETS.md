@@ -336,6 +336,19 @@ each index's full flat-file history (WPU117861 starts June 1982, so its
 12-month changes start June 1983); weights are BLS's December 2025 relative
 importance; contributions are the diver's.
 
+**Machinery wholesaling outlook (chart 07, November 2026 post).** A
+what-if, not a forecast. `november.machinery_outlook` holds the machinery and
+vehicle wholesaling index (WPU571103) at its November 2026 level (127.74) for
+December 2026 to November 2027 and runs the diver's chained-contribution
+formula (Method, above) forward; it also runs the index 10% lower and 10%
+higher. It first reproduces the diver's actual contributions for September to
+November 2026 and stops if they differ. With the index held flat, the second
+term is zero for 2027 months, so the result does not depend on the unknown
+December 2026 weights or on final demand's future path. Weights are BLS's
+December 2024 (3.133) and December 2025 (3.493) relative importance. BLS
+publishes no list of the products inside this index; its sibling index for
+parts and supplies (WPU571102) is separate.
+
 **Long-distance trucking (WPU301202)** starts June 2009 in the flat files, so
 its 12-month change starts June 2010. The takeaways chart uses that full
 history, not only the diver's window. Trucking prices often carry fuel

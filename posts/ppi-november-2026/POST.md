@@ -151,7 +151,11 @@ Together, the 33 retail and wholesale items added 1.00 point to the 12-month cha
 
 ::: spacer 5px
 
-Machinery and vehicle wholesaling is the margin on machinery, equipment, vehicles and parts sold by wholesalers. It is 3.5% of final demand in BLS's December 2025 weights, the fourth-largest of the 783 items BLS gives a weight. Its margin was 9.0% lower than a year earlier in November, after being 0.7% higher in October. It took 0.31 points off the 12-month change.
+Machinery and vehicle wholesaling is not the price of a machine or a vehicle. It is the margin wholesalers make selling them: what a wholesaler charges its customer minus what it paid for the same machine or vehicle. Parts and supplies are in a separate BLS index.
+
+Here is an example with made-up numbers. A wholesaler buys a forklift from the factory for $30,000 and sells it to a warehouse for $36,000. BLS measures the $6,000 gap. If the next year the wholesaler pays $33,000 and sells for $37,000, the forklift's price went up, but the margin fell from $6,000 to $4,000, a 33% drop. That drop is what this index records, and it pulls PPI final demand down even though no machine got cheaper.
+
+This item is 3.5% of final demand in BLS's December 2025 weights, the fourth-largest of the 783 items BLS gives a weight. Its margin was 9.0% lower than a year earlier in November, after being 0.7% higher in October. It took 0.31 points off the 12-month change.
 
 The chart below shows the index level since BLS began it in May 2019.
 
@@ -165,6 +169,15 @@ The index peaked at 159.8 in April 2026 and fell to 127.7 in November, down 20% 
 The drop did not start in November. October's 12-month change looked flat because October 2025, at 130.7, was itself a low month. November 2025 was 140.3, so November 2026 is compared with a higher month.
 
 This index moves a lot: since 2019 it has changed 3.2% a month on average, up or down. BLS also reported the November drop in machinery and equipment wholesaling margins.
+
+The bigger effect may still be ahead. The 12-month change compares each month with the same month a year earlier, and the index was much higher in the first half of 2026. If the index simply stays at its November level, 127.7, its 12-month change would be -15.2% in December and -20.1% in April 2027, when April 2026's peak of 159.8 becomes the comparison month. The chart below shows what that would mean for the 12-month rate, using the same method as the diver.
+
+#### If machinery wholesaling margins stay flat, the drag grows
+
+![Bar chart of machinery and vehicle wholesaling's contribution to the 12-month PPI rate, January 2025 to November 2027. Actual bars swing between about +0.5 and -0.4 points and reach -0.31 in November 2026. If the index stays at its November 2026 level, the drag deepens to about -0.53 in December 2026 and -0.72 in April 2027, when April 2026's peak becomes the comparison month, then fades to zero by November 2027.](images/07-machinery-outlook.png)
+*Contribution to the 12-month change in PPI final demand, percentage points, monthly. Actual through November 2026; after that, if the index stayed at its November level. Lines show the index 10% lower or higher. BLS; projection by Data 4 The People.*
+
+In that case, this one item would take about 0.53 points off the 12-month rate in December and 0.72 points in April 2027, compared with 0.31 in November. In April 2026 it added 0.52 points. This is not a forecast. The index moves a lot from month to month, and the lines on the chart show the range if it ends up 10% lower or 10% higher. In all three cases, the item keeps pulling the rate down through April 2027, and April is the largest pull.
 
 ::: spacer
 

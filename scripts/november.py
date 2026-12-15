@@ -403,13 +403,94 @@ def machinery(items):
             "drop_from_peak": (lv[MONTH] / lv[pk] - 1) * 100, "mom": (lv[MONTH] / lv[PREV] - 1) * 100}
 
 
+# ---- 07 machinery outlook: what if the index stays where it is --------------------------
+RI_MACH = {"2024-12": 3.133, "2025-12": 3.493}   # BLS relative importance, December 2024 and 2025
+SWING = 0.10                                       # range shown: index 10% lower to 10% higher
+
+
+def chain_contrib(T, I, F, RI):
+    """The diver's chained contribution (DATASETS.md, Method) for one item."""
+    y, m = int(T[:4]), int(T[5:])
+    B, DN, DP = f"{y - 1}-{m:02d}", f"{y - 1}-12", f"{y - 2}-12"
+    wB = RI[DP] * (I[B] / I[DP]) / (F[B] / F[DP])
+    t1 = 0.0 if m == 12 else wB * (I[DN] / I[B] - 1)
+    return t1 + (F[DN] / F[B]) * RI[DN] * (I[T] / I[DN] - 1)
+
+
+def machinery_outlook(items):
+    I0, F0 = raw_levels(f"WPU{MACHINERY}"), raw_levels("WPUFD4")
+    fut = [month_add(MONTH, k) for k in range(1, 13)]
+    hold = I0[MONTH]
+
+    def run(level):
+        I, F = dict(I0), dict(F0)
+        for T in fut:
+            I[T], F[T] = level, F0[MONTH]          # final demand held flat too; it does not change the result
+        RI = dict(RI_MACH)
+        RI["2026-12"] = RI["2025-12"] * (I["2026-12"] / I["2025-12"]) / (F["2026-12"] / F["2025-12"])
+        return {T: chain_contrib(T, I, F, RI) for T in fut}, {T: (I[T] / I[month_add(T, -12)] - 1) * 100 for T in fut}
+
+    flat, flat_yoy = run(hold)
+    lo, _ = run(hold * (1 - SWING))
+    hi, _ = run(hold * (1 + SWING))
+    act = items[(items.code == MACHINERY) & (items.month >= "2025-01")].set_index("month").contrib
+    for T in ("2026-09", "2026-10", "2026-11"):           # the formula reproduces the diver
+        if abs(chain_contrib(T, I0, F0, RI_MACH) - act[T]) > 1e-4:
+            raise RuntimeError(f"chain formula does not match the diver in {T}")
+
+    fig, ax = d4.figure()
+    w = 1 / 12 * 0.78
+    ax.bar([xpos(m) for m in act.index], act.values, width=w, color=d4.SERIES[0], linewidth=0)
+    xf = [xpos(T) for T in fut]
+    ax.bar(xf, [flat[T] for T in fut], width=w, color=d4.SERIES[0], alpha=0.35, linewidth=0)
+    ax.vlines(xf, [lo[T] for T in fut], [hi[T] for T in fut], color=d4.TEXT_MUTED, lw=1.4)
+    ax.axvline(xpos(MONTH) + 1 / 24, color=d4.GRID, lw=1.2, ls=(0, (3, 3)))
+    d4.zero_line(ax)
+    apr = "2027-04"
+    note(ax, xpos(apr), lo[apr], f"{mlabel(apr)}: {flat[apr]:.2f}".replace("-", "\u2212"), dy=-8, va="top",
+         weight="semibold", color=d4.SERIES_TEXT[0])
+    note(ax, xpos("2026-04"), act["2026-04"], f"{mlabel('2026-04')}: +{act['2026-04']:.2f}", dy=8)
+    note(ax, xpos(MONTH), act[MONTH], f"{mlabel(MONTH)}: {act[MONTH]:.2f}".replace("-", "\u2212"), dx=-8, dy=-6,
+         ha="right", va="top")
+    ax.text(0.01, 1.02, "Actual", transform=ax.transAxes, color=d4.SERIES_TEXT[0], fontsize=d4.LABEL_PT,
+            fontweight="semibold", va="bottom", ha="left")
+    ax.text(0.99, 1.02, f"If the index stays at {hold:.1f}", transform=ax.transAxes, color=d4.SERIES_TEXT[0],
+            fontsize=d4.LABEL_PT, fontweight="semibold", va="bottom", ha="right", alpha=0.75)
+    ax.text(0.99, 0.97, "Lines: index 10% lower or higher", transform=ax.transAxes, color=d4.TEXT_MUTED,
+            fontsize=d4.NOTE_PT, va="top", ha="right")
+    ax.set_yticks([-1.0, -0.75, -0.5, -0.25, 0, 0.25, 0.5])
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:+.2f}".replace("-", "\u2212") if v else "0"))
+    ax.set_xticks([2025, 2026, 2027])
+    ax.set_xticklabels(["2025", "2026", "2027"])
+    ax.set_xlim(2025 - 0.06, xpos(fut[-1]) + 0.1)
+    ax.set_ylim(min(lo.values()) - 0.25, max(max(act), max(hi.values())) + 0.2)
+    d4.save(fig, OUT / "07-machinery-outlook.png")
+    plt.close(fig)
+    rows = [(m, round(v, 6), "actual_pts") for m, v in act.items()]
+    rows += [(T, round(flat[T], 6), "flat_pts") for T in fut]
+    rows += [(T, round(flat_yoy[T], 4), "flat_yoy_pct") for T in fut]
+    rows += [(T, round(lo[T], 6), "index_10pct_lower_pts") for T in fut]
+    rows += [(T, round(hi[T], 6), "index_10pct_higher_pts") for T in fut]
+    write("07-machinery-outlook", rows,
+          "If machinery wholesaling margins stay flat, the drag grows",
+          f"Contribution of machinery and vehicle wholesaling to the 12-month change in PPI final demand, percentage "
+          f"points, monthly. Actual through {label(MONTH)}; after that, what it would be if the index stayed at its "
+          f"{label(MONTH)} level. Lines show the index 10% lower to 10% higher.",
+          f"Bar chart of machinery and vehicle wholesaling's contribution to the 12-month PPI rate, January 2025 to "
+          f"{label(fut[-1])}. Actual bars swing between about +0.5 and -0.4 points and reach {act[MONTH]:.2f} in "
+          f"{label(MONTH)}. If the index stays at its {label(MONTH)} level, the drag deepens to about "
+          f"{flat['2026-12']:.2f} in December 2026 and {flat[apr]:.2f} in April 2027, when April 2026's peak becomes "
+          f"the comparison month, then fades to zero by {label(fut[-1])}.")
+    return {"flat": flat, "flat_yoy": flat_yoy, "lo": lo, "hi": hi, "hold": hold, "apr26": act["2026-04"]}
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     items = pd.read_csv(PROCESSED / "monthly_items.csv", dtype={"code": str, "old_code": str}, low_memory=False)
     summary = pd.read_csv(PROCESSED / "monthly_summary.csv")
     facts = {"headline": headline(items, summary), "drivers": drivers(items, summary),
              "gasoline": gasoline(items), "trucking": trucking(items), "margins": margins(items),
-             "machinery": machinery(items)}
+             "machinery": machinery(items), "outlook": machinery_outlook(items)}
     for k, v in facts.items():
         print(k, v)
 
