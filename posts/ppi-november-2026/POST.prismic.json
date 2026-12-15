@@ -1,8 +1,8 @@
 {
-  "page_title": "The PPI Scuba Diver: six takeaways from November 2026",
+  "page_title": "Six takeaways from the November 2026 PPI",
   "page_subtitle": "Wholesale prices rose 5.7% in the 12 months to November 2026, down from 6.3% in October. Gasoline fell 19.1% in one month, and long-distance trucking added more than any other item.",
-  "published_date": "2026-12-16",
-  "updated_date": "2026-12-16",
+  "published_date": "2026-12-15",
+  "updated_date": "2026-12-15",
   "meta_title": "November 2026 PPI: 6 Takeaways on Wholesale Prices",
   "meta_description": "Wholesale prices rose 5.7% in the 12 months to November 2026, down from 6.3%. Gasoline fell 19.1%; machinery wholesale margins were about half the drop.",
   "meta_keywords": "November 2026 PPI, PPI report, producer price index November 2026, wholesale inflation, why did PPI fall, gasoline prices November 2026, PPI trade margins, machinery wholesaling margins",
@@ -171,8 +171,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "nA57Pgm2_LkMKkSy",
           "alt": "Line and bar chart of the 12-month change in PPI final demand from December 2016 to November 2026. It runs between about 1% and 3.5% until 2020, peaks at 11.7% in March 2022, falls near zero in 2023, and climbs again in 2026 to 6.3% in September and October 2026 before easing to 5.7% in November 2026. Services add more than goods in November 2026.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -318,8 +323,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "73U7RJx-4_0r-Vlf",
           "alt": "Bar chart of the items that moved the 12-month PPI rate most from October 2026 to November 2026. Bars to the left pulled it down, led by regular gasoline at -0.39 points and machinery and vehicle wholesaling at -0.30. Bars to the right pushed it up, led by gas station margins (fuel retailing) at +0.11. The other 811 items net -0.06.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -459,8 +469,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "kAz5d-mkyUFjHL4k",
           "alt": "Bar chart of the one-month change in the producer price of regular gasoline from December 2016 to November 2026. Most months move less than 10% either way. The largest drops are -54.3% in April 2020 and -21.9% in March 2020. November 2026's -19.1% is the largest one-month drop since April 2020.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -586,8 +601,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "62P38QWvewSnIq6I",
           "alt": "Line chart of U.S. refinery utilization by week of the year. In 2026 it ran above the 2021-2025 range for most of the year and reached 97.7% in the week ending December 4, higher than any reading for that week since the weekly data began in 1990. In 2025 it was 94.5% that week. A dip to 56% in February 2021 marks the Texas freeze.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -750,8 +770,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "_1T4PHkpujAHN_ne",
           "alt": "Line chart of the 12-month change in long-distance trucking prices from June 2010 to November 2026. It stays between about minus 5% and plus 10% for most years, against an average of +3.8%, peaks at +26.9% in May 2022, falls as low as -14.0% in July 2023, and climbs again in 2026 to +26.2% in October 2026 and +24.6% in November 2026.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -925,8 +950,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "JIO51l5O4vSVR-T2",
           "alt": "Bar chart comparing 12-month changes in six retail and wholesale margins in October 2026 and November 2026. Gas station margins (fuel retailing) went from -2.2% to +22.2%. Health and beauty retailing: +1.4% to +7.0%. Car dealers (auto retailing): -2.3% to +10.7%. Food wholesaling: +3.7% to +9.5%. Apparel retailing: +1.4% to +5.1%. Other commodities wholesaling: +7.8% to +8.6%.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1041,8 +1071,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "xLZ5vLLQQ0Bo_2od",
           "alt": "Bar chart of the points that retail and wholesale margins added to the 12-month change in PPI final demand each month from December 2016 to November 2026, with the published rate as a line. Margins added between 0 and about 1 point in every month before 2021, rose to a high of 3.69 points in March 2022, when the rate was 11.7%, and fell to -0.29 in December 2023. In November 2026 they added 1.00 point of a 5.7% rate.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1206,8 +1241,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "h21C-l90HXy1R9iI",
           "alt": "Line chart of the machinery and vehicle wholesaling margin index from May 2019 to November 2026. It peaks at 159.8 in April 2026 and falls to 127.7 in November 2026, the lowest since July 2024. A year earlier it was 130.7 in October 2025 and 140.3 in November 2025, so the 12-month change goes from +0.7% to -9.0%.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1299,8 +1339,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "3bivETZBKlddSAjc",
           "alt": "Bar chart of machinery and vehicle wholesaling's contribution to the 12-month PPI rate, January 2025 to November 2027. Actual bars swing between about +0.5 and -0.4 points and reach -0.31 in November 2026. If the index stays at its November 2026 level, the drag deepens to about -0.53 in December 2026 and -0.72 in April 2027, when April 2026's peak becomes the comparison month, then fades to zero by November 2027.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1982,5 +2027,23 @@
       }
     }
   ],
-  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"Article\",\n      \"headline\": \"The PPI Scuba Diver: six takeaways from November 2026\",\n      \"description\": \"Wholesale prices rose 5.7% in the 12 months to November 2026, down from 6.3%. Gasoline fell 19.1%; machinery wholesale margins were about half the drop.\",\n      \"datePublished\": \"2026-12-16T06:30:00-05:00\",\n      \"dateModified\": \"2026-12-16T06:30:00-05:00\",\n      \"articleSection\": \"Data 4 Thought\",\n      \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n      \"inLanguage\": \"en-US\",\n      \"isAccessibleForFree\": true,\n      \"keywords\": [\n        \"November 2026 PPI\",\n        \"PPI report\",\n        \"producer price index November 2026\",\n        \"wholesale inflation\",\n        \"why did PPI fall\",\n        \"gasoline prices November 2026\",\n        \"PPI trade margins\",\n        \"machinery wholesaling margins\"\n      ],\n      \"author\": {\n        \"@type\": \"Person\",\n        \"name\": \"Eric Pachman\",\n        \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n      },\n      \"publisher\": {\n        \"@type\": \"Organization\",\n        \"name\": \"Data 4 The People\",\n        \"url\": \"https://data4thepeople.com\"\n      },\n      \"mainEntityOfPage\": {\n        \"@type\": \"WebPage\",\n        \"@id\": \"https://www.data4thepeople.com/p/ppi-november-2026\"\n      },\n      \"@id\": \"https://www.data4thepeople.com/p/ppi-november-2026#article\"\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"@id\": \"https://www.data4thepeople.com/p/ppi-november-2026#faq\",\n      \"mainEntity\": [\n        {\n          \"@type\": \"Question\",\n          \"name\": \"What was the PPI in November 2026?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"PPI final demand rose 5.7% in the 12 months to November 2026, not seasonally adjusted, down from 6.3% in October. Seasonally adjusted, it fell 0.1% from October. The figures are preliminary, and BLS will revise them.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Why did the PPI fall from October to November 2026?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"The 12-month rate fell from 6.30% in October, as revised, to 5.71% in November. Regular gasoline, machinery and vehicle wholesaling margins, diesel and premium gasoline pulled it down the most. Gas station margins, health and beauty retailing margins, car dealer margins and food wholesaling margins pushed it up the most.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"How much did gasoline prices fall in November 2026?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"The producer price of regular gasoline fell 19.1% from October, not seasonally adjusted, the largest one-month drop since April 2020. It was still 40.1% higher than a year earlier.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"How much did trucking prices rise in November 2026?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Long-distance trucking prices in PPI final demand were 24.6% higher than a year earlier, the sixth-highest of 198 months since June 2010. Trucking added 0.49 points to the 12-month change, more than any other item.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Why did gas station margins jump in November 2026?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"BLS measures a gas station's margin as the pump price minus what the station paid for the fuel. In November, pump prices fell less than station costs, and the margin index rose 28.5% in one month. It was 22.2% higher than a year earlier.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"What is machinery and vehicle wholesaling in the PPI?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"It is a BLS index of the margin wholesalers make selling machinery and vehicles: what they charge their customers minus what they paid. It is not the price of a machine or a vehicle. It is 3.5% of PPI final demand, the fourth-largest of the 783 items. In November 2026 it was 9.0% lower than a year earlier and accounted for about half of the drop in the 12-month rate.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"What is the PPI?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"The Producer Price Index (PPI) is a set of price indexes from the Bureau of Labor Statistics that measure the prices U.S. businesses receive for what they sell. The headline number, PPI final demand, covers goods, services and construction. It is often called wholesale inflation. Our free PPI Scuba Diver shows every item in it.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Is the November 2026 PPI final?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"No. BLS revises PPI data for four months after first release, so August to November 2026 are preliminary.\"\n          }\n        }\n      ]\n    }\n  ]\n}"
+  "featured_image": {
+    "id": "Uxc6pZCGpG_vYMln",
+    "alt": "Illustration of a red farm tractor on a green hill under a sun with the Data 4 The People D logo. The ridge of the hill traces the BLS index for machinery and vehicle wholesaling margins, May 2019 to November 2026. It starts at 100, dips to 88.4 in January 2021, peaks at 159.8 in April 2026, then falls to 127.7 in November 2026, just left of the tractor. Title: Wholesalers' margins on machinery fell 20% from their April peak. Six takeaways from the November 2026 PPI.",
+    "copyright": null,
+    "dimensions": {
+      "width": 1680,
+      "height": 1080
+    }
+  },
+  "meta_image": {
+    "id": "Uxc6pZCGpG_vYMln",
+    "alt": "Illustration of a red farm tractor on a green hill under a sun with the Data 4 The People D logo. The ridge of the hill traces the BLS index for machinery and vehicle wholesaling margins, May 2019 to November 2026. It starts at 100, dips to 88.4 in January 2021, peaks at 159.8 in April 2026, then falls to 127.7 in November 2026, just left of the tractor. Title: Wholesalers' margins on machinery fell 20% from their April peak. Six takeaways from the November 2026 PPI.",
+    "copyright": null,
+    "dimensions": {
+      "width": 1680,
+      "height": 1080
+    }
+  },
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"Article\",\n      \"headline\": \"Six takeaways from the November 2026 PPI\",\n      \"description\": \"Wholesale prices rose 5.7% in the 12 months to November 2026, down from 6.3%. Gasoline fell 19.1%; machinery wholesale margins were about half the drop.\",\n      \"image\": \"https://images.prismic.io/data4thepeople/Uxc6pZCGpG_vYMln_ppi-november-2026-hero-1680x1080.png?auto=format,compress\",\n      \"datePublished\": \"2026-12-15T16:00:00-05:00\",\n      \"dateModified\": \"2026-12-15T16:00:00-05:00\",\n      \"articleSection\": \"Data 4 Thought\",\n      \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n      \"inLanguage\": \"en-US\",\n      \"isAccessibleForFree\": true,\n      \"keywords\": [\n        \"November 2026 PPI\",\n        \"PPI report\",\n        \"producer price index November 2026\",\n        \"wholesale inflation\",\n        \"why did PPI fall\",\n        \"gasoline prices November 2026\",\n        \"PPI trade margins\",\n        \"machinery wholesaling margins\"\n      ],\n      \"author\": {\n        \"@type\": \"Person\",\n        \"name\": \"Eric Pachman\",\n        \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n      },\n      \"publisher\": {\n        \"@type\": \"Organization\",\n        \"name\": \"Data 4 The People\",\n        \"url\": \"https://data4thepeople.com\"\n      },\n      \"mainEntityOfPage\": {\n        \"@type\": \"WebPage\",\n        \"@id\": \"https://www.data4thepeople.com/p/ppi-november-2026\"\n      },\n      \"@id\": \"https://www.data4thepeople.com/p/ppi-november-2026#article\"\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"@id\": \"https://www.data4thepeople.com/p/ppi-november-2026#faq\",\n      \"mainEntity\": [\n        {\n          \"@type\": \"Question\",\n          \"name\": \"What was the PPI in November 2026?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"PPI final demand rose 5.7% in the 12 months to November 2026, not seasonally adjusted, down from 6.3% in October. Seasonally adjusted, it fell 0.1% from October. The figures are preliminary, and BLS will revise them.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Why did the PPI fall from October to November 2026?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"The 12-month rate fell from 6.30% in October, as revised, to 5.71% in November. Regular gasoline, machinery and vehicle wholesaling margins, diesel and premium gasoline pulled it down the most. Gas station margins, health and beauty retailing margins, car dealer margins and food wholesaling margins pushed it up the most.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"How much did gasoline prices fall in November 2026?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"The producer price of regular gasoline fell 19.1% from October, not seasonally adjusted, the largest one-month drop since April 2020. It was still 40.1% higher than a year earlier.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"How much did trucking prices rise in November 2026?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Long-distance trucking prices in PPI final demand were 24.6% higher than a year earlier, the sixth-highest of 198 months since June 2010. Trucking added 0.49 points to the 12-month change, more than any other item.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Why did gas station margins jump in November 2026?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"BLS measures a gas station's margin as the pump price minus what the station paid for the fuel. In November, pump prices fell less than station costs, and the margin index rose 28.5% in one month. It was 22.2% higher than a year earlier.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"What is machinery and vehicle wholesaling in the PPI?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"It is a BLS index of the margin wholesalers make selling machinery and vehicles: what they charge their customers minus what they paid. It is not the price of a machine or a vehicle. It is 3.5% of PPI final demand, the fourth-largest of the 783 items. In November 2026 it was 9.0% lower than a year earlier and accounted for about half of the drop in the 12-month rate.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"What is the PPI?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"The Producer Price Index (PPI) is a set of price indexes from the Bureau of Labor Statistics that measure the prices U.S. businesses receive for what they sell. The headline number, PPI final demand, covers goods, services and construction. It is often called wholesale inflation. Our free PPI Scuba Diver shows every item in it.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Is the November 2026 PPI final?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"No. BLS revises PPI data for four months after first release, so August to November 2026 are preliminary.\"\n          }\n        }\n      ]\n    }\n  ]\n}"
 }
