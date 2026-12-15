@@ -164,8 +164,8 @@ def headline(items, summary):
           "Bars split our item contributions into goods, services and construction.",
           f"Line and bar chart of the 12-month change in PPI final demand from {label(months[0])} to {label(MONTH)}. "
           f"It runs between about 1% and 3.5% until 2020, peaks at {pub[pk]:.1f}% in {label(pk)}, falls near zero in 2023, "
-          f"and climbs again in 2026 to {prev:.1f}% in September and {label(PREV)} before easing to {last:.1f}% in {label(MONTH)}, "
-          f"the lowest since {label(since)}. Services add more than goods in {label(MONTH)}.")
+          f"and climbs again in 2026 to {prev:.1f}% in September and {label(PREV)} before easing to {last:.1f}% in {label(MONTH)}. "
+          f"Services add more than goods in {label(MONTH)}.")
     return {"last": last, "prev": prev, "since": since, "peak": (pk, pub[pk]),
             "goods": g.loc[MONTH, "Goods"], "services": g.loc[MONTH, "Services"],
             "construction": g.loc[MONTH, "Construction"],

@@ -1,0 +1,11 @@
+{
+  "title": "Wholesale prices rose 5.7% over 12 months",
+  "caption": "12-month change in PPI final demand, percent, monthly, December 2016 to November 2026. Bars split our item contributions into goods, services and construction.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "source_ids": [],
+  "alt": "Line and bar chart of the 12-month change in PPI final demand from December 2016 to November 2026. It runs between about 1% and 3.5% until 2020, peaks at 11.7% in March 2022, falls near zero in 2023, and climbs again in 2026 to 6.3% in September and October 2026 before easing to 5.7% in November 2026. Services add more than goods in November 2026.",
+  "width": "wide",
+  "data_through": "2026-11",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

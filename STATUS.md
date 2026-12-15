@@ -5,8 +5,8 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: ppi-november-2026 (slug to confirm at 2a)
-Step: 2a (not started)
+Post: ppi-november-2026
+Step: 2a
 Since: 2026-12-15
 
 ## Steps
@@ -148,3 +148,4 @@ None.
 - 2026-12-15 Eric picked six takeaways (headline, drivers, gasoline, trucking, margins, machinery wholesaling; trucking kept every month with the surcharge calculator link). scripts/november.py draws charts/2026-11 in the new design (PNG, CSV, meta), overlap check ok; scripts/november_tieout.py: 0 differences in 941 checks. DATASETS updated (November charts, October trucking revision). Independent tie-out running.
 - 2026-12-15 Independent tie-out: numbers all tie; five wording fixes made (alt text, margins title, BLS weight 3.5%, trucking record scope). Why check researched; Eric accepted edits 1-8 (energy led the drop, trade margins in services, how to read the drivers bars, why fuel rose, DAT on trucking linehaul vs diesel, margin definition and 'keep' removed, machinery volatility). Sources kept as quotes and links only (WHY_CHECK_2026-11.md). Still six takeaways.
 - 2026-12-15 Saved article text removed from repo history (rewritten and force-pushed at Eric's request); only quotes and links kept. Step 1 confirmed by Eric.
+- 2026-12-15 Step 2a opened: posts/ppi-november-2026/ with POST.md, Claude-drafted at Eric's request (no brackets), October post format; six charts in images/ (PNG, CSV, meta). Headline alt text no longer says 'lowest since August 2026' (dropped per accepted edit 2).

@@ -1,0 +1,230 @@
+---
+title: "The PPI Scuba Diver: six takeaways from November 2026"
+subtitle: Wholesale prices rose 5.7% in the 12 months to November 2026, down from 6.3% in October. Gasoline fell 19.1% in one month, and long-distance trucking added more than any other item.
+slug: ppi-november-2026
+date: 2026-12-16
+time: 06:30:00-05:00
+section: Data 4 Thought
+hero: images/ppi-november-2026-hero-1680x1080.png
+hero_alt:
+meta_title:
+description:
+keywords:
+schema_type: article
+drop_cap: true
+heading_spacer: 20px
+caption_spacer: 20px
+dividers: false
+---
+
+# The PPI Scuba Diver: six takeaways from November 2026
+
+The Bureau of Labor Statistics (BLS) released the November 2026 Producer Price Index on December 15, 2026. We ran it through the [PPI Scuba Diver](https://www.data4thepeople.com/p/ppi-scuba-diver), our free animated chart of every item in the PPI for final demand, which now covers December 2016 to November 2026.
+
+For last month's numbers, see our [six takeaways from October 2026](https://www.data4thepeople.com/p/ppi-october-2026).
+
+The Producer Price Index (PPI) measures the prices U.S. businesses receive for what they sell. It is often called wholesale inflation. In the 12 months to November 2026, PPI final demand rose 5.7%, down from 6.3% in October.
+
+Here are six findings that grabbed our attention. The diver itself is at the end of the post, so you can explore the data yourself.
+
+Note: BLS revises PPI data for four months after it first publishes it. The figures for August to November 2026 are preliminary, so every November number in this post may change. This release also revised October: its 12-month change was 6.5% when we wrote about it last month and is 6.3% now.
+
+::: spacer
+
+## 1. Wholesale prices rose 5.7%, down from 6.3%
+
+::: spacer 5px
+
+PPI final demand is the BLS index that covers goods, services and construction sold to final buyers. The chart below shows the 12-month change in PPI final demand every month since December 2016. The bars split each month into goods, services and construction.
+
+#### Wholesale prices rose 5.7% over 12 months
+
+![Line and bar chart of the 12-month change in PPI final demand from December 2016 to November 2026. It runs between about 1% and 3.5% until 2020, peaks at 11.7% in March 2022, falls near zero in 2023, and climbs again in 2026 to 6.3% in September and October 2026 before easing to 5.7% in November 2026. Services add more than goods in November 2026.](images/01-headline.png)
+*12-month change in PPI final demand, percent, monthly, not seasonally adjusted. Bars are the sum of our item contributions for goods, services and construction. BLS; contributions computed by Data 4 The People.*
+
+On a seasonally adjusted basis, final demand prices fell 0.1% from October. BLS said energy led the decline: "Leading the November decrease, prices for final demand energy dropped 6.8 percent." Final demand less foods, energy and trade services, a BLS measure that leaves out food, energy and retail and wholesale margins, rose 0.4% from October and 4.9% over 12 months.
+
+Services added 3.25 points of the 12-month rise, or 57%. About 1.00 point of that came from retail and wholesale margins, which we explain in takeaway 5. Goods added 2.32 points, or 41%, down from 3.04 in October. Construction added 0.15 points, or 3%.
+
+Of the 823 items in November, 684 added to the 12-month change, 99 took away from it and 40 had no effect.
+
+::: spacer
+
+## 2. What moved the rate from 6.3% to 5.7%
+
+::: spacer 5px
+
+With BLS's revised indexes, October's 12-month change is 6.30%. November came in at 5.71%, so the 12-month rate fell 0.59 points in one month.
+
+Items that pushed the rate up added 0.93 points between them, and items that pulled it down took away 1.52 points. The chart below shows the six items that moved it most in each direction, and the rest of the items netted in one bar.
+
+#### What moved wholesale inflation from 6.3% to 5.7%
+
+![Bar chart of the items that moved the 12-month PPI rate most from October 2026 to November 2026. Bars to the left pulled it down, led by regular gasoline at -0.39 points and machinery and vehicle wholesaling at -0.30. Bars to the right pushed it up, led by gas station margins (fuel retailing) at +0.11. The other 811 items net -0.06.](images/02-drivers.png)
+*Change in each item's contribution to the 12-month change in PPI final demand, October to November 2026, percentage points. October is as revised. BLS; contributions computed by Data 4 The People.*
+
+Fuels pulled the rate down the most. Regular gasoline took 0.39 points off, diesel 0.10 and premium gasoline 0.10. Machinery and vehicle wholesaling took off 0.30 points, which we look at in takeaway 6.
+
+On the other side, five of the six largest pushes were retail and wholesale margins: gas stations, health and beauty stores, car dealers, food wholesalers and apparel stores.
+
+Each bar mixes two things: the item's price change in November 2026, and November 2025 replacing October 2025 as the month a year earlier.
+
+::: spacer
+
+## 3. Gasoline fell 19.1% in one month
+
+::: spacer 5px
+
+The producer price of regular gasoline fell 19.1% from October to November. The chart below shows its change from the month before, every month since December 2016.
+
+#### Regular gasoline, one-month price change
+
+![Bar chart of the one-month change in the producer price of regular gasoline from December 2016 to November 2026. Most months move less than 10% either way. The largest drops are -54.3% in April 2020 and -21.9% in March 2020. November 2026's -19.1% is the largest one-month drop since April 2020.](images/03-gasoline.png)
+*Percent change from the month before, monthly, not seasonally adjusted. BLS.*
+
+It is the largest one-month drop since April 2020, when the price fell 54.3%. BLS reports the November drop as 15.6% after seasonal adjustment, and said gasoline accounted for over 80% of the drop in goods prices that month.
+
+Gasoline is still 40.1% more expensive than a year earlier, down from 78.0% in October. About 89% of that drop came from November's own fall, not from the month a year earlier.
+
+Fuel prices jumped this year after military action in the Middle East on February 28 and the closure of the Strait of Hormuz, according to the U.S. Energy Information Administration ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=67424)).
+
+The fuels and power group, which includes gasoline, diesel, jet fuel, heating oil, electricity and natural gas, added 1.27 points to the 12-month change, down from 1.97 in October. That is 22% of the 5.72 points our items add up to, from a group that is 5.1% of final demand in BLS's December 2025 weights. Diesel fell 9.2% from October but is still 78.0% more expensive than a year earlier.
+
+::: spacer
+
+## 4. Long-distance trucking added more than any other item
+
+::: spacer 5px
+
+Long-distance trucking prices were 24.6% higher in November 2026 than a year earlier. Trucking added 0.49 points to the 12-month change, more than any other item, including regular gasoline (0.43 points).
+
+The chart below goes back further than the diver, to June 2010, the first 12-month change available since BLS began publishing this index in June 2009. The dashed line is the average of every month before November 2026.
+
+#### Long-distance trucking, 12-month price change
+
+![Line chart of the 12-month change in long-distance trucking prices from June 2010 to November 2026. It stays between about minus 5% and plus 10% for most years, against an average of +3.8%, peaks at +26.9% in May 2022, falls as low as -14.0% in July 2023, and climbs again in 2026 to +26.2% in October 2026 and +24.6% in November 2026.](images/04-trucking.png)
+*Percent change from a year earlier, monthly, not seasonally adjusted. The dashed line is the average of all months before November 2026. BLS.*
+
+November is the sixth-highest of 198 months. The average before this month was 3.8%. BLS revised October from 28.8% to 26.2%, so May 2022, at 26.9%, is again the highest since June 2010.
+
+The trucking index rose 0.2% from October even as diesel fell 9.2%. Much of the freight that moves under contract carries a fuel surcharge that is reset each week from the diesel price, and BLS has noted that its transportation price indexes follow those surcharges up and down. Freight data firm DAT reported that in November, contract rates, which include fuel surcharges, eased as fuel fell, but the part of the rate that excludes fuel rose. Contract rates without fuel were 17% to 22% higher than a year earlier. DAT's analyst put it this way: "Diesel dropped about 88 cents a gallon from late October, yet brokers paid the same for a van load" ([DAT, December 11, 2026](https://www.quiverquant.com/news/DAT+Freight+&+Analytics+Reports+Record+High+Reefer+Spot+Rates+in+November+as+Diesel+Prices+Fall)).
+
+Our [Diesel Fuel Surcharge Calculator](https://www.data4thepeople.com/p/fuel-surcharge-impact-viz) shows how a diesel price becomes a surcharge on a truckload, LTL or rail bill.
+
+::: spacer
+
+## 5. Gas station margins went from -2.2% to +22.2%
+
+::: spacer 5px
+
+For retail and wholesale items, BLS does not price the goods. It prices the margin: what the seller charges minus what it paid for the same good. A gas station's margin is the pump price minus what the station paid for the fuel. That gap is measured in dollars and has to cover the seller's own costs, so a rising margin does not by itself mean higher profit.
+
+The chart below shows the six retail and wholesale margins that added the most to the 12-month rate from October to November, with each one's 12-month change in both months.
+
+#### Retail and wholesale margins, 12-month change
+
+![Bar chart comparing 12-month changes in six retail and wholesale margins in October 2026 and November 2026. Gas station margins (fuel retailing) went from -2.2% to +22.2%. Health and beauty retailing: +1.4% to +7.0%. Car dealers (auto retailing): -2.3% to +10.7%. Food wholesaling: +3.7% to +9.5%. Apparel retailing: +1.4% to +5.1%. Other commodities wholesaling: +7.8% to +8.6%.](images/05-margins.png)
+*12-month change in the gap between what sellers pay and what they charge, percent, October and November 2026. BLS.*
+
+Gas station margins were 2.2% lower than a year earlier in October and 22.2% higher in November. The index rose 28.5% in one month. In November, pump prices fell less than what stations paid for fuel. BLS said fuel retailing margins accounted for over 40% of the rise in services prices that month.
+
+Food wholesaling margins went from 3.7% to 9.5% higher than a year earlier, and health and beauty retailing margins from 1.4% to 7.0%.
+
+Car dealer margins went from 2.3% lower than a year earlier to 10.7% higher, but not because they rose in November. The index fell 0.2% from October. A year earlier, it fell 12.0% from October to November 2025, so November 2026 is being compared with a low month.
+
+Together, the 33 retail and wholesale items added 1.00 point to the 12-month change, up from 0.89 in October.
+
+::: spacer
+
+## 6. Machinery and vehicle wholesaling margins fell 9.0%
+
+::: spacer 5px
+
+Machinery and vehicle wholesaling is the margin on machinery, equipment, vehicles and parts sold by wholesalers. It is 3.5% of final demand in BLS's December 2025 weights, the fourth-largest of the 783 items BLS gives a weight. Its margin was 9.0% lower than a year earlier in November, after being 0.7% higher in October. It took 0.31 points off the 12-month change.
+
+The chart below shows the index level since BLS began it in May 2019.
+
+#### Machinery and vehicle wholesaling margins, index
+
+![Line chart of the machinery and vehicle wholesaling margin index from May 2019 to November 2026. It peaks at 159.8 in April 2026 and falls to 127.7 in November 2026, the lowest since July 2024. A year earlier it was 130.7 in October 2025 and 140.3 in November 2025, so the 12-month change goes from +0.7% to -9.0%.](images/06-machinery.png)
+*Index level, monthly, not seasonally adjusted. BLS.*
+
+The index peaked at 159.8 in April 2026 and fell to 127.7 in November, down 20% from the peak and 3.0% from October. That is the lowest since July 2024.
+
+The drop did not start in November. October's 12-month change looked flat because October 2025, at 130.7, was itself a low month. November 2025 was 140.3, so November 2026 is compared with a higher month.
+
+This index moves a lot: since 2019 it has changed 3.2% a month on average, up or down. BLS also reported the November drop in machinery and equipment wholesaling margins.
+
+::: spacer
+
+## What are you finding in the data?
+
+::: spacer 5px
+
+These are the six things that stood out to us. There are about 820 items in the diver, and every month back to December 2016. Explore it yourself in the free PPI Scuba Diver.
+
+The diver below is set to November 2026. Each anchor below the diver is an item whose price rose and pulled the total up. Each float above is an item whose price fell. The bigger the bubble, the more that item moved the total. Press Play to watch every month since December 2016, or pick a month and point at any bubble to see the item, its price change and how much it added.
+
+#### The PPI Scuba Diver
+
+<iframe src="https://data4thepeople.github.io/PPI_analysis/dist/index.html?v=20261215b&month=2026-11#embed=1" width="100%" height="780" loading="lazy" style="border:0" title="The PPI Scuba Diver, set to November 2026"></iframe>
+
+::: spacer 20px
+
+::: blurb
+**[Open the full visualization](https://data4thepeople.github.io/PPI_analysis/dist/index.html?month=2026-11)** **for a larger view.**
+:::
+
+::: spacer 40px
+
+::: divider
+
+## How we built this, and its limits
+
+::: spacer 5px
+
+For the full method, see the [PPI Scuba Diver post](https://www.data4thepeople.com/p/ppi-scuba-diver) and our [method notes on GitHub](https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md).
+
+**Data.** Most numbers in this post come from the PPI Scuba Diver. The exceptions: the gasoline chart uses that index's one-month changes, checked against its full history back to 1977; the trucking chart uses the full BLS history of that index back to 2010; and the machinery chart uses that index's full history back to 2019. The diver uses the BLS price index for each item in PPI final demand, not seasonally adjusted, and each item's weight from the relative importance tables BLS publishes each December. Item sizes in this post use BLS's December 2025 weights. Our code and data are on [GitHub](https://github.com/Data4ThePeople/PPI_analysis).
+
+**Preliminary data.** BLS revises PPI for four months after first release. August to November 2026 are preliminary. This release also revised July to October.
+
+**Month to month.** The change in an item's contribution from October to November mixes two things: the item's price move in November 2026, and its November 2025 price replacing October 2025 as the starting point. A large bar can come from either one.
+
+**Adding up.** Our items add up to 5.72 points for November 2026. BLS publishes a 12-month change of 5.71%. The gap comes from items with no published index, 1.5% of final demand by weight, which we estimate from the category they belong to, and from BLS rounding its indexes. None of the items named in this post is estimated.
+
+**What this does not tell you.** A contribution shows how much an item moved the published number. It does not explain why its price changed, and two lines moving together does not mean one caused the other. PPI is the price businesses receive, not what consumers pay. We did not find a source that explains why machinery and vehicle wholesaling margins rose to their April peak and fell after, or why car dealer margins fell in November 2025.
+
+**Checking our work.** We recomputed every number in this post from the raw BLS files, and a second check, run separately from scratch, matched every number in the charts.
+
+## Common questions
+
+::: spacer 5px
+
+### What was the PPI in November 2026?
+
+PPI final demand rose 5.7% in the 12 months to November 2026, not seasonally adjusted, down from 6.3% in October. Seasonally adjusted, it fell 0.1% from October. The figures are preliminary, and BLS will revise them.
+
+### Why did the PPI fall from October to November 2026?
+
+The 12-month rate fell from 6.30% in October, as revised, to 5.71% in November. Regular gasoline, machinery and vehicle wholesaling margins, diesel and premium gasoline pulled it down the most. Gas station margins, health and beauty retailing margins, car dealer margins and food wholesaling margins pushed it up the most.
+
+### How much did gasoline prices fall in November 2026?
+
+The producer price of regular gasoline fell 19.1% from October, not seasonally adjusted, the largest one-month drop since April 2020. It was still 40.1% higher than a year earlier.
+
+### How much did trucking prices rise in November 2026?
+
+Long-distance trucking prices in PPI final demand were 24.6% higher than a year earlier, the sixth-highest of 198 months since June 2010. Trucking added 0.49 points to the 12-month change, more than any other item.
+
+### Why did gas station margins jump in November 2026?
+
+BLS measures a gas station's margin as the pump price minus what the station paid for the fuel. In November, pump prices fell less than station costs, and the margin index rose 28.5% in one month. It was 22.2% higher than a year earlier.
+
+### What is the PPI?
+
+The Producer Price Index (PPI) is a set of price indexes from the Bureau of Labor Statistics that measure the prices U.S. businesses receive for what they sell. The headline number, PPI final demand, covers goods, services and construction. It is often called wholesale inflation. Our free [PPI Scuba Diver](https://www.data4thepeople.com/p/ppi-scuba-diver) shows every item in it.
+
+### Is the November 2026 PPI final?
+
+No. BLS revises PPI data for four months after first release, so August to November 2026 are preliminary.
