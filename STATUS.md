@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: ppi-november-2026
-Step: 2g
+Step: 3
 Since: 2026-12-15
 
 ## Steps
@@ -193,3 +193,4 @@ None.
 - 2026-12-15 2g: hook sentence says directly that the item would bring the rate down (Eric: 'pull' is confusing).
 - 2026-12-15 2g: hook sentence in Eric's wording; checked against chart 07 (flat case larger than November's 0.31 every month December to April).
 - 2026-12-15 Step 2g confirmed by Eric.
+- 2026-12-16 Step 3 opened: SOCIAL.md drafted (X, Bluesky, LinkedIn with optional first comment), text and link only.
