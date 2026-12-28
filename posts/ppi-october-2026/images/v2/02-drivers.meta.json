@@ -1,0 +1,11 @@
+{
+  "title": "What moved wholesale inflation from 6.3% to 6.5%",
+  "caption": "Bars: change in each item's contribution to the 12-month change in PPI final demand from September to October 2026, in percentage points. Columns: the item's 12-month price change in each month. September is as revised.",
+  "source": "U.S. Bureau of Labor Statistics; contributions computed by Data 4 The People",
+  "source_ids": [],
+  "alt": "Bar chart of what moved the 12-month rate from September to October 2026. Ten orange bars to the right show the items that pushed it up most, led by long-distance trucking at 0.109 points, health and beauty retailing at 0.099 and food wholesaling at 0.095. The other 803 items together added 0.128. Ten blue bars to the left show the items that pulled it down most, led by other goods wholesaling at minus 0.179 and system software publishing at minus 0.122.",
+  "width": "column",
+  "data_through": "2026-10",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

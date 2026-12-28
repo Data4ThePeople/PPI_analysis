@@ -1,0 +1,11 @@
+{
+  "title": "Printed circuit assemblies, 12-month price change",
+  "caption": "12-month price change in printed circuit assemblies, loaded boards, modules and consumer external modems, not seasonally adjusted. July to October 2026 are preliminary.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "source_ids": [],
+  "alt": "Line chart of the 12-month price change in printed circuit assemblies and modules, June 1983 to October 2026. For about 40 years the line stays between about minus 13% and plus 10%. It falls to minus 15.8% in May 2023, rises to plus 25.6% in August 2025, then climbs above 100% in April 2026, peaks at plus 172.0% in June 2026 and is plus 155.7% in October 2026.",
+  "width": "column",
+  "data_through": "2026-10",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

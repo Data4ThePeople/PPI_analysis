@@ -1,0 +1,11 @@
+{
+  "title": "Long-distance trucking, 12-month price change",
+  "caption": "12-month price change in long-distance motor carrying. The dashed line is the average of all months before October 2026. July to October 2026 are preliminary.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "source_ids": [],
+  "alt": "Line chart of the 12-month price change in long-distance trucking, June 2010 to October 2026. The line stays between about minus 3% and plus 9% from 2010 to 2020, against an average of plus 3.7%. It climbs to a peak of plus 26.9% in May 2022, falls to about minus 14% in 2023, and climbs again in 2026 to plus 28.8% in October, the highest of all 197 months.",
+  "width": "column",
+  "data_through": "2026-10",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

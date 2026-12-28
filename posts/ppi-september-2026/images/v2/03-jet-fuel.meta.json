@@ -1,0 +1,11 @@
+{
+  "title": "Jet fuel and airline fares, 12-month price change",
+  "caption": "12-month price change, not seasonally adjusted. June to September 2026 jet fuel figures are preliminary. BLS did not collect CPI data for October 2025.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "source_ids": [],
+  "alt": "Line chart of 12-month price changes, October 2016 to September 2026. Jet fuel, in blue, swings widely, from about minus 68% in 2020 to plus 170% in 2021 and plus 132% in 2022, falls below zero through most of 2023 to 2025, and climbs in 2026 to plus 104.4% in September. Airline fares in the CPI, in orange, move in a much narrower range, between about minus 29% and plus 43%, and end at plus 22.4%. The fares line has a gap at October 2025.",
+  "width": "column",
+  "data_through": "2026-09",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

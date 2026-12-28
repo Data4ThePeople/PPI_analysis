@@ -1,0 +1,11 @@
+{
+  "title": "Circuit boards and storage led data center price increases",
+  "caption": "12-month price change, not seasonally adjusted. July to October 2026 are preliminary.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "source_ids": [],
+  "alt": "Bar chart of 12-month price changes in October 2025 and 2026 for nine data center items. Hardware: printed circuit assemblies and modules 23.7% to 155.7%, computer storage devices 9.2% to 80.4%, bare printed circuit boards 3.7% to 46.4%, computers -0.2% to 3.5%, integrated circuits -2.5% to 0.8%. Power: wire and cable 9.2% to 19.6%, switchgear 12.0% to 14.0%, transformers 5.9% to 6.9%. Hosting services 6.4% to 2.8%.",
+  "width": "column",
+  "data_through": "2026-10",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

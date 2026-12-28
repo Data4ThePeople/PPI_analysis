@@ -194,3 +194,5 @@ None.
 - 2026-12-15 2g: hook sentence in Eric's wording; checked against chart 07 (flat case larger than November's 0.31 every month December to April).
 - 2026-12-15 Step 2g confirmed by Eric.
 - 2026-12-16 Step 3 opened: SOCIAL.md drafted (X, Bluesky, LinkedIn with optional first comment), text and link only.
+- 2026-12-28 Redesign: ppi-september-2026 moved to the new site design (5 pictures, new cover, titles, captions and alt text, 3 approved text edits). Later edits on the live page were copied into POST.md first. Pushed to Prismic as a draft in the Migration Release; Eric publishes it. New pictures are in images/v2/.
+- 2026-12-28 Redesign: ppi-october-2026 moved to the new site design (7 pictures, new cover, titles, captions and alt text, 5 approved text edits). Later edits on the live page were copied into POST.md first. Pushed to Prismic as a draft in the Migration Release; Eric publishes it. New pictures are in images/v2/.

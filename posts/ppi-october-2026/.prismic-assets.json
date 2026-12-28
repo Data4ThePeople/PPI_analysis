@@ -54,5 +54,61 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/5M0O440OtQB9W5nR_ppi-october-2026-hero-1680x1080.png?auto=format,compress",
     "stamp": "174542:1794827223"
+  },
+  "images/v2/01-headline.png": {
+    "id": "gkQr9TCdySY75EtH",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/gkQr9TCdySY75EtH_01-headline.png?auto=format,compress",
+    "stamp": "111798:1798484750"
+  },
+  "images/v2/02-drivers.png": {
+    "id": "4dQsl2Orh7lWmzze",
+    "width": 1600,
+    "height": 1750,
+    "url": "https://images.prismic.io/data4thepeople/4dQsl2Orh7lWmzze_02-drivers.png?auto=format,compress",
+    "stamp": "395471:1798484750"
+  },
+  "images/v2/03-trucking.png": {
+    "id": "coQBIwUtq8mDX5k2",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/coQBIwUtq8mDX5k2_03-trucking.png?auto=format,compress",
+    "stamp": "92710:1798484750"
+  },
+  "images/v2/04-software.png": {
+    "id": "3KoyRTNaFB8crhGm",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/3KoyRTNaFB8crhGm_04-software.png?auto=format,compress",
+    "stamp": "74302:1798484750"
+  },
+  "images/v2/05-fuels.png": {
+    "id": "cVIdUJTogAfsuTmW",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/cVIdUJTogAfsuTmW_05-fuels.png?auto=format,compress",
+    "stamp": "112310:1798484750"
+  },
+  "images/v2/06-data-centers.png": {
+    "id": "TExfRDhuehqeMezO",
+    "width": 1600,
+    "height": 1550,
+    "url": "https://images.prismic.io/data4thepeople/TExfRDhuehqeMezO_06-data-centers.png?auto=format,compress",
+    "stamp": "215413:1798484750"
+  },
+  "images/v2/07-circuit-history.png": {
+    "id": "lVc8zVjANhXMv6gc",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/lVc8zVjANhXMv6gc_07-circuit-history.png?auto=format,compress",
+    "stamp": "97532:1798484750"
+  },
+  "images/v2/ppi-october-2026-hero-1680x1080.png": {
+    "id": "kGYZawsuBCDZUEL0",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/kGYZawsuBCDZUEL0_ppi-october-2026-hero-1680x1080.png?auto=format,compress",
+    "stamp": "91511:1798484750"
   }
 }

@@ -40,5 +40,47 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/Qv88GZZ9EZyIrGnr_ppi-september-2026-hero-1680x1080.png?auto=format,compress",
     "stamp": "173703:1792501869"
+  },
+  "images/v2/01-headline.png": {
+    "id": "VoBGKrx1RrOz41LT",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/VoBGKrx1RrOz41LT_01-headline.png?auto=format,compress",
+    "stamp": "111304:1798484749"
+  },
+  "images/v2/02-waterfall.png": {
+    "id": "bqyTzl4OGIFW2VEs",
+    "width": 1600,
+    "height": 1450,
+    "url": "https://images.prismic.io/data4thepeople/bqyTzl4OGIFW2VEs_02-waterfall.png?auto=format,compress",
+    "stamp": "209712:1798484749"
+  },
+  "images/v2/06-trucking.png": {
+    "id": "pav-CiBrSA11CV0l",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/pav-CiBrSA11CV0l_06-trucking.png?auto=format,compress",
+    "stamp": "93033:1798484749"
+  },
+  "images/v2/03-jet-fuel.png": {
+    "id": "pF3PIhIYZtRrxV4X",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/pF3PIhIYZtRrxV4X_03-jet-fuel.png?auto=format,compress",
+    "stamp": "126379:1798484749"
+  },
+  "images/v2/05-portfolio.png": {
+    "id": "eWz1IIycVMiA_Dor",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/eWz1IIycVMiA_Dor_05-portfolio.png?auto=format,compress",
+    "stamp": "160504:1798484749"
+  },
+  "images/v2/ppi-september-2026-hero-1680x1080.png": {
+    "id": "h5UQ83FScEMMTBWs",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/h5UQ83FScEMMTBWs_ppi-september-2026-hero-1680x1080.png?auto=format,compress",
+    "stamp": "108888:1798484749"
   }
 }

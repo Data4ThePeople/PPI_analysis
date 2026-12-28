@@ -6,8 +6,8 @@ date: 2026-10-20
 time: 08:15:00-04:00
 prismic_id: atdVpREAACgA_Dcz
 section: Data 4 Thought
-hero: images/ppi-september-2026-hero-1680x1080.png
-hero_alt: A chart drawn as a mountain highway at dusk, titled Five takeaways from the September 2026 PPI data release. The ridge is the 12-month change in long-haul trucking prices, January 2019 to September 2026. Green signs mark the May 2022 peak at +26.9%, the July 2023 valley at -14.0%, the average since 2010 at +3.6% and September 2026 at +22.8%. A yellow sign on the steep drop after 2022 reads Trucks use engine brake. A small red semi truck climbs the last steep hill to the September summit.
+hero: images/v2/ppi-september-2026-hero-1680x1080.png
+hero_alt: Data story: Wholesale prices in September. Long-haul trucking price changes, 2019 to 2026. A blue line shows the 12-month change in long-distance trucking prices from January 2019 to September 2026. It peaks at plus 26.9% in May 2022, falls to minus 14.0% in July 2023, and climbs to plus 22.8% in September 2026. A dashed gray line marks the average since 2010.
 meta_title: "September 2026 PPI: 5 Takeaways on Wholesale Prices"
 description: "Wholesale prices rose 6.3% in the 12 months to September 2026, the most since December 2022. Fuels, long-haul trucking, jet fuel and investment fees stood out."
 keywords: September 2026 PPI, PPI report, producer price index September 2026, wholesale inflation, why did PPI rise, long-haul trucking prices, jet fuel prices, PPI final demand
@@ -34,7 +34,9 @@ Note: BLS revises PPI data for four months after it first publishes it. The figu
 
 The chart below shows the 12-month change in PPI final demand every month since October 2016. The bars split each month into goods, services and construction.
 
-![Line and bar chart titled Wholesale prices rose 6.3% over the 12 months to September 2026. The 12-month change in PPI final demand from October 2016 to September 2026 runs near 2% to 3% until 2020, dips below zero in 2020, peaks at 11.7% in March 2022, falls to about 0% in mid-2023, and climbs again in 2026 to 6.3% in September. Bars under the line show goods and services each adding a large share; construction adds little.](images/01-headline.png)
+#### Wholesale prices rose 6.3% over 12 months
+
+![Line and bar chart of the 12-month change in PPI final demand from October 2016 to September 2026. It runs near 2% to 3% until 2020, dips below zero in 2020, peaks at 11.7% in March 2022, falls to about 0% in mid-2023, and climbs again in 2026 to 6.3% in September. Blue bars for goods and orange bars for services each add a large share. Black bars for construction add little.](images/v2/01-headline.png)
 *12-month change in PPI final demand, not seasonally adjusted. Bars are the sum of our item contributions for goods, services and construction. Source: BLS; contributions computed by Data 4 The People.*
 
 The rate was 3.0% in September 2025 and 3.4% in February 2026. It then rose to 4.3% in March and 5.7% in April, dipped to 4.9% in July, and reached 6.3% in September. The peak in these 10 years was 11.7% in March 2022.
@@ -49,7 +51,9 @@ Of the 823 items in September, 686 added to the 12-month change and 99 took away
 
 The chart below starts at zero and adds the eight items that pushed the 12-month change up the most, then the other 811 items together, then the four items that pulled it down the most.
 
-![A waterfall chart of what added up to wholesale inflation in September 2026. Regular gasoline, up 66.1%, added 0.76 percentage points. Long-distance trucking added 0.45, portfolio management 0.42, diesel fuel (up 115.2%) 0.39, other goods wholesaling 0.35, airline passenger services 0.19, hospital inpatient care 0.19 and premium gasoline 0.18. The other 811 items added 3.75. Gas station margins, car dealer margins, eggs and pork pulled it down. The total is 6.35.](images/02-waterfall.png)
+#### What added up to wholesale inflation, September 2026
+
+![Waterfall chart of what added up to wholesale inflation in September 2026. Regular gasoline, up 66.1%, added 0.76 percentage points. Long-distance trucking added 0.45, portfolio management 0.42, diesel fuel (up 115.2%) 0.39, other goods wholesaling 0.35, airline passenger services 0.19, hospital inpatient care 0.19 and premium gasoline 0.18. The other 811 items added 3.75. Gas station margins, car dealer margins, eggs and pork pulled it down. The total is 6.35.](images/v2/02-waterfall.png)
 *Each bar is the item's contribution to the 12-month change in PPI final demand, in percentage points. Our items add up to 6.35 points; BLS publishes 6.34%. Source: BLS; contributions computed by Data 4 The People.*
 
 Regular gasoline added the most, 0.76 points. Its price was 66.1% higher than a year earlier. Regular gasoline is about 1.2% of final demand by weight, but it added 12% of the rise.
@@ -66,7 +70,9 @@ Long-distance trucking added 0.45 points, the second-largest addition of any ite
 
 To see how unusual that is, the chart below goes back further than the diver, to June 2010, the first 12-month change available since BLS began publishing this index in June 2009. The dashed line is the average of every month before September 2026.
 
-![Line chart titled Long-distance trucking, 12-month price change, June 2010 to September 2026. The line stays between about minus 3% and plus 9% from 2010 to 2020, against an average of plus 3.6%. It climbs to a peak of plus 26.9% in May 2022, falls to about minus 14% in 2023, and climbs again in 2026 to plus 22.8% in September, the fifth-highest of 196 months. The four higher months are March to June 2022.](images/06-trucking.png)
+#### Long-distance trucking, 12-month price change
+
+![Line chart of the 12-month price change in long-distance trucking, June 2010 to September 2026. The line stays between about minus 3% and plus 9% from 2010 to 2020, against an average of plus 3.6%. It climbs to a peak of plus 26.9% in May 2022, falls to about minus 14% in 2023, and climbs again in 2026 to plus 22.8% in September, the fifth-highest of 196 months. The four higher months are March to June 2022.](images/v2/06-trucking.png)
 *12-month price change in long-distance motor carrying, every month BLS has published. The dashed line is the average of all months before September 2026. June to September 2026 are preliminary. Source: BLS.*
 
 September 2026 ranks fifth of the 196 months. The only higher months are March to June 2022, when the rate peaked at 26.9%. The average before this month was 3.6%.
@@ -81,7 +87,9 @@ Over the same 12 months, the price of diesel fuel rose 115.2%. Much of the freig
 
 The chart below shows the 12-month change in the price of jet fuel since October 2016, along with airline fares, which is what travelers pay, from the Consumer Price Index (CPI).
 
-![Line chart titled Jet fuel and airline fares, 12-month price change, October 2016 to September 2026. Jet fuel swings widely, from about minus 68% in 2020 to plus 170% in 2021 and plus 132% in 2022, falls below zero through most of 2023 to 2025, and climbs in 2026 to plus 104.4% in September. Airline fares in the CPI move in a much narrower range, between about minus 29% and plus 43%, and end at plus 22.4%. The fares line has a gap at October 2025.](images/03-jet-fuel.png)
+#### Jet fuel and airline fares, 12-month price change
+
+![Line chart of 12-month price changes, October 2016 to September 2026. Jet fuel, in blue, swings widely, from about minus 68% in 2020 to plus 170% in 2021 and plus 132% in 2022, falls below zero through most of 2023 to 2025, and climbs in 2026 to plus 104.4% in September. Airline fares in the CPI, in orange, move in a much narrower range, between about minus 29% and plus 43%, and end at plus 22.4%. The fares line has a gap at October 2025.](images/v2/03-jet-fuel.png)
 *12-month price change. Jet fuel is from PPI final demand; June to September 2026 are preliminary. Airline fares are from the CPI for All Urban Consumers, U.S. city average; BLS did not collect CPI data for October 2025. Both not seasonally adjusted. Source: BLS.*
 
 Jet fuel prices were 104.4% higher in September 2026 than a year earlier. A year before that, in September 2025, they were up 3.2%. The last time jet fuel rose faster over 12 months was June 2022, when it was up 120.5%.
@@ -104,7 +112,9 @@ BLS prices portfolio management mostly from the fees firms charge as a share of 
 
 So the chart below compares the index with the stock market. The blue line is the S&P 500's 12-month change to the end of the month before. Over these 10 years, a one-month shift is where the two lines match most closely.
 
-![Line chart titled Portfolio management fees and the stock market, 12-month change, October 2016 to September 2026. Portfolio management (PPI) and the S&P 500, shifted one month, rise and fall together. The S&P 500 swings more widely, from about minus 19% to plus 54%, while portfolio management runs from about minus 14% to plus 33%. In September 2026 portfolio management is up 21.2%, and the S&P 500 was up 19.0% over the 12 months to the end of August.](images/05-portfolio.png)
+#### Portfolio fees and the stock market, 12-month change
+
+![Line chart of 12-month changes, October 2016 to September 2026. Portfolio management (PPI), in orange, and the S&P 500, in blue and shifted one month, rise and fall together. The S&P 500 swings more widely, from about minus 19% to plus 54%, while portfolio management runs from about minus 14% to plus 33%. In September 2026 portfolio management is up 21.2%, and the S&P 500 was up 19.0% over the 12 months to the end of August.](images/v2/05-portfolio.png)
 *Portfolio management is the 12-month change in its PPI. The S&P 500 line is the 12-month change in its month-end close, to the end of the month before. Source: BLS; S&P Dow Jones Indices via FRED and Yahoo Finance.*
 
 The S&P 500 closed August 2026 19.0% higher than a year earlier. Portfolio management fees in September were up 21.2%. The two lines rose and fell together through 2022 and 2023, and both have risen since. The portfolio management index usually moves less than the S&P 500. Not every fee BLS tracks here is set as a share of assets, and managed portfolios hold more than U.S. stocks.
@@ -115,16 +125,16 @@ Long story short, if the market falls, the fees you pay your money manager tend 
 
 ## What are you finding in the data?
 
-These are the five things that stood out to us. There are about 820 items in the diver, and every month back to October 2016. Explore it yourself.
+These are the five things that stood out to us. There are about 820 items in the diver, and every month for the past 10 years. Explore it yourself.
 
-The diver below is set to September 2026. Each anchor below the diver is an item whose price rose and pulled the total up. Each float above is an item whose price fell. The bigger the bubble, the more that item moved the total. Press Play to watch every month since October 2016, or pick a month and point at any bubble to see the item, its price change and how much it added.
+The diver below is set to September 2026. Each anchor below the diver is an item whose price rose and pulled the total up. Each float above is an item whose price fell. The bigger the bubble, the more that item moved the total. Press Play to watch every month for the past 10 years, or pick a month and point at any bubble to see the item, its price change and how much it added.
 
 <iframe src="https://data4thepeople.github.io/PPI_analysis/dist/index.html#embed=1&month=2026-09" width="100%" height="780" loading="lazy" style="border:0" title="The PPI Scuba Diver, set to September 2026"></iframe>
 
 ::: spacer 20px
 
 ::: blurb
-**[Open the full visualization](https://data4thepeople.github.io/PPI_analysis/dist/index.html#month=2026-09)** **for a larger view and dark mode.**
+**[Open the full visualization](https://data4thepeople.github.io/PPI_analysis/dist/index.html#month=2026-09)** **for a larger view.**
 :::
 
 ::: spacer 40px

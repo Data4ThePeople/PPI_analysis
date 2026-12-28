@@ -1,0 +1,11 @@
+{
+  "title": "Portfolio fees and the stock market, 12-month change",
+  "caption": "Portfolio management is the 12-month change in its PPI. The S&P 500 line is the 12-month change in its month-end close, to the end of the month before.",
+  "source": "U.S. Bureau of Labor Statistics; S&P Dow Jones Indices via FRED and Yahoo Finance",
+  "source_ids": [],
+  "alt": "Line chart of 12-month changes, October 2016 to September 2026. Portfolio management (PPI), in orange, and the S&P 500, in blue and shifted one month, rise and fall together. The S&P 500 swings more widely, from about minus 19% to plus 54%, while portfolio management runs from about minus 14% to plus 33%. In September 2026 portfolio management is up 21.2%, and the S&P 500 was up 19.0% over the 12 months to the end of August.",
+  "width": "column",
+  "data_through": "2026-09",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

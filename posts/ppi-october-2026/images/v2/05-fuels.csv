@@ -1,0 +1,241 @@
+date,value,series
+2016-11,0.003657,Fuels
+2016-12,0.332874,Fuels
+2017-01,0.69592,Fuels
+2017-02,0.934481,Fuels
+2017-03,0.763577,Fuels
+2017-04,0.722545,Fuels
+2017-05,0.419092,Fuels
+2017-06,0.211337,Fuels
+2017-07,0.221183,Fuels
+2017-08,0.457308,Fuels
+2017-09,0.597436,Fuels
+2017-10,0.439475,Fuels
+2017-11,0.676443,Fuels
+2017-12,0.558063,Fuels
+2018-01,0.485972,Fuels
+2018-02,0.503979,Fuels
+2018-03,0.481373,Fuels
+2018-04,0.521077,Fuels
+2018-05,0.870827,Fuels
+2018-06,0.95412,Fuels
+2018-07,0.926376,Fuels
+2018-08,0.76833,Fuels
+2018-09,0.562964,Fuels
+2018-10,0.698109,Fuels
+2018-11,0.235237,Fuels
+2018-12,-0.17303,Fuels
+2019-01,-0.419694,Fuels
+2019-02,-0.37113,Fuels
+2019-03,-0.042879,Fuels
+2019-04,0.074792,Fuels
+2019-05,-0.132469,Fuels
+2019-06,-0.408173,Fuels
+2019-07,-0.317895,Fuels
+2019-08,-0.402837,Fuels
+2019-09,-0.510205,Fuels
+2019-10,-0.530708,Fuels
+2019-11,-0.256536,Fuels
+2019-12,0.129734,Fuels
+2020-01,0.328881,Fuels
+2020-02,0.005929,Fuels
+2020-03,-0.698966,Fuels
+2020-04,-1.751924,Fuels
+2020-05,-1.579567,Fuels
+2020-06,-0.965045,Fuels
+2020-07,-0.808063,Fuels
+2020-08,-0.682674,Fuels
+2020-09,-0.636878,Fuels
+2020-10,-0.681782,Fuels
+2020-11,-0.589301,Fuels
+2020-12,-0.367078,Fuels
+2021-01,-0.14353,Fuels
+2021-02,0.313231,Fuels
+2021-03,1.148718,Fuels
+2021-04,1.968944,Fuels
+2021-05,1.967733,Fuels
+2021-06,1.695284,Fuels
+2021-07,1.669436,Fuels
+2021-08,1.633508,Fuels
+2021-09,1.766264,Fuels
+2021-10,2.059721,Fuels
+2021-11,2.060457,Fuels
+2021-12,1.585234,Fuels
+2022-01,1.631062,Fuels
+2022-02,1.788083,Fuels
+2022-03,2.15237,Fuels
+2022-04,2.254178,Fuels
+2022-05,2.617192,Fuels
+2022-06,3.158784,Fuels
+2022-07,2.185491,Fuels
+2022-08,1.611694,Fuels
+2022-09,1.465276,Fuels
+2022-10,1.336594,Fuels
+2022-11,1.013302,Fuels
+2022-12,0.561465,Fuels
+2023-01,0.667228,Fuels
+2023-02,0.2781,Fuels
+2023-03,-0.529379,Fuels
+2023-04,-0.604713,Fuels
+2023-05,-1.39499,Fuels
+2023-06,-1.968901,Fuels
+2023-07,-1.220519,Fuels
+2023-08,-0.24776,Fuels
+2023-09,-0.128353,Fuels
+2023-10,-0.680527,Fuels
+2023-11,-0.647157,Fuels
+2023-12,-0.277334,Fuels
+2024-01,-0.578365,Fuels
+2024-02,-0.262613,Fuels
+2024-03,-0.049872,Fuels
+2024-04,0.055187,Fuels
+2024-05,0.103422,Fuels
+2024-06,-0.040252,Fuels
+2024-07,0.014899,Fuels
+2024-08,-0.557554,Fuels
+2024-09,-0.904563,Fuels
+2024-10,-0.479127,Fuels
+2024-11,-0.34578,Fuels
+2024-12,-0.110965,Fuels
+2025-01,0.0238,Fuels
+2025-02,-0.210453,Fuels
+2025-03,-0.396068,Fuels
+2025-04,-0.487873,Fuels
+2025-05,-0.29821,Fuels
+2025-06,-0.127284,Fuels
+2025-07,-0.18052,Fuels
+2025-08,-0.101441,Fuels
+2025-09,0.181269,Fuels
+2025-10,-0.024829,Fuels
+2025-11,0.17855,Fuels
+2025-12,0.010673,Fuels
+2026-01,-0.172383,Fuels
+2026-02,-0.024898,Fuels
+2026-03,0.708415,Fuels
+2026-04,1.197957,Fuels
+2026-05,1.767253,Fuels
+2026-06,1.179476,Fuels
+2026-07,1.055646,Fuels
+2026-08,1.327141,Fuels
+2026-09,1.839995,Fuels
+2026-10,1.924138,Fuels
+2016-11,1.115935,All other items
+2016-12,1.281351,All other items
+2017-01,1.12078,All other items
+2017-02,1.165709,All other items
+2017-03,1.546447,All other items
+2017-04,1.858566,All other items
+2017-05,1.931614,All other items
+2017-06,1.691089,All other items
+2017-07,1.752101,All other items
+2017-08,2.035657,All other items
+2017-09,1.970219,All other items
+2017-10,2.30367,All other items
+2017-11,2.330803,All other items
+2017-12,2.091602,All other items
+2018-01,2.154868,All other items
+2018-02,2.341045,All other items
+2018-03,2.43738,All other items
+2018-04,2.078683,All other items
+2018-05,2.164644,All other items
+2018-06,2.325425,All other items
+2018-07,2.389471,All other items
+2018-08,2.253077,All other items
+2018-09,2.212993,All other items
+2018-10,2.34715,All other items
+2018-11,2.462617,All other items
+2018-12,2.786424,All other items
+2019-01,2.364959,All other items
+2019-02,2.241376,All other items
+2019-03,2.095751,All other items
+2019-04,2.407308,All other items
+2019-05,2.321415,All other items
+2019-06,2.170821,All other items
+2019-07,2.153388,All other items
+2019-08,2.366899,All other items
+2019-09,2.166033,All other items
+2019-10,1.808154,All other items
+2019-11,1.454456,All other items
+2019-12,1.399581,All other items
+2020-01,1.736284,All other items
+2020-02,1.316851,All other items
+2020-03,1.201073,All other items
+2020-04,0.458349,All other items
+2020-05,0.669439,All other items
+2020-06,0.397251,All other items
+2020-07,0.621709,All other items
+2020-08,0.54086,All other items
+2020-09,0.968552,All other items
+2020-10,1.29184,All other items
+2020-11,1.409004,All other items
+2020-12,1.22197,All other items
+2021-01,1.836153,All other items
+2021-02,2.585722,All other items
+2021-03,3.004892,All other items
+2021-04,4.536536,All other items
+2021-05,5.031451,All other items
+2021-06,5.864473,All other items
+2021-07,6.312782,All other items
+2021-08,7.027099,All other items
+2021-09,7.035866,All other items
+2021-10,6.817288,All other items
+2021-11,7.854958,All other items
+2021-12,8.462209,All other items
+2022-01,8.408682,All other items
+2022-02,8.644504,All other items
+2022-03,9.504016,All other items
+2022-04,8.879893,All other items
+2022-05,8.460064,All other items
+2022-06,8.07625,All other items
+2022-07,7.57641,All other items
+2022-08,7.109596,All other items
+2022-09,7.034266,All other items
+2022-10,6.858908,All other items
+2022-11,6.390764,All other items
+2022-12,5.868532,All other items
+2023-01,5.071648,All other items
+2023-02,4.457701,All other items
+2023-03,3.175386,All other items
+2023-04,2.870331,All other items
+2023-05,2.458776,All other items
+2023-06,2.21128,All other items
+2023-07,2.33954,All other items
+2023-08,2.153439,All other items
+2023-09,1.934017,All other items
+2023-10,1.747544,All other items
+2023-11,1.421089,All other items
+2023-12,1.343533,All other items
+2024-01,1.626356,All other items
+2024-02,1.899622,All other items
+2024-03,2.039607,All other items
+2024-04,2.272103,All other items
+2024-05,2.457806,All other items
+2024-06,2.98929,All other items
+2024-07,2.387261,All other items
+2024-08,2.633509,All other items
+2024-09,3.05556,All other items
+2024-10,3.317165,All other items
+2024-11,3.252717,All other items
+2024-12,3.59903,All other items
+2025-01,3.793212,All other items
+2025-02,3.637938,All other items
+2025-03,3.536142,All other items
+2025-04,2.852938,All other items
+2025-05,2.993607,All other items
+2025-06,2.543173,All other items
+2025-07,3.369554,All other items
+2025-08,2.76345,All other items
+2025-09,2.868188,All other items
+2025-10,2.871496,All other items
+2025-11,2.984041,All other items
+2025-12,3.147014,All other items
+2026-01,3.274277,All other items
+2026-02,3.420927,All other items
+2026-03,3.613926,All other items
+2026-04,4.535576,All other items
+2026-05,4.196021,All other items
+2026-06,4.427638,All other items
+2026-07,3.836172,All other items
+2026-08,4.18046,All other items
+2026-09,4.458428,All other items
+2026-10,4.602591,All other items

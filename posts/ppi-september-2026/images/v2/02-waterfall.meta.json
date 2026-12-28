@@ -1,0 +1,11 @@
+{
+  "title": "What added up to wholesale inflation, September 2026",
+  "caption": "Each bar is the item's contribution to the 12-month change in PPI final demand, in percentage points. Our items add up to 6.35 points; BLS publishes 6.34%.",
+  "source": "U.S. Bureau of Labor Statistics; contributions computed by Data 4 The People",
+  "source_ids": [],
+  "alt": "Waterfall chart of what added up to wholesale inflation in September 2026. Regular gasoline, up 66.1%, added 0.76 percentage points. Long-distance trucking added 0.45, portfolio management 0.42, diesel fuel (up 115.2%) 0.39, other goods wholesaling 0.35, airline passenger services 0.19, hospital inpatient care 0.19 and premium gasoline 0.18. The other 811 items added 3.75. Gas station margins, car dealer margins, eggs and pork pulled it down. The total is 6.35.",
+  "width": "column",
+  "data_through": "2026-09",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}

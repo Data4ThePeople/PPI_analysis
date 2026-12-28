@@ -1,0 +1,11 @@
+{
+  "title": "Fuels added 1.9 points to wholesale inflation",
+  "caption": "Contribution to the 12-month change in PPI final demand, in percentage points. Fuels are BLS commodity group 05, fuels and related products and power.",
+  "source": "U.S. Bureau of Labor Statistics; contributions computed by Data 4 The People",
+  "source_ids": [],
+  "alt": "Line chart of contributions to the 12-month change in PPI final demand, November 2016 to October 2026. Fuels, in blue, stay between about minus 2 and plus 1 point most years, peak at plus 3.16 points in June 2022, and climb in 2026 to plus 1.92 in October. All other items, in gray, peak above plus 9 points in 2022 and end at plus 4.60 in October 2026.",
+  "width": "column",
+  "data_through": "2026-10",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/PPI_analysis/blob/main/DATASETS.md"
+}
