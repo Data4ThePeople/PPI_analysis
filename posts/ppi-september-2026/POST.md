@@ -32,6 +32,8 @@ Note: BLS revises PPI data for four months after it first publishes it. The figu
 
 ## 1. Wholesale prices rose 6.3%, the most since December 2022
 
+::: spacer 5px
+
 The chart below shows the 12-month change in PPI final demand every month since October 2016. The bars split each month into goods, services and construction.
 
 #### Wholesale prices rose 6.3% over 12 months
@@ -49,6 +51,8 @@ Of the 823 items in September, 686 added to the 12-month change and 99 took away
 
 ## 2. Fuels made up about 30% of the rise
 
+::: spacer 5px
+
 The chart below starts at zero and adds the eight items that pushed the 12-month change up the most, then the other 811 items together, then the four items that pulled it down the most.
 
 #### What added up to wholesale inflation, September 2026
@@ -65,6 +69,8 @@ Taken together, the fuels and power group, which includes gasoline, diesel, jet 
 ::: spacer
 
 ## 3. Long-distance trucking rose the most since 2022
+
+::: spacer 5px
 
 Long-distance trucking added 0.45 points, the second-largest addition of any item, after regular gasoline. Its price rose 22.8% over the 12 months to September 2026.
 
@@ -84,6 +90,8 @@ Over the same 12 months, the price of diesel fuel rose 115.2%. Much of the freig
 ::: spacer
 
 ## 4. Jet fuel more than doubled
+
+::: spacer 5px
 
 The chart below shows the 12-month change in the price of jet fuel since October 2016, along with airline fares, which is what travelers pay, from the Consumer Price Index (CPI).
 
@@ -106,6 +114,8 @@ IATA also says that North American airlines have largely stopped hedging their f
 
 ## 5. Portfolio management fees rose 21.2%
 
+::: spacer 5px
+
 Portfolio management rose 21.2% and added 0.42 points, the third-largest addition of any item.
 
 BLS prices portfolio management mostly from the fees firms charge as a share of the assets they manage. It holds each portfolio's assets fixed at the start of the period and updates their value by the portfolio's return. When the value of those assets rises, the fee rises with it, even if the fee rate stays the same.
@@ -125,6 +135,8 @@ Long story short, if the market falls, the fees you pay your money manager tend 
 
 ## What are you finding in the data?
 
+::: spacer 5px
+
 These are the five things that stood out to us. There are about 820 items in the diver, and every month for the past 10 years. Explore it yourself.
 
 The diver below is set to September 2026. Each anchor below the diver is an item whose price rose and pulled the total up. Each float above is an item whose price fell. The bigger the bubble, the more that item moved the total. Press Play to watch every month for the past 10 years, or pick a month and point at any bubble to see the item, its price change and how much it added.
@@ -143,6 +155,8 @@ The diver below is set to September 2026. Each anchor below the diver is an item
 
 ## How we built this, and its limits
 
+::: spacer 5px
+
 **Data.** Most numbers in this post come from the PPI Scuba Diver. The exceptions: the trucking chart uses the full BLS history of that index back to 2010; airline fares come from the BLS Consumer Price Index; the S&P 500 comes from S&P Dow Jones Indices, via FRED and Yahoo Finance; and the airline fuel cost shares come from BTS and IATA, as linked. The diver uses the BLS price index for each item in PPI final demand, not seasonally adjusted, and each item's weight from the relative importance tables BLS publishes each December. The [visualization post](https://www.data4thepeople.com/p/ppi-scuba-diver) explains the full method, and our code and data are on [GitHub](https://github.com/Data4ThePeople/PPI_analysis).
 
 **Preliminary data.** BLS revises PPI for four months after first release. June to September 2026 are preliminary.
@@ -154,6 +168,8 @@ The diver below is set to September 2026. Each anchor below the diver is an item
 **Checking our work.** We recomputed every 12-month change in this post from the raw BLS files, and a second check, run separately from scratch, matched every number in the charts.
 
 ## Common questions
+
+::: spacer 5px
 
 ### What was the PPI in September 2026?
 
