@@ -4,8 +4,8 @@ subtitle: A free, animated chart of every item in the Producer Price Index for f
 slug: ppi-scuba-diver
 date: 2026-10-19
 time: 07:00:00-04:00
-updated: 2026-12-15
-updated_time: 08:45:00-05:00
+updated: 2026-12-30
+updated_time: 19:46:00-05:00
 prismic_id: atXuuhIAACgAouk0
 section: Visualization
 hero: images/v2/ppi-scuba-diver-hero-1680x1080.png
@@ -37,6 +37,8 @@ dividers: false
 ---
 
 # Exploring the hidden depths of the Producer Price Index
+
+*Correction, December 30, 2026: The section "What it shows right now" named the wrong items as moving wholesale prices the most in November. It still had our September figures. It now has the November figures. The chart was not affected.*
 
 #### The PPI Scuba Diver
 
@@ -95,7 +97,7 @@ Our items add up closely to BLS's published figure from July 2022 on. Before tha
 
 In November 2026, PPI final demand was 5.7% higher than a year earlier, down from 6.3% in October. Fourteen items with their own published index rose more than 50%. BLS's index was 159.184, against 150.580 in November 2025. Our 823 items add up to 5.719%, which is 0.005 points more than BLS's figure, so the month passes our tie-out test. Of those items, 114 had no published index for the months needed, and they carried 1.5% of final demand.
 
-Gasoline added the most, 0.76 points, with a price 66.1% higher than a year earlier. Fuel retailing margins took away the most, 0.12 points.
+Long-distance trucking added the most, 0.49 points, with a price 24.6% higher than a year earlier. Gasoline was second, at 0.43 points. Machinery and vehicle wholesaling took away the most, 0.31 points.
 
 Over the 10 years, the 12-month change peaked at 11.7% in March 2022. It was lowest in April 2020, at −1.5%, one of five months in 2020 when it was below zero.
 
