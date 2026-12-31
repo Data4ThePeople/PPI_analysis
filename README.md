@@ -22,6 +22,7 @@ python indexes.py    # index cache
 python monthly.py    # every month, December 2016 to November 2026, with checks
 python build.py      # dist/index.html
 python tieout.py     # prints the tie-out table, writes TIEOUT.md
+python post_tieout.py # checks the numbers written in the post against the latest month
 python still.py      # still PNG of the latest month, with its CSV and alt text, in posts/ppi-scuba-diver/images/v2/
 ```
 
